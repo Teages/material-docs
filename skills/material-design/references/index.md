@@ -3,7 +3,7 @@ layout: home
 hero:
   name: Material Design 3
   text: Offline Reference
-  tagline: Markdown mirror of m3.material.io · 86 pages · 257 tab pages · 2,503 images
+  tagline: Markdown mirror of m3.material.io
   actions:
     - theme: brand
       text: Browse Foundations
