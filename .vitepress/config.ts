@@ -62,6 +62,10 @@ export default defineConfig({
   lang: 'en-US',
   srcDir: 'skills/material-design/references',
   srcExclude: ['README.md'],
+  // Extensionless page URLs (`/components/buttons/overview`). The build still
+  // writes `overview.html`, so hosts that map `/foo` to `foo.html` (Netlify,
+  // Cloudflare Pages, Vercel, `vitepress preview`) serve both forms.
+  cleanUrls: true,
   markdown: {
     image: {
       lazyLoad: true,
