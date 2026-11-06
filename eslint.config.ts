@@ -2,7 +2,7 @@ import antfu from '@antfu/eslint-config'
 
 export default antfu({
   ignores: [
-    'docs/**',
+    '.vitepress/**',
     'assets/**',
     'skills/material-design/references/**',
     'skills/material-design/assets/**',

@@ -24,7 +24,7 @@ Raw JSON, DSDB data, and original images are cached in `cache/`, which is ignore
 
 ```text
 skills/material-design/   external skill: SKILL.md, references/, assets/
-docs/.vitepress/          VitePress config, theme, sidebar, and token JSON
+.vitepress/               VitePress config, theme, sidebar, and token JSON
 meta/                     page / tab / source URL mappings
 scripts/                  crawler, converter, media, and CLI
 cache/                    raw JSON, HTML snapshots, original images (not committed)

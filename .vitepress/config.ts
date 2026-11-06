@@ -6,7 +6,7 @@ import type { Plugin } from 'vite'
 import { tokenTablePlugin } from './markdown/token-table.ts'
 import { buildSidebar } from './sidebar.ts'
 
-const repoRoot = fileURLToPath(new URL('../../', import.meta.url))
+const repoRoot = fileURLToPath(new URL('../', import.meta.url))
 const skillAssetsDir = path.join(repoRoot, 'skills', 'material-design', 'assets')
 
 const MIME_TYPES: Record<string, string> = {
@@ -58,7 +58,7 @@ export default defineConfig({
   title: 'Material Design 3',
   description: 'An offline Markdown mirror of the Material Design 3 documentation.',
   lang: 'en-US',
-  srcDir: '../skills/material-design/references',
+  srcDir: 'skills/material-design/references',
   srcExclude: ['README.md'],
   markdown: {
     image: {
@@ -77,6 +77,9 @@ export default defineConfig({
     server: {
       fs: {
         allow: [repoRoot],
+      },
+      watch: {
+        ignored: ['**/cache/**', '**/.tmp/**', '**/.vitepress/cache/**', '**/.vitepress/dist/**'],
       },
     },
   },

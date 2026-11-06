@@ -332,11 +332,11 @@ Resolution rules (`scripts/crawl/tokens.ts`):
 
 **VitePress display**:
 
-- `docs/.vitepress/markdown/token-table.ts` registers the `token-table` container through `@mdit/plugin-container` (the same container plugin VitePress uses internally) and renders `<TokenTable table-id="…">` around the content. The parameter must be a single `[\w-]+` id; otherwise it is not recognized as this container.
-- `docs/.vitepress/theme/components/TokenTable.vue`: during SSR and without JavaScript, the Markdown table inside the container is shown directly. After mount, the component lazily loads `docs/.vitepress/data/token-tables/<id>.json` by id (`import.meta.glob`, one chunk per table), renders the interactive view, and moves the original Markdown table into a collapsed "Machine-readable relationship table" section.
+- `.vitepress/markdown/token-table.ts` registers the `token-table` container through `@mdit/plugin-container` (the same container plugin VitePress uses internally) and renders `<TokenTable table-id="…">` around the content. The parameter must be a single `[\w-]+` id; otherwise it is not recognized as this container.
+- `.vitepress/theme/components/TokenTable.vue`: during SSR and without JavaScript, the Markdown table inside the container is shown directly. After mount, the component lazily loads `.vitepress/data/token-tables/<id>.json` by id (`import.meta.glob`, one chunk per table), renders the interactive view, and moves the original Markdown table into a collapsed "Machine-readable relationship table" section.
 - Interactive view: token-set picker (including "All token sets"), filter by name/alias/value, context segmented controls (radio buttons, keyboard accessible), fixed-context chips; each token row shows a preview (color swatch/opacity/shape/font `Aa`/elevation shadow), name, token name, alias chain, and current context value. Expanding a row shows every value → alias chain → applicable contexts plus composite fields. On narrow screens the value moves to a second line.
 
-**Why the data files are committed**: `docs/.vitepress/data/token-tables/<id>.json` is compact normalized data (the main Buttons table is about 190 KB versus 19 MB raw) and is committed with the Markdown, so a clean clone can run `pnpm docs:build` without downloading the roughly 174 MB raw cache. Each JSON token is on one line, keeping diffs readable. `<id>` = `<type>-<componentId|systemId>-<sha256(config + source page)[0:8]>`; the id is stable as long as the page configuration does not change. `--only` builds write only the tables they touch; a full `--prune` removes data files that are no longer referenced.
+**Why the data files are committed**: `.vitepress/data/token-tables/<id>.json` is compact normalized data (the main Buttons table is about 190 KB versus 19 MB raw) and is committed with the Markdown, so a clean clone can run `pnpm docs:build` without downloading the roughly 174 MB raw cache. Each JSON token is on one line, keeping diffs readable. `<id>` = `<type>-<componentId|systemId>-<sha256(config + source page)[0:8]>`; the id is stable as long as the page configuration does not change. `--only` builds write only the tables they touch; a full `--prune` removes data files that are no longer referenced.
 
 ### 4.6 Images / videos / code snippets
 
@@ -359,13 +359,13 @@ Resolution rules (`scripts/crawl/tokens.ts`):
 ## 5. Output and VitePress preview
 
 - `skills/material-design/references/index.md`: VitePress home page (`layout: home`). Its frontmatter links are site routes. Every other generated Markdown file uses file-relative links so the skill directory can be copied on its own.
-- `docs/.vitepress/config.ts`: VitePress configuration using `2.0.0-alpha.21`, with local full-text search, outline, and lazy-loaded images.
-- `docs/.vitepress/sidebar.ts`: dynamically generated from `meta/pages.json`. All collapsible nodes default to `collapsed: true`, and VitePress opens the active page's ancestor chain automatically. Components follow the original site's navigation categories (Buttons, Date & time pickers, Loading & progress, Navigation, Sheets, etc.); other sections are grouped by their second-level directory. Multi-tab pages keep hidden tab children for active-tab matching (CSS hides the list and caret, showing one page node), so Overview/Specs/Guidelines/Accessibility never appear in the sidebar.
-- `docs/.vitepress/theme/`: extends the default theme with max-width for `<video>`, rounded images, horizontally scrollable tables, and the global `TokenTable` component.
-- `docs/.vitepress/theme/Layout.vue`: places `SourceLink` in the default theme's `doc-footer-before` slot, aligned with VitePress's "Edit this page".
-- `docs/.vitepress/theme/components/SourceLink.vue`: reads frontmatter `source` and renders a "View original on m3.material.io" link (host only); pages without `source` show nothing.
-- `docs/.vitepress/markdown/token-table.ts`: the `::: token-table <id>` container plugin, registered in `config.ts` under `markdown.config`.
-- `docs/.vitepress/data/token-tables/`: normalized token-table JSON (generated and committed).
+- `.vitepress/config.ts`: VitePress configuration using `2.0.0-alpha.21`, with local full-text search, outline, and lazy-loaded images.
+- `.vitepress/sidebar.ts`: dynamically generated from `meta/pages.json`. All collapsible nodes default to `collapsed: true`, and VitePress opens the active page's ancestor chain automatically. Components follow the original site's navigation categories (Buttons, Date & time pickers, Loading & progress, Navigation, Sheets, etc.); other sections are grouped by their second-level directory. Multi-tab pages keep hidden tab children for active-tab matching (CSS hides the list and caret, showing one page node), so Overview/Specs/Guidelines/Accessibility never appear in the sidebar.
+- `.vitepress/theme/`: extends the default theme with max-width for `<video>`, rounded images, horizontally scrollable tables, and the global `TokenTable` component.
+- `.vitepress/theme/Layout.vue`: places `SourceLink` in the default theme's `doc-footer-before` slot, aligned with VitePress's "Edit this page".
+- `.vitepress/theme/components/SourceLink.vue`: reads frontmatter `source` and renders a "View original on m3.material.io" link (host only); pages without `source` show nothing.
+- `.vitepress/markdown/token-table.ts`: the `::: token-table <id>` container plugin, registered in `config.ts` under `markdown.config`.
+- `.vitepress/data/token-tables/`: normalized token-table JSON (generated and committed).
 - `skills/material-design/references/README.md`: catalog for GitHub and for the external skill. VitePress excludes it via `srcExclude`. It links only inside the skill directory.
 - `skills/material-design/SKILL.md`: handwritten lookup instructions for the external skill. The crawler does not overwrite it.
 - `skills/material-design/references/ATTRIBUTION.md`: source, license, and trademark statements. Public license URLs only.
@@ -390,12 +390,12 @@ pnpm crawl --force                # ignore cache and re-download
 pnpm crawl --prune                # remove unreferenced references and assets (full builds only)
 pnpm crawl --dry-run              # convert without writing files
 
-pnpm docs:dev                     # VitePress dev preview
-pnpm docs:build                   # production build into docs/.vitepress/dist
+pnpm docs:dev                     # VitePress dev preview (root: repo root, srcDir: skills/material-design/references)
+pnpm docs:build                   # production build into .vitepress/dist
 pnpm docs:preview                 # preview the built site
 ```
 
-Image strategy: Markdown keeps file-relative paths so GitHub and a copied skill can display them. VitePress `srcDir` is `skills/material-design/references`, and Vite bundles those relative images into the production build. The dev server also maps `/assets/*` to `skills/material-design/assets/`. `docs/.vitepress/dist` is not committed. A full build rejects any generated link that resolves outside the skill directory; `references/index.md` may use site routes.
+Image strategy: Markdown keeps file-relative paths so GitHub and a copied skill can display them. VitePress runs from the repo root (config in `.vitepress/`) with `srcDir` set to `skills/material-design/references`, and Vite bundles those relative images into the production build. The dev server also maps `/assets/*` to `skills/material-design/assets/`. `.vitepress/dist` is not committed. A full build rejects any generated link that resolves outside the skill directory; `references/index.md` may use site routes.
 
 - Requests default to concurrency 4 with exponential backoff and an explicit User-Agent; `/archive` and `/search.html`, which robots.txt disallows, are not crawled.
 - With `--only`, links to pages that were not built fall back to their public online URLs; the build also leaves the full `references/README.md`, `references/index.md`, and `meta/pages.json` untouched so a partial build cannot shrink global navigation.
@@ -422,7 +422,7 @@ Existing coverage includes:
 ## 8. Known limitations and extension points
 
 1. **Token tables**
-   - Mirrored: a full build converts every visible `TOKEN_TABLE` / `TYPOGRAPHY` / `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` module into `::: token-table`. The current run produces **60 tables / 44 pages**, with about 3.4 MB of normalized JSON (`docs/.vitepress/data/token-tables/`, committed); the corresponding 41 raw data modules are about 174 MB in `cache/dsdb/` (not committed).
+   - Mirrored: a full build converts every visible `TOKEN_TABLE` / `TYPOGRAPHY` / `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` module into `::: token-table`. The current run produces **60 tables / 44 pages**, with about 3.4 MB of normalized JSON (`.vitepress/data/token-tables/`, committed); the corresponding 41 raw data modules are about 174 MB in `cache/dsdb/` (not committed).
    - `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` also generate successfully through the `{type}.{systemId}` rule (covered by the current full build); missing or unparsable modules still fall back to a placeholder with a warning.
    - Markdown writes only the default context plus single-dimension differences; multi-dimensional combinations (for example Dark + High contrast) live only in the JSON and interactive view.
    - Units are preserved from DSDB (`POINTS` → `pt`) and are not converted to Android `sp`.
@@ -443,7 +443,7 @@ On a local Apple-silicon Mac with concurrency 8:
 - Status tables: about 100 KB
 - Images: 2,554 references, 2,503 unique files, about 406 MB; first run takes roughly 5 minutes (Firebase CDN dependent)
 - Conversion/writing: seconds to tens of seconds (unchanged files are not written)
-- VitePress production build: about 6 seconds, `docs/.vitepress/dist` about 428 MB (hashed image copies, not committed)
+- VitePress production build: about 6 seconds, `.vitepress/dist` about 428 MB (hashed image copies, not committed)
 - Token tables: 60 tables, 3.4 MB normalized JSON; raw data modules about 174 MB (cached, not committed)
 - No extra cost when videos are not downloaded; downloading all videos takes about 2 GB
 

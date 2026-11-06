@@ -26,9 +26,9 @@
     "crawl:discover": "node scripts/crawl.ts discover",
     "crawl:fetch": "node scripts/crawl.ts fetch",
     "crawl:build": "node scripts/crawl.ts build",
-    "docs:dev": "vitepress dev docs",
-    "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:dev": "vitepress dev .",
+    "docs:build": "vitepress build .",
+    "docs:preview": "vitepress preview ."
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",

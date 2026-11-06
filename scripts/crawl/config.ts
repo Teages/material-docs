@@ -20,7 +20,7 @@ export const PATHS = {
   mediaManifest: path.join(ROOT, 'cache', 'media-manifest.json'),
   skill: SKILL,
   docs: path.join(SKILL, 'references'),
-  tokenData: path.join(ROOT, 'docs', '.vitepress', 'data', 'token-tables'),
+  tokenData: path.join(ROOT, '.vitepress', 'data', 'token-tables'),
   assets: path.join(SKILL, 'assets'),
   images: path.join(SKILL, 'assets', 'images'),
   videos: path.join(SKILL, 'assets', 'videos'),

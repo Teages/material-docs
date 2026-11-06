@@ -2,7 +2,7 @@ import type { DsdbSystem, TokenTableData } from '../../scripts/crawl/tokens.ts'
 import { readFileSync } from 'node:fs'
 import { createMarkdownRenderer } from 'vitepress'
 import { describe, expect, it } from 'vitest'
-import { parseTokenTableParams, tokenTablePlugin } from '../../docs/.vitepress/markdown/token-table.ts'
+import { parseTokenTableParams, tokenTablePlugin } from '../../.vitepress/markdown/token-table.ts'
 import { tokenTableMarkdown } from '../../scripts/crawl/markdown/tokens.ts'
 import { normalizeTokenTable, tokenTableOptions } from '../../scripts/crawl/tokens.ts'
 

@@ -103,7 +103,7 @@ const COMPONENT_NAV: ComponentNavNode[] = [
   { text: 'Tooltips', slug: 'components/tooltips' },
 ]
 
-const metaFile = fileURLToPath(new URL('../../meta/pages.json', import.meta.url))
+const metaFile = fileURLToPath(new URL('../meta/pages.json', import.meta.url))
 const meta = JSON.parse(fs.readFileSync(metaFile, 'utf8')) as Meta
 
 const SECTION_ORDER = ['foundations', 'styles', 'components', 'develop']
@@ -207,7 +207,7 @@ function groupedItems(pages: MetaPage[]): SidebarItem[] {
 
 function pageItem(page: MetaPage, text = page.title): SidebarItem {
   const first = page.tabs[0]
-  const link = routeFromFile(first?.file ?? `docs/${page.slug}.md`)
+  const link = routeFromFile(first?.file ?? `${page.slug}.md`)
   if (page.tabs.length <= 1) {
     return { text, link }
   }

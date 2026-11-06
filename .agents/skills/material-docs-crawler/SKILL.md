@@ -14,7 +14,7 @@ This repository mirrors m3.material.io into committed Markdown, images, and Vite
 - `scripts/crawl.ts` — CLI (`sync`, `discover`, `fetch`, `build`)
 - `scripts/crawl/` — discovery, HTTP cache, media, DSDB/token normalization, Markdown conversion
 - `skills/material-design/` — external skill. `SKILL.md` is handwritten. `references/` is the only generated Markdown and the VitePress source. `assets/` is committed WebP, including animated WebP, beside `references/`
-- `docs/.vitepress/` — VitePress config, sidebar, and theme. `docs/.vitepress/data/token-tables/` is committed normalized token data
+- `.vitepress/` — VitePress config, sidebar, and theme. `.vitepress/data/token-tables/` is committed normalized token data
 - `meta/pages.json` — page/tab/source mapping; `meta/broken-links.json` — link check
 - `cache/` — ignored raw JSON and original media
 - `.agents/skills/material-docs-crawler/references/pipeline.md` — full pipeline design
@@ -53,7 +53,7 @@ pnpm exec tsc --noEmit
 1. Run `pnpm crawl`. If discovery fails, the site bundle structure changed; update `scripts/crawl/discover.ts` and its tests instead of adding fragile regexes.
 2. Inspect `meta/broken-links.json`. It should normally be `[]`.
 3. Run `pnpm docs:build`, then check a component page, a token-table page, and the VitePress sidebar.
-4. If token modules changed, verify `docs/.vitepress/data/token-tables/` and the generated `::: token-table` blocks.
+4. If token modules changed, verify `.vitepress/data/token-tables/` and the generated `::: token-table` blocks.
 
 ### Change HTML → Markdown conversion
 
@@ -66,14 +66,14 @@ pnpm exec tsc --noEmit
 
 - Data fetch/normalization: `scripts/crawl/dsdb.ts`, `scripts/crawl/tokens.ts`.
 - Markdown representation: `scripts/crawl/markdown/tokens.ts`.
-- VitePress rendering: `docs/.vitepress/markdown/token-table.ts`, `docs/.vitepress/theme/components/TokenTable.vue`.
+- VitePress rendering: `.vitepress/markdown/token-table.ts`, `.vitepress/theme/components/TokenTable.vue`.
 - Run `pnpm crawl build` (full) so all 60 tables/data files are regenerated, then `pnpm docs:build`.
 - Check aliases, contexts, shape/composite motion values, and that every `.md` table remains readable without Vue.
 - Do not edit generated token JSON by hand; change the normalizer and rebuild.
 
 ### Change sidebar or theme
 
-- Sidebar data: `docs/.vitepress/sidebar.ts`; theme: `docs/.vitepress/theme/`.
+- Sidebar data: `.vitepress/sidebar.ts`; theme: `.vitepress/theme/`.
 - Component categories come from the original m3 navigation tree and are intentionally hardcoded. Add a fallback for new pages rather than losing them.
 - Multi-tab pages keep hidden tab children for active-route matching; CSS hides them. Do not display Overview/Specs/Guidelines/Accessibility as sidebar nodes.
 - Only the active page's ancestor chain should be expanded.
@@ -107,5 +107,5 @@ Also check:
 - `--only` preserves `skills/material-design/references/README.md`, `references/index.md`, and `meta/pages.json`; it is not a full publication build.
 - The Carbon JSON endpoint does not return ETags, so a full sync refetches the 86 page JSONs; media/token raw files are cache-first.
 - Raw token modules are 5–20 MB each. Fetching all of them is expected on a full build, but do not commit them.
-- The VitePress custom container is not CommonMark; `docs/README.md` is GitHub-oriented and excluded from the VitePress build.
+- The VitePress custom container is not CommonMark; `skills/material-design/references/README.md` is GitHub-oriented and excluded from the VitePress build.
 - The source page footer/license says Material 3 content and imagery are available under Apache 2.0 or CC BY 4.0; keep attribution and change notes current.
