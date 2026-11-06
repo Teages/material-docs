@@ -43,7 +43,15 @@ const markdownHref = computed(() => {
       <span class="page-link-icon source-link-icon" aria-hidden="true" />
       View original on {{ sourceHost }}
     </a>
-    <a v-if="markdownHref" class="page-link" :href="markdownHref">
+    <!-- `target` opts out of VitePress' SPA link interception, which would
+         rewrite `.md` to `.md.html` and 404. -->
+    <a
+      v-if="markdownHref"
+      class="page-link"
+      :href="markdownHref"
+      target="_blank"
+      rel="noreferrer noopener"
+    >
       <span class="page-link-icon markdown-link-icon" aria-hidden="true" />
       View as Markdown
     </a>
