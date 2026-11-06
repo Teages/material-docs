@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import DefaultTheme from 'vitepress/theme'
-import SourceLink from './components/SourceLink.vue'
+import PageLinks from './components/PageLinks.vue'
 
 const { Layout } = DefaultTheme
 </script>
@@ -8,7 +8,7 @@ const { Layout } = DefaultTheme
 <template>
   <Layout>
     <template #doc-footer-before>
-      <SourceLink />
+      <PageLinks />
     </template>
   </Layout>
 </template>

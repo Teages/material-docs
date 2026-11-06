@@ -15,20 +15,24 @@
 }
 
 /*
- * "View original" link in the doc footer, mirroring VitePress' edit link.
- * The source URL comes from the page frontmatter (`source`).
+ * Footer links ("View original", "View as Markdown"), mirroring VitePress'
+ * edit link. The source URL comes from the page frontmatter (`source`);
+ * the Markdown URL is the page path with a `.md` suffix.
  */
-.source-link {
+.page-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
   padding-bottom: 1.125rem;
 }
 
 @media (min-width: 40rem) {
-  .source-link {
+  .page-links {
     padding-bottom: 0.875rem;
   }
 }
 
-.source-link-button {
+.page-link {
   display: flex;
   align-items: center;
   border: 0;
@@ -39,17 +43,25 @@
   transition: color 0.25s;
 }
 
-.source-link-button:hover {
+.page-link:hover {
   color: var(--vp-c-brand-2);
 }
 
-.source-link-icon {
+.page-link-icon {
   width: 1em;
   height: 1em;
   margin-inline-end: 0.5rem;
   background-color: currentColor;
+}
+
+.source-link-icon {
   mask: var(--vp-icon-external-link) no-repeat center / contain;
   -webkit-mask: var(--vp-icon-external-link) no-repeat center / contain;
+}
+
+.markdown-link-icon {
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Cpath d='M8 13h8M8 17h5'/%3E%3C/svg%3E") no-repeat center / contain;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Cpath d='M8 13h8M8 17h5'/%3E%3C/svg%3E") no-repeat center / contain;
 }
 
 /*

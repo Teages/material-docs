@@ -36,3 +36,4 @@ cache/                    raw JSON, HTML snapshots, original images (not committ
 - `get-started`, `search.html`, and the blog are not mirrored yet; links point to the live site.
 - Token-table Markdown includes the default context, alias chains, and single-dimension context differences; the full matrix is available in the interactive view and JSON.
 - Front-end changes to the site may break route-manifest extraction; `discover` will fail with a clear error.
+- Every built page also ships as raw Markdown (`/components/buttons/overview.md`), next to `llms.txt` and `llms-full.txt`. `vitepress-plugin-llms` generates them; `.vitepress/llms.ts` serves the source files in dev and rewrites image links to the hashed build assets.

@@ -3,6 +3,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 import type { Plugin } from 'vite'
+import llmstxt from 'vitepress-plugin-llms'
+import { captureBuildAssets, rewriteGeneratedMarkdown, serveMarkdownSources } from './llms.ts'
 import { tokenTablePlugin } from './markdown/token-table.ts'
 import { buildSidebar } from './sidebar.ts'
 
@@ -68,8 +70,25 @@ export default defineConfig({
       md.use(tokenTablePlugin)
     },
   },
+  async buildEnd(siteConfig) {
+    // `vitepress-plugin-llms` copies image URLs verbatim; point them at the
+    // hashed assets Vite emitted so the raw Markdown works offline too.
+    await rewriteGeneratedMarkdown(siteConfig)
+  },
   vite: {
-    plugins: [serveRootAssets()],
+    plugins: [
+      serveMarkdownSources(),
+      llmstxt({
+        // The site excludes README.md too; the hidden hint is redundant here.
+        ignoreFiles: ['README.md'],
+        injectLLMHint: false,
+        // Keep `<video>` embeds and `<br>` line breaks: the crawl keeps videos
+        // as links to the source site, so stripping HTML would drop them.
+        stripHTML: false,
+      }),
+      serveRootAssets(),
+      captureBuildAssets(),
+    ],
     build: {
       assetsInlineLimit: 0,
       chunkSizeWarningLimit: 1000,
