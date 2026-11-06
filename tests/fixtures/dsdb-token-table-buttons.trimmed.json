@@ -1,0 +1,1010 @@
+{
+  "system": {
+    "name": "designSystems/20543ce18892f7d9",
+    "displayName": "Google Material 3",
+    "tokenSets": [
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878",
+        "tokenSetName": "md.comp.button.filled",
+        "displayName": "Button - Color - Filled",
+        "description": "For filled buttons.",
+        "order": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3",
+        "tokenSetName": "md.comp.button.small",
+        "displayName": "Button - Size - Small",
+        "description": "For small buttons.",
+        "order": 1
+      }
+    ],
+    "tokens": [
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/tokens/28a5ce4781ad3622",
+        "tokenName": "md.comp.button.filled.container.color",
+        "displayName": "Button filled container color",
+        "displayGroup": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/displayGroups/32a9345b4bb41b61",
+        "tokenValueType": "COLOR"
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/tokens/47b82cd5a9751a4f",
+        "tokenName": "md.comp.button.filled.label-text.color",
+        "displayName": "Button filled label color",
+        "displayGroup": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/displayGroups/32a9345b4bb41b61",
+        "orderInDisplayGroup": 5,
+        "tokenValueType": "COLOR"
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/tokens/00ea8e4c484ea42b",
+        "tokenName": "md.comp.button.filled.disabled.container.opacity",
+        "displayName": "Button filled disabled container opacity",
+        "displayGroup": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/displayGroups/78fb709fdd07f423",
+        "orderInDisplayGroup": 2,
+        "tokenValueType": "OPACITY"
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3/tokens/4f49cb1867bb2c78",
+        "tokenName": "md.comp.button.small.container.height",
+        "displayName": "Button small container height",
+        "orderInDisplayGroup": 1,
+        "tokenValueType": "LENGTH"
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3/tokens/220d72ae9f4f508c",
+        "tokenName": "md.comp.button.small.label-text",
+        "displayName": "Button small label size",
+        "orderInDisplayGroup": 3,
+        "tokenValueType": "TYPOGRAPHY"
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3/tokens/529818b50bf196f7",
+        "tokenName": "md.comp.button.small.container.shape.round",
+        "displayName": "Button small shape round",
+        "orderInDisplayGroup": 5,
+        "tokenValueType": "SHAPE"
+      }
+    ],
+    "displayGroups": [
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/displayGroups/32a9345b4bb41b61",
+        "displayName": "Enabled",
+        "orderInParentTokenSet": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/displayGroups/78fb709fdd07f423",
+        "displayName": "Disabled",
+        "orderInParentTokenSet": 2
+      }
+    ],
+    "contextTagGroups": [
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4f5f6fdf18dc6a0d",
+        "displayName": "Language height",
+        "contextTagGroupName": "language.height",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/4f5f6fdf18dc6a0d/tags/545fa31f1fe2ebc5",
+        "specificity": 10
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/60f04c068cdc9df1",
+        "displayName": "iOS weight setting",
+        "contextTagGroupName": "ios.weight.setting",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/60f04c068cdc9df1/tags/274228fef47e09cd",
+        "specificity": 9
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/52cccd4de09e6aab",
+        "displayName": "iOS dark theme elevation",
+        "contextTagGroupName": "ios.dark.theme.elevation",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/52cccd4de09e6aab/tags/3a068385f8762e81",
+        "specificity": 8
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac",
+        "displayName": "Contrast",
+        "contextTagGroupName": "contrast",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee",
+        "specificity": 7
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/05a6e4abf1ea4492",
+        "displayName": "Motion scheme",
+        "contextTagGroupName": "motion.scheme",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/05a6e4abf1ea4492/tags/35e77684f189a665",
+        "specificity": 5
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf",
+        "displayName": "Font",
+        "contextTagGroupName": "font",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf/tags/2ffdc5643e3613d7",
+        "specificity": 6
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9",
+        "displayName": "Audience",
+        "contextTagGroupName": "audience",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/4fa3c9edf61f5705",
+        "specificity": 3
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d",
+        "displayName": "Platform",
+        "contextTagGroupName": "platform",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+        "specificity": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c",
+        "displayName": "Theme",
+        "contextTagGroupName": "theme",
+        "defaultTag": "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+        "specificity": 1
+      }
+    ],
+    "tags": [
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4f5f6fdf18dc6a0d/tags/545fa31f1fe2ebc5",
+        "displayName": "Small",
+        "tagName": "small",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4f5f6fdf18dc6a0d/tags/4af0dc381bb85131",
+        "displayName": "Large",
+        "tagName": "large",
+        "tagOrder": 3
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4f5f6fdf18dc6a0d/tags/4ba8cad2ecff0936",
+        "displayName": "Medium",
+        "tagName": "medium",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4f5f6fdf18dc6a0d/tags/18176512fe53de59",
+        "displayName": "Extra large",
+        "tagName": "extra.large",
+        "tagOrder": 4
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/60f04c068cdc9df1/tags/274228fef47e09cd",
+        "displayName": "Default",
+        "tagName": "default",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/60f04c068cdc9df1/tags/2632f6c814786d5e",
+        "displayName": "Bold",
+        "tagName": "bold",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/52cccd4de09e6aab/tags/2836f0b451e06a40",
+        "displayName": "Elevated",
+        "tagName": "elevated",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/52cccd4de09e6aab/tags/3a068385f8762e81",
+        "displayName": "None",
+        "tagName": "none",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/4fa3c9edf61f5705",
+        "displayName": "1P Baseline",
+        "tagName": "1p.baseline",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a",
+        "displayName": "Medium contrast",
+        "tagName": "medium.contrast",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee",
+        "displayName": "Default",
+        "tagName": "default",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+        "displayName": "High contrast",
+        "tagName": "high.contrast",
+        "tagOrder": 3
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf/tags/394ae460b11f166e",
+        "displayName": "iOS bold",
+        "tagName": "ios.bold",
+        "tagOrder": 3
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/05a6e4abf1ea4492/tags/35e77684f189a665",
+        "displayName": "Standard",
+        "tagName": "standard",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/05a6e4abf1ea4492/tags/2b2a274e68d0a18d",
+        "displayName": "Expressive",
+        "tagName": "expressive",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf/tags/706d14a5e60ed83c",
+        "displayName": "Variable",
+        "tagName": "variable",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf/tags/2ffdc5643e3613d7",
+        "displayName": "Static",
+        "tagName": "static",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/507a0c4397714e19",
+        "displayName": "Compose",
+        "tagName": "compose",
+        "tagOrder": 4
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+        "displayName": "3P",
+        "tagName": "3p",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/6462592fc6259671",
+        "displayName": "Web",
+        "tagName": "web",
+        "tagOrder": 3
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+        "displayName": "iOS",
+        "tagName": "ios",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+        "displayName": "Android",
+        "tagName": "android",
+        "tagOrder": 1
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+        "displayName": "Dark",
+        "tagName": "dark",
+        "tagOrder": 2
+      },
+      {
+        "name": "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+        "displayName": "Light",
+        "tagName": "light",
+        "tagOrder": 1
+      }
+    ],
+    "components": [
+      {
+        "name": "designSystems/20543ce18892f7d9/components/1c4257f8804f9478",
+        "displayName": "Buttons",
+        "tokenSets": [
+          "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3",
+          "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878"
+        ]
+      }
+    ],
+    "contextualReferenceTrees": {
+      "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/tokens/28a5ce4781ad3622": {
+        "contextualReferenceTree": [
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary95"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.9647059,
+                "green": 0.92941177,
+                "blue": 1,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary20"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.21960784,
+                "green": 0.11764706,
+                "blue": 0.44705883,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary90"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.91764706,
+                "green": 0.8666667,
+                "blue": 1,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary30"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.30980393,
+                "green": 0.21568628,
+                "blue": 0.54509807,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary80"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.8156863,
+                "green": 0.7372549,
+                "blue": 1,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.container.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary40"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.40392157,
+                "green": 0.3137255,
+                "blue": 0.6431373,
+                "alpha": 1
+              }
+            }
+          }
+        ]
+      },
+      "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/tokens/47b82cd5a9751a4f": {
+        "contextualReferenceTree": [
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary0"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary10"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.12941177,
+                "blue": 0.3647059,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/09796f92043e755d",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary100"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/1ca41c4e911a4a2a",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary100"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "undefined": true
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/385fd5fa7fd3edeb",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary20"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 0.21960784,
+                "green": 0.11764706,
+                "blue": 0.44705883,
+                "alpha": 1
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+              "designSystems/20543ce18892f7d9/contextTagGroups/382f29e657e86b8c/tags/215f4693b82ba1df",
+              "designSystems/20543ce18892f7d9/contextTagGroups/4b59384f45a36dac/tags/33f628e37aed5bee"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.label-text.color",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.color.on-primary",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.ref.palette.primary100"
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1,
+                "alpha": 1
+              }
+            }
+          }
+        ]
+      },
+      "designSystems/20543ce18892f7d9/tokenSets/37531e3c0f2a5878/tokens/00ea8e4c484ea42b": {
+        "contextualReferenceTree": [
+          {
+            "referenceTree": {
+              "tokenName": "md.comp.button.filled.disabled.container.opacity"
+            },
+            "resolvedValue": {
+              "opacity": 0.1
+            }
+          }
+        ]
+      },
+      "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3/tokens/4f49cb1867bb2c78": {
+        "contextualReferenceTree": [
+          {
+            "referenceTree": {
+              "tokenName": "md.comp.button.small.container.height"
+            },
+            "resolvedValue": {
+              "length": {
+                "value": 40,
+                "unit": "DIPS"
+              }
+            }
+          }
+        ]
+      },
+      "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3/tokens/220d72ae9f4f508c": {
+        "contextualReferenceTree": [
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/0d7ad1717e7d7c59",
+              "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf/tags/2ffdc5643e3613d7",
+              "designSystems/20543ce18892f7d9/contextTagGroups/60f04c068cdc9df1/tags/274228fef47e09cd"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.small.label-text",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.typescale.label-large",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.sys.typescale.label-large.font",
+                      "fieldNames": [
+                        "font_names"
+                      ],
+                      "childNodes": [
+                        {
+                          "tokenName": "md.ref.typeface.brand"
+                        }
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.weight",
+                      "fieldNames": [
+                        "font_weight"
+                      ],
+                      "childNodes": [
+                        {
+                          "tokenName": "md.ref.typeface.weight-medium"
+                        }
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.size",
+                      "fieldNames": [
+                        "font_size"
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.line-height",
+                      "fieldNames": [
+                        "line_height"
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.tracking",
+                      "fieldNames": [
+                        "font_tracking"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "type": {
+                "fontNames": {
+                  "values": [
+                    "Roboto"
+                  ]
+                },
+                "fontWeight": 500,
+                "fontSize": {
+                  "value": 14,
+                  "unit": "POINTS"
+                },
+                "fontTracking": {
+                  "value": 0.1,
+                  "unit": "POINTS"
+                },
+                "lineHeight": {
+                  "value": 20,
+                  "unit": "POINTS"
+                }
+              }
+            }
+          },
+          {
+            "contextTags": [
+              "designSystems/20543ce18892f7d9/contextTagGroups/38657353fa5c2ab9/tags/0b5c40268cdb2499",
+              "designSystems/20543ce18892f7d9/contextTagGroups/09bf0256851f709d/tags/551c49a8fb34dcb9",
+              "designSystems/20543ce18892f7d9/contextTagGroups/3397b1a67a15bfaf/tags/2ffdc5643e3613d7"
+            ],
+            "referenceTree": {
+              "tokenName": "md.comp.button.small.label-text",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.typescale.label-large",
+                  "childNodes": [
+                    {
+                      "tokenName": "md.sys.typescale.label-large.font",
+                      "fieldNames": [
+                        "font_names"
+                      ],
+                      "childNodes": [
+                        {
+                          "tokenName": "md.ref.typeface.plain"
+                        }
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.weight",
+                      "fieldNames": [
+                        "font_weight"
+                      ],
+                      "childNodes": [
+                        {
+                          "tokenName": "md.ref.typeface.weight-medium"
+                        }
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.size",
+                      "fieldNames": [
+                        "font_size"
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.line-height",
+                      "fieldNames": [
+                        "line_height"
+                      ]
+                    },
+                    {
+                      "tokenName": "md.sys.typescale.label-large.tracking",
+                      "fieldNames": [
+                        "font_tracking"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "resolvedValue": {
+              "type": {
+                "fontNames": {
+                  "values": [
+                    "Roboto"
+                  ]
+                },
+                "fontWeight": 500,
+                "fontSize": {
+                  "value": 14,
+                  "unit": "POINTS"
+                },
+                "fontTracking": {
+                  "value": 0.1,
+                  "unit": "POINTS"
+                },
+                "lineHeight": {
+                  "value": 20,
+                  "unit": "POINTS"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "designSystems/20543ce18892f7d9/tokenSets/2cea6e0fece863b3/tokens/529818b50bf196f7": {
+        "contextualReferenceTree": [
+          {
+            "referenceTree": {
+              "tokenName": "md.comp.button.small.container.shape.round",
+              "childNodes": [
+                {
+                  "tokenName": "md.sys.shape.corner.full"
+                }
+              ]
+            },
+            "resolvedValue": {
+              "shape": {
+                "family": "SHAPE_FAMILY_CIRCULAR"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

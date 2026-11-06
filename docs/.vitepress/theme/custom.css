@@ -1,0 +1,77 @@
+.vp-doc video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.vp-doc img {
+  border-radius: 6px;
+}
+
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+/*
+ * "View original" link in the doc footer, mirroring VitePress' edit link.
+ * The source URL comes from the page frontmatter (`source`).
+ */
+.source-link {
+  padding-bottom: 1.125rem;
+}
+
+@media (min-width: 40rem) {
+  .source-link {
+    padding-bottom: 0.875rem;
+  }
+}
+
+.source-link-button {
+  display: flex;
+  align-items: center;
+  border: 0;
+  line-height: 2.2857143;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--vp-c-brand-1);
+  transition: color 0.25s;
+}
+
+.source-link-button:hover {
+  color: var(--vp-c-brand-2);
+}
+
+.source-link-icon {
+  width: 1em;
+  height: 1em;
+  margin-inline-end: 0.5rem;
+  background-color: currentColor;
+  mask: var(--vp-icon-external-link) no-repeat center / contain;
+  -webkit-mask: var(--vp-icon-external-link) no-repeat center / contain;
+}
+
+/*
+ * Page nodes with tabs (Buttons, Cards, ...) keep the tab links in the sidebar
+ * data so VitePress can match the active tab route. They are navigation
+ * implementation details, not sidebar entries: hide the tab list and caret,
+ * and highlight the page title for any tab.
+ */
+.VPSidebarItem.collapsible.is-link > .items {
+  display: none !important;
+}
+
+.VPSidebarItem.collapsible.is-link > .item > .caret {
+  display: none !important;
+}
+
+.VPSidebarItem.collapsible.is-link.is-active > .item .link > .text,
+.VPSidebarItem.collapsible.is-link.has-active > .item .link > .text {
+  color: var(--vp-c-brand-1);
+}
+
+.VPSidebarItem.collapsible.is-link.is-active > .item > .indicator,
+.VPSidebarItem.collapsible.is-link.has-active > .item > .indicator {
+  background-color: var(--vp-c-brand-1);
+}

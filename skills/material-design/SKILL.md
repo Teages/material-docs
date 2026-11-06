@@ -1,0 +1,39 @@
+---
+name: material-design
+description: Apply Material Design 3 guidelines, component selection, accessibility requirements, color, typography, shape, motion, and design tokens from this offline mirror. Use when designing or implementing UI that should follow Material 3 or M3 Expressive, or when the user mentions a Material component, color role, or design token.
+license: Apache-2.0 OR CC-BY-4.0
+---
+
+# Material Design 3
+
+Pages and images in this directory are the offline Material Design 3 reference. Read the page that answers the question. Measurements, color values, and token names come from that page.
+
+## Find a page
+
+1. Open `references/README.md`.
+2. Choose a section: Foundations, Styles, Components, or Develop.
+3. Open the linked file. Paths in the catalog are relative to `references/`.
+
+Skip `references/index.md`. That file is the website homepage, and its links are site routes.
+
+## Which file to open
+
+- Choosing a component: the catalog description, then `overview`
+- Usage, placement, and Do / Don't: `guidelines`
+- Size, shape, color, spacing, and tokens: `specs`
+- Accessibility requirements: `accessibility`, then the relevant Foundations page for contrast, structure, or focus
+- Platform implementation: `references/develop/` after the design decision
+
+## Figures
+
+`::: tip Do`, `::: danger Don't`, and `::: warning Caution` often contain an image and a short caption. Open the image when the caption does not state the rule. Image links are relative to the page and point at `assets/` next to `references/`.
+
+## Tokens
+
+Use the table in the page. Keep `Unresolved` as unresolved. The table has the default context, the alias chain, and values that change when one context differs. The website's full context matrix is not in this skill.
+
+Videos stay at their remote URL unless this copy was built with videos downloaded.
+
+## Cite
+
+Quote the `source` URL from the page frontmatter.

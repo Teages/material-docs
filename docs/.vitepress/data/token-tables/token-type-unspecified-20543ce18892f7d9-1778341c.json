@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "token-type-unspecified-20543ce18892f7d9-1778341c",
+  "title": "State opacities",
+  "moduleType": "TOKEN_TYPE_UNSPECIFIED",
+  "resourceName": "designSystems/20543ce18892f7d9",
+  "source": "https://m3.material.io/foundations/interaction/states/state-layers",
+  "dataKey": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9",
+  "contextGroups": [{"name":"theme","label":"Theme","selected":"light","options":[{"name":"light","label":"Light"}],"offered":false},{"name":"platform","label":"Platform","selected":"android","options":[{"name":"android","label":"Android"}],"offered":false},{"name":"audience","label":"Audience","selected":"1p.baseline","options":[{"name":"1p.baseline","label":"1P Baseline"}],"offered":false},{"name":"motion.scheme","label":"Motion scheme","selected":"standard","options":[{"name":"standard","label":"Standard"}],"offered":false},{"name":"font","label":"Font","selected":"static","options":[{"name":"static","label":"Static"}],"offered":false},{"name":"contrast","label":"Contrast","selected":"default","options":[{"name":"default","label":"Default"}],"offered":false},{"name":"ios.dark.theme.elevation","label":"iOS dark theme elevation","selected":"none","options":[{"name":"none","label":"None"}],"offered":false},{"name":"ios.weight.setting","label":"iOS weight setting","selected":"default","options":[{"name":"default","label":"Default"}],"offered":false},{"name":"language.height","label":"Language height","selected":"small","options":[{"name":"small","label":"Small"}],"offered":false}],
+  "contexts": [{"key":"","label":"Default","tags":{"theme":"light","platform":"android","audience":"1p.baseline","motion.scheme":"standard","font":"static","contrast":"default","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}}],
+  "unmatchedSets": [],
+  "unmatchedContexts": [],
+  "stats": {"tokens":5,"unresolved":0},
+  "sets": [
+    {"name":"md.sys.state","label":"State opacities","description":"Opacity values for state layers.","groups":[
+      {"label":"All tokens","tokens":[
+        {"name":"md.sys.state.dragged.state-layer-opacity","label":"Dragged state layer opacity","type":"OPACITY","values":[{"refs":[],"text":"0.16","resolved":true}],"byContext":[0]},
+        {"name":"md.sys.state.pressed.state-layer-opacity","label":"Pressed state layer opacity","type":"OPACITY","values":[{"refs":[],"text":"0.1","resolved":true}],"byContext":[0]},
+        {"name":"md.sys.state.focus.state-layer-opacity","label":"Focus state layer opacity","type":"OPACITY","values":[{"refs":[],"text":"0.1","resolved":true}],"byContext":[0]},
+        {"name":"md.sys.state.hover.state-layer-opacity","label":"Hover state layer opacity","type":"OPACITY","values":[{"refs":[],"text":"0.08","resolved":true}],"byContext":[0]},
+        {"name":"md.sys.state.disabled.state-layer-opacity","label":"Disabled state layer opacity","type":"OPACITY","values":[{"refs":[],"text":"0.38","resolved":true}],"byContext":[0]}
+      ]}
+    ]}
+  ]
+}

@@ -5,3 +5,11 @@ dist
 .eslintcache
 *.log*
 *.env*
+
+# crawl cache (raw JSON, raw HTML, downloaded originals) — regenerable, not committed
+cache/
+.tmp/
+
+# VitePress build artifacts
+docs/.vitepress/cache/
+docs/.vitepress/dist/

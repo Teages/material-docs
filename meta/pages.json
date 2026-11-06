@@ -1,0 +1,3354 @@
+{
+  "site": "https://m3.material.io",
+  "carbonVersion": "2026-10-13_06-10-19",
+  "dataModuleVersion": "1789970763497130",
+  "pages": [
+    {
+      "slug": "develop",
+      "carbonPath": "m3/pages/develop",
+      "fileId": "c3d29ede-a66a-427b-8efc-afe353e8d513.json",
+      "title": "Develop",
+      "headerTitle": "Develop",
+      "description": "Implement Material Design with code and developer documentation for Jetpack Compose, Android Views, Flutter, and the web",
+      "section": "develop",
+      "sourceUrl": "https://m3.material.io/develop",
+      "updated": "2026-07-22T02:01:04.752Z",
+      "pageCanonId": "c3d29ede-a66a-427b-8efc-afe353e8d513",
+      "headerImage": "skills/material-design/assets/images/aeaed55c-mroejyqi-develop.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "",
+          "file": "skills/material-design/references/develop.md",
+          "sourceUrl": "https://m3.material.io/develop"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/develop.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "develop/android/mdc-android",
+      "carbonPath": "m3/pages/mdc-android",
+      "fileId": "dc7f3bb6-9507-43d3-b8f8-7c68888fc7fa.json",
+      "title": "Android Views (MDC-Android)",
+      "headerTitle": "Android Views (MDC-Android)",
+      "description": "Modular and customizable code for building Android products.",
+      "section": "develop",
+      "sourceUrl": "https://m3.material.io/develop/android/mdc-android",
+      "updated": "2026-08-04T11:11:59.907Z",
+      "pageCanonId": "dc7f3bb6-9507-43d3-b8f8-7c68888fc7fa",
+      "headerImage": "skills/material-design/assets/images/cbf4290d-mrod19az-mdc-android.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/develop/android/mdc-android.md",
+          "sourceUrl": "https://m3.material.io/develop/android/mdc-android"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/develop/android/mdc-android.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "develop/android/jetpack-compose",
+      "carbonPath": "m3/pages/jetpack-compose",
+      "fileId": "dfec5d08-385a-4b2d-ad23-e44cc3410cef.json",
+      "title": "Jetpack Compose",
+      "headerTitle": "Jetpack Compose",
+      "description": "Android's modern toolkit for building native UI using Material 3",
+      "section": "develop",
+      "sourceUrl": "https://m3.material.io/develop/android/jetpack-compose",
+      "updated": "2026-07-28T07:03:05.793Z",
+      "pageCanonId": "dfec5d08-385a-4b2d-ad23-e44cc3410cef",
+      "headerImage": "skills/material-design/assets/images/9aac1164-mrod22lr-jetpack-compose.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/develop/android/jetpack-compose.md",
+          "sourceUrl": "https://m3.material.io/develop/android/jetpack-compose"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/develop/android/jetpack-compose.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "develop/flutter",
+      "carbonPath": "m3/pages/flutter",
+      "fileId": "d1fb318b-1f4a-43bf-b3b5-35543257b935.json",
+      "title": "Flutter",
+      "headerTitle": "Flutter",
+      "description": "A framework for building beautiful, natively compiled applications from a single codebase. Support is available for Material Design 3.",
+      "section": "develop",
+      "sourceUrl": "https://m3.material.io/develop/flutter",
+      "updated": "2026-07-17T05:06:20.633Z",
+      "pageCanonId": "d1fb318b-1f4a-43bf-b3b5-35543257b935",
+      "headerImage": "skills/material-design/assets/images/72af664a-mrod31eo-flutter.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/develop/flutter.md",
+          "sourceUrl": "https://m3.material.io/develop/flutter"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/develop/flutter.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "develop/web",
+      "carbonPath": "m3/pages/web",
+      "fileId": "510dbdc8-6dae-4e5e-8d5f-dd93176cc7dd.json",
+      "title": "Web",
+      "headerTitle": "Web",
+      "description": "Material Web is Google’s component library for building applications that work in any web framework.",
+      "section": "develop",
+      "sourceUrl": "https://m3.material.io/develop/web",
+      "updated": "2026-07-17T05:36:33.730Z",
+      "pageCanonId": "510dbdc8-6dae-4e5e-8d5f-dd93176cc7dd",
+      "headerImage": "skills/material-design/assets/images/649a2229-mrod4hrb-web.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/develop/web.md",
+          "sourceUrl": "https://m3.material.io/develop/web"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/develop/web.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations",
+      "carbonPath": "m3/pages/foundations",
+      "fileId": "4b25a580-a734-4c2c-9f51-90c7431d2a66.json",
+      "title": "Foundations",
+      "headerTitle": "Foundations",
+      "description": "Foundations inform the basis of any great user interface, from accessibility standards to essential patterns for layout and interaction.",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations",
+      "updated": "2026-07-17T05:06:20.337Z",
+      "pageCanonId": "4b25a580-a734-4c2c-9f51-90c7431d2a66",
+      "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations.md",
+          "sourceUrl": "https://m3.material.io/foundations"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/overview",
+      "carbonPath": "m3/pages/overview",
+      "fileId": "4101047f-0a57-42f9-b537-2f1dcd7d1fa7.json",
+      "title": "Overview",
+      "headerTitle": "Overview",
+      "description": "Accessible design enables users with diverse abilities to navigate, understand, and enjoy a UI",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/overview",
+      "updated": "2026-07-17T05:27:26.725Z",
+      "pageCanonId": "4101047f-0a57-42f9-b537-2f1dcd7d1fa7",
+      "headerImage": "skills/material-design/assets/images/5f73260c-mrodc2bu-accessibility.webp",
+      "tabs": [
+        {
+          "label": "Principles",
+          "slug": "principles",
+          "file": "skills/material-design/references/foundations/overview/principles.md",
+          "sourceUrl": "https://m3.material.io/foundations/overview/principles"
+        },
+        {
+          "label": "Assistive technology",
+          "slug": "assistive-technology",
+          "file": "skills/material-design/references/foundations/overview/assistive-technology.md",
+          "sourceUrl": "https://m3.material.io/foundations/overview/assistive-technology"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/overview/principles.md",
+        "skills/material-design/references/foundations/overview/assistive-technology.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/designing",
+      "carbonPath": "m3/pages/designing",
+      "fileId": "d352451b-8348-4816-abac-4d7983f72f88.json",
+      "title": "Designing",
+      "headerTitle": "Designing",
+      "description": "Implement intuitive, accessible layouts, considering structure, color, and flow",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/designing",
+      "updated": "2026-07-17T05:01:47.617Z",
+      "pageCanonId": "d352451b-8348-4816-abac-4d7983f72f88",
+      "headerImage": "skills/material-design/assets/images/5f73260c-mrodc2bu-accessibility.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/designing/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/designing/overview"
+        },
+        {
+          "label": "Color contrast",
+          "slug": "color-contrast",
+          "file": "skills/material-design/references/foundations/designing/color-contrast.md",
+          "sourceUrl": "https://m3.material.io/foundations/designing/color-contrast"
+        },
+        {
+          "label": "Structure",
+          "slug": "structure",
+          "file": "skills/material-design/references/foundations/designing/structure.md",
+          "sourceUrl": "https://m3.material.io/foundations/designing/structure"
+        },
+        {
+          "label": "Flow",
+          "slug": "flow",
+          "file": "skills/material-design/references/foundations/designing/flow.md",
+          "sourceUrl": "https://m3.material.io/foundations/designing/flow"
+        },
+        {
+          "label": "Elements",
+          "slug": "elements",
+          "file": "skills/material-design/references/foundations/designing/elements.md",
+          "sourceUrl": "https://m3.material.io/foundations/designing/elements"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/designing/overview.md",
+        "skills/material-design/references/foundations/designing/color-contrast.md",
+        "skills/material-design/references/foundations/designing/structure.md",
+        "skills/material-design/references/foundations/designing/flow.md",
+        "skills/material-design/references/foundations/designing/elements.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/writing",
+      "carbonPath": "m3/pages/writing-and-text",
+      "fileId": "672aa1bf-2faf-4bf9-b0b5-7a9d782da071.json",
+      "title": "Writing and text",
+      "headerTitle": "Writing and text",
+      "description": "Ensure text is helpful, clear, and resilient to change",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/writing",
+      "updated": "2026-07-17T05:36:35.129Z",
+      "pageCanonId": "672aa1bf-2faf-4bf9-b0b5-7a9d782da071",
+      "headerImage": "skills/material-design/assets/images/5f73260c-mrodc2bu-accessibility.webp",
+      "tabs": [
+        {
+          "label": "Best practices",
+          "slug": "best-practices",
+          "file": "skills/material-design/references/foundations/writing/best-practices.md",
+          "sourceUrl": "https://m3.material.io/foundations/writing/best-practices"
+        },
+        {
+          "label": "Text truncation",
+          "slug": "text-truncation",
+          "file": "skills/material-design/references/foundations/writing/text-truncation.md",
+          "sourceUrl": "https://m3.material.io/foundations/writing/text-truncation"
+        },
+        {
+          "label": "Text resizing",
+          "slug": "text-resizing",
+          "file": "skills/material-design/references/foundations/writing/text-resizing.md",
+          "sourceUrl": "https://m3.material.io/foundations/writing/text-resizing"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/writing/best-practices.md",
+        "skills/material-design/references/foundations/writing/text-truncation.md",
+        "skills/material-design/references/foundations/writing/text-resizing.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/content-design/overview",
+      "carbonPath": "m3/pages/content-overview",
+      "fileId": "e34bf326-f486-4b48-8b76-db3b0ce8a7a7.json",
+      "title": "Content design",
+      "headerTitle": "Content design",
+      "description": "UX writing and information design make UIs easy to use",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/content-design/overview",
+      "updated": "2026-07-17T05:27:26.453Z",
+      "pageCanonId": "e34bf326-f486-4b48-8b76-db3b0ce8a7a7",
+      "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/content-design/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/overview"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/content-design/overview.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/content-design/alt-text",
+      "carbonPath": "m3/pages/alt-text",
+      "fileId": "5a576ba1-d2c8-4708-a167-2a10d0260f72.json",
+      "title": "Alt text",
+      "headerTitle": "Alt text",
+      "description": "Effective alt text describes the meaning and context of images for screen reader users",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/content-design/alt-text",
+      "updated": "2026-07-17T04:53:47.324Z",
+      "pageCanonId": "5a576ba1-d2c8-4708-a167-2a10d0260f72",
+      "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/content-design/alt-text.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/alt-text"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/content-design/alt-text.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/content-design/global-writing",
+      "carbonPath": "m3/pages/global-writing",
+      "fileId": "33c706d8-c9b9-4190-a403-d028a56da5cb.json",
+      "title": "Global writing",
+      "headerTitle": "Global writing",
+      "description": "Global writing is easier to read, understand, and translate. This guidance is for all American English that is localized.",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/content-design/global-writing",
+      "updated": "2026-07-17T05:07:22.750Z",
+      "pageCanonId": "33c706d8-c9b9-4190-a403-d028a56da5cb",
+      "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/content-design/global-writing/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/global-writing/overview"
+        },
+        {
+          "label": "Word choice",
+          "slug": "word-choice",
+          "file": "skills/material-design/references/foundations/content-design/global-writing/word-choice.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/global-writing/word-choice"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/content-design/global-writing/overview.md",
+        "skills/material-design/references/foundations/content-design/global-writing/word-choice.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/content-design/notifications",
+      "carbonPath": "m3/pages/notifications",
+      "fileId": "844999f2-e85f-4f25-bca4-6fb422a3853d.json",
+      "title": "Notifications",
+      "headerTitle": "Notifications",
+      "description": "Notifications help people see information they need or want at the right time",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/content-design/notifications",
+      "updated": "2026-07-17T05:27:27.225Z",
+      "pageCanonId": "844999f2-e85f-4f25-bca4-6fb422a3853d",
+      "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/content-design/notifications.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/notifications"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/content-design/notifications.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/content-design/style-guide",
+      "carbonPath": "m3/pages/style-guide",
+      "fileId": "09101f02-d770-422e-ad62-1031f867c1aa.json",
+      "title": "Style guide",
+      "headerTitle": "Style guide",
+      "description": "UI text should be understandable by anyone, anywhere",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/content-design/style-guide",
+      "updated": "2026-08-04T07:53:19.197Z",
+      "pageCanonId": "09101f02-d770-422e-ad62-1031f867c1aa",
+      "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
+      "tabs": [
+        {
+          "label": "UX writing best practices",
+          "slug": "ux-writing-best-practices",
+          "file": "skills/material-design/references/foundations/content-design/style-guide/ux-writing-best-practices.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices"
+        },
+        {
+          "label": "Word choice",
+          "slug": "word-choice",
+          "file": "skills/material-design/references/foundations/content-design/style-guide/word-choice.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/style-guide/word-choice"
+        },
+        {
+          "label": "Grammar and punctuation",
+          "slug": "grammar-and-punctuation",
+          "file": "skills/material-design/references/foundations/content-design/style-guide/grammar-and-punctuation.md",
+          "sourceUrl": "https://m3.material.io/foundations/content-design/style-guide/grammar-and-punctuation"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/content-design/style-guide/ux-writing-best-practices.md",
+        "skills/material-design/references/foundations/content-design/style-guide/word-choice.md",
+        "skills/material-design/references/foundations/content-design/style-guide/grammar-and-punctuation.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/glossary",
+      "carbonPath": "m3/pages/material-a-z",
+      "fileId": "e168c820-1e32-47af-8b0f-8960299aff3c.json",
+      "title": "Material A-Z",
+      "headerTitle": "Material A-Z",
+      "description": "Get to know the key terms and concepts behind Material, from A to Z",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/glossary",
+      "updated": "2026-09-28T10:25:36.597Z",
+      "pageCanonId": "e168c820-1e32-47af-8b0f-8960299aff3c",
+      "headerImage": "skills/material-design/assets/images/8b39c4b9-mroe0hmh-material-a-z.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/glossary.md",
+          "sourceUrl": "https://m3.material.io/foundations/glossary"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/glossary.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/building-for-all",
+      "carbonPath": "m3/pages/building-for-all",
+      "fileId": "3b4b956e-da36-419d-bf59-c1c0455601af.json",
+      "title": "Building for all",
+      "headerTitle": "Building for all",
+      "description": "Building for everyone with everyone",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/building-for-all",
+      "updated": "2026-07-17T04:57:38.755Z",
+      "pageCanonId": "3b4b956e-da36-419d-bf59-c1c0455601af",
+      "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
+      "tabs": [
+        {
+          "label": "User needs",
+          "slug": "user-needs",
+          "file": "skills/material-design/references/foundations/building-for-all/user-needs.md",
+          "sourceUrl": "https://m3.material.io/foundations/building-for-all/user-needs"
+        },
+        {
+          "label": "Co-design",
+          "slug": "co-design",
+          "file": "skills/material-design/references/foundations/building-for-all/co-design.md",
+          "sourceUrl": "https://m3.material.io/foundations/building-for-all/co-design"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/building-for-all/user-needs.md",
+        "skills/material-design/references/foundations/building-for-all/co-design.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/customization",
+      "carbonPath": "m3/pages/customization",
+      "fileId": "d82ab2cd-75e3-4cd0-8117-ff5ccbc8de85.json",
+      "title": "Customizing Material",
+      "headerTitle": "Customizing Material",
+      "description": "Customization creates unique branded products with familiar patterns and accessible interactions",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/customization",
+      "updated": "2026-07-17T04:59:31.042Z",
+      "pageCanonId": "d82ab2cd-75e3-4cd0-8117-ff5ccbc8de85",
+      "headerImage": "skills/material-design/assets/images/ee22fcad-mrodkoqp-customizing-material.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/customization.md",
+          "sourceUrl": "https://m3.material.io/foundations/customization"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/customization.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/design-tokens",
+      "carbonPath": "m3/pages/design-tokens",
+      "fileId": "abae98fd-d828-44f8-bb66-9ee8746f6073.json",
+      "title": "Design tokens",
+      "headerTitle": "Design tokens",
+      "description": "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code.",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/design-tokens",
+      "updated": "2026-07-17T05:01:46.434Z",
+      "pageCanonId": "abae98fd-d828-44f8-bb66-9ee8746f6073",
+      "headerImage": "skills/material-design/assets/images/bb661d10-mrodm4ea-design-tokens.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/design-tokens/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/design-tokens/overview"
+        },
+        {
+          "label": "How to use tokens",
+          "slug": "how-to-use-tokens",
+          "file": "skills/material-design/references/foundations/design-tokens/how-to-use-tokens.md",
+          "sourceUrl": "https://m3.material.io/foundations/design-tokens/how-to-use-tokens"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/design-tokens/overview.md",
+        "skills/material-design/references/foundations/design-tokens/how-to-use-tokens.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/watches",
+      "carbonPath": "m3/pages/watches",
+      "fileId": "ece8884d-3ef7-4f41-af54-9a402b3bd527.json",
+      "title": "Design for watches",
+      "headerTitle": "Design for watches",
+      "description": "Watches have special design considerations and interaction patterns",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/watches",
+      "updated": "2026-07-17T05:36:36.316Z",
+      "pageCanonId": "ece8884d-3ef7-4f41-af54-9a402b3bd527",
+      "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/watches/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/watches/overview"
+        },
+        {
+          "label": "Foundations",
+          "slug": "foundations",
+          "file": "skills/material-design/references/foundations/watches/foundations.md",
+          "sourceUrl": "https://m3.material.io/foundations/watches/foundations"
+        },
+        {
+          "label": "Styles",
+          "slug": "styles",
+          "file": "skills/material-design/references/foundations/watches/styles.md",
+          "sourceUrl": "https://m3.material.io/foundations/watches/styles"
+        },
+        {
+          "label": "Layout",
+          "slug": "layout",
+          "file": "skills/material-design/references/foundations/watches/layout.md",
+          "sourceUrl": "https://m3.material.io/foundations/watches/layout"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/watches/overview.md",
+        "skills/material-design/references/foundations/watches/foundations.md",
+        "skills/material-design/references/foundations/watches/styles.md",
+        "skills/material-design/references/foundations/watches/layout.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/xr/design",
+      "carbonPath": "m3/pages/xr-design",
+      "fileId": "95a7d4f6-3a81-47b3-9e99-083b5daf66be.json",
+      "title": "Design for immersive XR",
+      "headerTitle": "Design for immersive XR",
+      "description": "Resources and guidance for immersive extended reality (XR) devices",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/xr/design",
+      "updated": "2026-07-17T07:32:25.090Z",
+      "pageCanonId": "95a7d4f6-3a81-47b3-9e99-083b5daf66be",
+      "headerImage": "skills/material-design/assets/images/d24f9b3f-mrombasj-hero-image.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/xr/design/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/design/overview"
+        },
+        {
+          "label": "Interaction",
+          "slug": "interaction",
+          "file": "skills/material-design/references/foundations/xr/design/interaction.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/design/interaction"
+        },
+        {
+          "label": "Layout",
+          "slug": "layout",
+          "file": "skills/material-design/references/foundations/xr/design/layout.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/design/layout"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/foundations/xr/design/accessibility.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/design/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/xr/design/overview.md",
+        "skills/material-design/references/foundations/xr/design/interaction.md",
+        "skills/material-design/references/foundations/xr/design/layout.md",
+        "skills/material-design/references/foundations/xr/design/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/xr/components",
+      "carbonPath": "m3/pages/xr-components",
+      "fileId": "eef0dedf-83d1-41d0-a4b0-7072b620e5ac.json",
+      "title": "XR components",
+      "headerTitle": "XR components",
+      "description": "Learn how Material 3 Expressive components adapt to extended reality devices",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/xr/components",
+      "updated": "2026-07-17T07:32:25.430Z",
+      "pageCanonId": "eef0dedf-83d1-41d0-a4b0-7072b620e5ac",
+      "headerImage": "skills/material-design/assets/images/d24f9b3f-mrombasj-hero-image.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/xr/components/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/components/overview"
+        },
+        {
+          "label": "App bars",
+          "slug": "app-bars",
+          "file": "skills/material-design/references/foundations/xr/components/app-bars.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/components/app-bars"
+        },
+        {
+          "label": "Dialogs",
+          "slug": "dialogs",
+          "file": "skills/material-design/references/foundations/xr/components/dialogs.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/components/dialogs"
+        },
+        {
+          "label": "Nav bar",
+          "slug": "nav-bar",
+          "file": "skills/material-design/references/foundations/xr/components/nav-bar.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/components/nav-bar"
+        },
+        {
+          "label": "Nav rail",
+          "slug": "nav-rail",
+          "file": "skills/material-design/references/foundations/xr/components/nav-rail.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/components/nav-rail"
+        },
+        {
+          "label": "Toolbars",
+          "slug": "toolbars",
+          "file": "skills/material-design/references/foundations/xr/components/toolbars.md",
+          "sourceUrl": "https://m3.material.io/foundations/xr/components/toolbars"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/xr/components/overview.md",
+        "skills/material-design/references/foundations/xr/components/app-bars.md",
+        "skills/material-design/references/foundations/xr/components/dialogs.md",
+        "skills/material-design/references/foundations/xr/components/nav-bar.md",
+        "skills/material-design/references/foundations/xr/components/nav-rail.md",
+        "skills/material-design/references/foundations/xr/components/toolbars.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/layout/layout-overview",
+      "carbonPath": "m3/pages/layout-overview",
+      "fileId": "a12b2de7-b2c4-4a79-8503-d3b1e8d4d601.json",
+      "title": "Layout overview",
+      "headerTitle": "Layout overview",
+      "description": "Layout is the visual and strategic arrangement of elements on a screen",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/layout/layout-overview",
+      "updated": "2026-08-18T21:59:38.343Z",
+      "pageCanonId": "a12b2de7-b2c4-4a79-8503-d3b1e8d4d601",
+      "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/layout/layout-overview/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/layout-overview/overview"
+        },
+        {
+          "label": "Parts of layout",
+          "slug": "parts-of-layout",
+          "file": "skills/material-design/references/foundations/layout/layout-overview/parts-of-layout.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/layout-overview/parts-of-layout"
+        },
+        {
+          "label": "Adaptive design",
+          "slug": "adaptive-design",
+          "file": "skills/material-design/references/foundations/layout/layout-overview/adaptive-design.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/layout-overview/adaptive-design"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/layout/layout-overview/overview.md",
+        "skills/material-design/references/foundations/layout/layout-overview/parts-of-layout.md",
+        "skills/material-design/references/foundations/layout/layout-overview/adaptive-design.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/layout/breakpoints",
+      "carbonPath": "m3/pages/breakpoints",
+      "fileId": "16281dc1-7630-4e78-abaf-c9bc8be69663.json",
+      "title": "Breakpoints",
+      "headerTitle": "Breakpoints",
+      "description": "Breakpoints ensure layouts work across a wide range of devices",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints",
+      "updated": "2026-07-17T04:55:59.912Z",
+      "pageCanonId": "16281dc1-7630-4e78-abaf-c9bc8be69663",
+      "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/layout/breakpoints/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints/overview"
+        },
+        {
+          "label": "Compact",
+          "slug": "compact",
+          "file": "skills/material-design/references/foundations/layout/breakpoints/compact.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints/compact"
+        },
+        {
+          "label": "Medium",
+          "slug": "medium",
+          "file": "skills/material-design/references/foundations/layout/breakpoints/medium.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints/medium"
+        },
+        {
+          "label": "Expanded",
+          "slug": "expanded",
+          "file": "skills/material-design/references/foundations/layout/breakpoints/expanded.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints/expanded"
+        },
+        {
+          "label": "Large & extra-large",
+          "slug": "large-extra-large",
+          "file": "skills/material-design/references/foundations/layout/breakpoints/large-extra-large.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints/large-extra-large"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/layout/breakpoints/overview.md",
+        "skills/material-design/references/foundations/layout/breakpoints/compact.md",
+        "skills/material-design/references/foundations/layout/breakpoints/medium.md",
+        "skills/material-design/references/foundations/layout/breakpoints/expanded.md",
+        "skills/material-design/references/foundations/layout/breakpoints/large-extra-large.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/layout/canonical-examples",
+      "carbonPath": "m3/pages/canonical-examples",
+      "fileId": "23b84814-755b-469b-83a9-771fe027b0c0.json",
+      "title": "Canonical layout examples",
+      "headerTitle": "Canonical layout examples",
+      "description": "Canonical layout examples are designs for common screen layouts across all breakpoints",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/layout/canonical-examples",
+      "updated": "2026-07-17T04:57:39.159Z",
+      "pageCanonId": "23b84814-755b-469b-83a9-771fe027b0c0",
+      "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/layout/canonical-examples/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/canonical-examples/overview"
+        },
+        {
+          "label": "Feed",
+          "slug": "feed",
+          "file": "skills/material-design/references/foundations/layout/canonical-examples/feed.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/canonical-examples/feed"
+        },
+        {
+          "label": "List-detail",
+          "slug": "list-detail",
+          "file": "skills/material-design/references/foundations/layout/canonical-examples/list-detail.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/canonical-examples/list-detail"
+        },
+        {
+          "label": "Supporting pane",
+          "slug": "supporting-pane",
+          "file": "skills/material-design/references/foundations/layout/canonical-examples/supporting-pane.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/canonical-examples/supporting-pane"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/layout/canonical-examples/overview.md",
+        "skills/material-design/references/foundations/layout/canonical-examples/feed.md",
+        "skills/material-design/references/foundations/layout/canonical-examples/list-detail.md",
+        "skills/material-design/references/foundations/layout/canonical-examples/supporting-pane.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/layout/scaffold",
+      "carbonPath": "m3/pages/scaffold",
+      "fileId": "7490d3ef-a222-47be-870a-3050bfcc5c59.json",
+      "title": "Scaffold",
+      "headerTitle": "Scaffold",
+      "description": "A fundamental UI design structure that provides a standard platform for assembling key components",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/layout/scaffold",
+      "updated": "2026-07-17T05:27:27.930Z",
+      "pageCanonId": "7490d3ef-a222-47be-870a-3050bfcc5c59",
+      "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/layout/scaffold/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/scaffold/overview"
+        },
+        {
+          "label": "Bars",
+          "slug": "bars",
+          "file": "skills/material-design/references/foundations/layout/scaffold/bars.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/scaffold/bars"
+        },
+        {
+          "label": "Rails",
+          "slug": "rails",
+          "file": "skills/material-design/references/foundations/layout/scaffold/rails.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/scaffold/rails"
+        },
+        {
+          "label": "Panes",
+          "slug": "panes",
+          "file": "skills/material-design/references/foundations/layout/scaffold/panes.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/scaffold/panes"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/layout/scaffold/overview.md",
+        "skills/material-design/references/foundations/layout/scaffold/bars.md",
+        "skills/material-design/references/foundations/layout/scaffold/rails.md",
+        "skills/material-design/references/foundations/layout/scaffold/panes.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/layout/grids-spacing",
+      "carbonPath": "m3/pages/grids-spacing",
+      "fileId": "b375cd8c-5506-4ce1-8caa-9cc23eb2d996.json",
+      "title": "Grids & spacing",
+      "headerTitle": "Grids & spacing",
+      "description": "Grids and spacing organize content and actions for any layout",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/layout/grids-spacing",
+      "updated": "2026-07-17T05:07:21.447Z",
+      "pageCanonId": "b375cd8c-5506-4ce1-8caa-9cc23eb2d996",
+      "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/layout/grids-spacing/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/grids-spacing/overview"
+        },
+        {
+          "label": "Grids",
+          "slug": "grids",
+          "file": "skills/material-design/references/foundations/layout/grids-spacing/grids.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/grids-spacing/grids"
+        },
+        {
+          "label": "Spacing",
+          "slug": "spacing",
+          "file": "skills/material-design/references/foundations/layout/grids-spacing/spacing.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/grids-spacing/spacing"
+        },
+        {
+          "label": "Density",
+          "slug": "density",
+          "file": "skills/material-design/references/foundations/layout/grids-spacing/density.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/grids-spacing/density"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/layout/grids-spacing/overview.md",
+        "skills/material-design/references/foundations/layout/grids-spacing/grids.md",
+        "skills/material-design/references/foundations/layout/grids-spacing/spacing.md",
+        "skills/material-design/references/foundations/layout/grids-spacing/density.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/layout/bidirectionality-rtl",
+      "carbonPath": "m3/pages/bidirectionality-rtl",
+      "fileId": "35f8449d-9b29-4224-95ac-65a0708c8722.json",
+      "title": "Bidirectionality & RTL",
+      "headerTitle": "Bidirectionality & RTL",
+      "description": "Design products that adapt to languages that read right-to-left (RTL)",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/layout/bidirectionality-rtl",
+      "updated": "2026-08-05T08:56:11.377Z",
+      "pageCanonId": "35f8449d-9b29-4224-95ac-65a0708c8722",
+      "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/layout/bidirectionality-rtl.md",
+          "sourceUrl": "https://m3.material.io/foundations/layout/bidirectionality-rtl"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/layout/bidirectionality-rtl.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/interaction/gestures",
+      "carbonPath": "m3/pages/gestures",
+      "fileId": "0f6a68e6-a217-4f0e-8a7e-3f292c84a230.json",
+      "title": "Gestures",
+      "headerTitle": "Gestures",
+      "description": "Gestures are all the ways people interact with UI elements using touch",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/interaction/gestures",
+      "updated": "2026-07-17T05:06:24.826Z",
+      "pageCanonId": "0f6a68e6-a217-4f0e-8a7e-3f292c84a230",
+      "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/interaction/gestures.md",
+          "sourceUrl": "https://m3.material.io/foundations/interaction/gestures"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/interaction/gestures.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/interaction/inputs",
+      "carbonPath": "m3/pages/inputs",
+      "fileId": "e82cd926-292d-409b-892a-1553f01be9a8.json",
+      "title": "Inputs",
+      "headerTitle": "Inputs",
+      "description": "Inputs are devices that provide interactive control of an app. Common inputs include a mouse, keyboard, or touchpad.",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/interaction/inputs",
+      "updated": "2026-07-17T05:07:20.540Z",
+      "pageCanonId": "e82cd926-292d-409b-892a-1553f01be9a8",
+      "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/interaction/inputs.md",
+          "sourceUrl": "https://m3.material.io/foundations/interaction/inputs"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/interaction/inputs.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/interaction/selection",
+      "carbonPath": "m3/pages/selection",
+      "fileId": "0dfa5930-0695-4d99-a58a-2a7705c79d66.json",
+      "title": "Selection",
+      "headerTitle": "Selection",
+      "description": "Selection is how people interact with UI elements or choose which items to act on",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/interaction/selection",
+      "updated": "2026-07-17T05:28:53.854Z",
+      "pageCanonId": "0dfa5930-0695-4d99-a58a-2a7705c79d66",
+      "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/foundations/interaction/selection.md",
+          "sourceUrl": "https://m3.material.io/foundations/interaction/selection"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/interaction/selection.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/interaction/states",
+      "carbonPath": "m3/pages/states",
+      "fileId": "b3339b30-4a6d-49b6-9a8b-8e581b2b1204.json",
+      "title": "States",
+      "headerTitle": "States",
+      "description": "States show the interaction status of a component or UI element",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/interaction/states",
+      "updated": "2026-07-17T05:30:22.307Z",
+      "pageCanonId": "b3339b30-4a6d-49b6-9a8b-8e581b2b1204",
+      "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/interaction/states/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/interaction/states/overview"
+        },
+        {
+          "label": "State layers",
+          "slug": "state-layers",
+          "file": "skills/material-design/references/foundations/interaction/states/state-layers.md",
+          "sourceUrl": "https://m3.material.io/foundations/interaction/states/state-layers"
+        },
+        {
+          "label": "Applying states",
+          "slug": "applying-states",
+          "file": "skills/material-design/references/foundations/interaction/states/applying-states.md",
+          "sourceUrl": "https://m3.material.io/foundations/interaction/states/applying-states"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/interaction/states/overview.md",
+        "skills/material-design/references/foundations/interaction/states/state-layers.md",
+        "skills/material-design/references/foundations/interaction/states/applying-states.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "foundations/usability",
+      "carbonPath": "m3/pages/usability",
+      "fileId": "a6c4f773-9a84-4c74-aeed-7c915916827d.json",
+      "title": "Usability",
+      "headerTitle": "Usability",
+      "description": "Usability focuses on making products intuitive and easy to understand for everyone",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/usability",
+      "updated": "2026-07-17T05:36:34.121Z",
+      "pageCanonId": "a6c4f773-9a84-4c74-aeed-7c915916827d",
+      "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/usability/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/usability/overview"
+        },
+        {
+          "label": "Applying M3 Expressive",
+          "slug": "applying-m3-expressive",
+          "file": "skills/material-design/references/foundations/usability/applying-m3-expressive.md",
+          "sourceUrl": "https://m3.material.io/foundations/usability/applying-m3-expressive"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/usability/overview.md",
+        "skills/material-design/references/foundations/usability/applying-m3-expressive.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles",
+      "carbonPath": "m3/pages/styles",
+      "fileId": "fb17261d-e51b-4919-951b-1ac53484b19e.json",
+      "title": "Styles",
+      "headerTitle": "Styles",
+      "description": "Styles are the visual aspects of a UI that give it a distinct look and feel. They can be customized by changing your Material theme.",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles",
+      "updated": "2026-07-17T05:32:35.561Z",
+      "pageCanonId": "fb17261d-e51b-4919-951b-1ac53484b19e",
+      "headerImage": "skills/material-design/assets/images/f92492c6-mrod6ghd-styles-overview.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/styles.md",
+          "sourceUrl": "https://m3.material.io/styles"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/system",
+      "carbonPath": "m3/pages/color",
+      "fileId": "89e1e9ce-0d9c-4391-9182-818434527cda.json",
+      "title": "Color system",
+      "headerTitle": "Color system",
+      "description": "Create accessible, personal color schemes communicating your product's hierarchy, state, and brand",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/system",
+      "updated": "2026-07-23T20:32:56.894Z",
+      "pageCanonId": "89e1e9ce-0d9c-4391-9182-818434527cda",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/styles/color/system/overview.md",
+          "sourceUrl": "https://m3.material.io/styles/color/system/overview"
+        },
+        {
+          "label": "How the system works",
+          "slug": "how-the-system-works",
+          "file": "skills/material-design/references/styles/color/system/how-the-system-works.md",
+          "sourceUrl": "https://m3.material.io/styles/color/system/how-the-system-works"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/system/overview.md",
+        "skills/material-design/references/styles/color/system/how-the-system-works.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/roles",
+      "carbonPath": "m3/pages/color-roles",
+      "fileId": "ced25aa3-a367-44c6-a47e-439bc9e59d68.json",
+      "title": "Color roles",
+      "headerTitle": "Color roles",
+      "description": "There are 26 standard color roles organized into six groups: primary, secondary, tertiary, error, surface, and outline",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/roles",
+      "updated": "2026-07-27T13:48:22.900Z",
+      "pageCanonId": "ced25aa3-a367-44c6-a47e-439bc9e59d68",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/styles/color/roles.md",
+          "sourceUrl": "https://m3.material.io/styles/color/roles"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/roles.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/choosing-a-scheme",
+      "carbonPath": "m3/pages/choosing-a-scheme",
+      "fileId": "a4aa0cf5-4017-4dea-ae51-edb8e950bd2c.json",
+      "title": "Choosing a scheme",
+      "headerTitle": "Choosing a scheme",
+      "description": "Static color schemes emphasize brand and uniformity, while dynamic schemes emphasize content or user settings to make products feel more personal",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/choosing-a-scheme",
+      "updated": "2026-07-17T04:58:33.154Z",
+      "pageCanonId": "a4aa0cf5-4017-4dea-ae51-edb8e950bd2c",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/styles/color/choosing-a-scheme.md",
+          "sourceUrl": "https://m3.material.io/styles/color/choosing-a-scheme"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/choosing-a-scheme.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/static",
+      "carbonPath": "m3/pages/static",
+      "fileId": "247d635f-924c-4e83-8383-94965fe769e2.json",
+      "title": "Static color schemes",
+      "headerTitle": "Static color schemes",
+      "description": "Static color schemes are ideal for branded products that should have a consistent, uniform design",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/static",
+      "updated": "2026-07-17T05:32:35.739Z",
+      "pageCanonId": "247d635f-924c-4e83-8383-94965fe769e2",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Baseline",
+          "slug": "baseline",
+          "file": "skills/material-design/references/styles/color/static/baseline.md",
+          "sourceUrl": "https://m3.material.io/styles/color/static/baseline"
+        },
+        {
+          "label": "Custom brand",
+          "slug": "custom-brand",
+          "file": "skills/material-design/references/styles/color/static/custom-brand.md",
+          "sourceUrl": "https://m3.material.io/styles/color/static/custom-brand"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/static/baseline.md",
+        "skills/material-design/references/styles/color/static/custom-brand.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/dynamic",
+      "carbonPath": "m3/pages/dynamic",
+      "fileId": "03571013-d450-49cc-8300-4c7ee70bb4ca.json",
+      "title": "Dynamic color schemes",
+      "headerTitle": "Dynamic color schemes",
+      "description": "Dynamic color can change a color palette to match user settings, like wallpapers, or in-product content",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/dynamic",
+      "updated": "2026-07-17T05:04:01.999Z",
+      "pageCanonId": "03571013-d450-49cc-8300-4c7ee70bb4ca",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Choosing a source",
+          "slug": "choosing-a-source",
+          "file": "skills/material-design/references/styles/color/dynamic/choosing-a-source.md",
+          "sourceUrl": "https://m3.material.io/styles/color/dynamic/choosing-a-source"
+        },
+        {
+          "label": "User-generated source",
+          "slug": "user-generated-source",
+          "file": "skills/material-design/references/styles/color/dynamic/user-generated-source.md",
+          "sourceUrl": "https://m3.material.io/styles/color/dynamic/user-generated-source"
+        },
+        {
+          "label": "Content-based source",
+          "slug": "content-based-source",
+          "file": "skills/material-design/references/styles/color/dynamic/content-based-source.md",
+          "sourceUrl": "https://m3.material.io/styles/color/dynamic/content-based-source"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/dynamic/choosing-a-source.md",
+        "skills/material-design/references/styles/color/dynamic/user-generated-source.md",
+        "skills/material-design/references/styles/color/dynamic/content-based-source.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/advanced",
+      "carbonPath": "m3/pages/advanced",
+      "fileId": "eee5a035-c309-4c67-afb5-6b4c6dd8ec4e.json",
+      "title": "Advanced customizations",
+      "headerTitle": "Advanced customizations",
+      "description": "Apply, define, or adjust colors to create a fine-tuned, unique color experience",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/advanced",
+      "updated": "2026-07-17T04:53:46.229Z",
+      "pageCanonId": "eee5a035-c309-4c67-afb5-6b4c6dd8ec4e",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/styles/color/advanced/overview.md",
+          "sourceUrl": "https://m3.material.io/styles/color/advanced/overview"
+        },
+        {
+          "label": "Apply colors",
+          "slug": "apply-colors",
+          "file": "skills/material-design/references/styles/color/advanced/apply-colors.md",
+          "sourceUrl": "https://m3.material.io/styles/color/advanced/apply-colors"
+        },
+        {
+          "label": "Define new colors",
+          "slug": "define-new-colors",
+          "file": "skills/material-design/references/styles/color/advanced/define-new-colors.md",
+          "sourceUrl": "https://m3.material.io/styles/color/advanced/define-new-colors"
+        },
+        {
+          "label": "Adjust existing colors",
+          "slug": "adjust-existing-colors",
+          "file": "skills/material-design/references/styles/color/advanced/adjust-existing-colors.md",
+          "sourceUrl": "https://m3.material.io/styles/color/advanced/adjust-existing-colors"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/advanced/overview.md",
+        "skills/material-design/references/styles/color/advanced/apply-colors.md",
+        "skills/material-design/references/styles/color/advanced/define-new-colors.md",
+        "skills/material-design/references/styles/color/advanced/adjust-existing-colors.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/color/resources",
+      "carbonPath": "m3/pages/color-resources",
+      "fileId": "e5cd1701-c004-498e-a4ec-620446227c51.json",
+      "title": "Color resources",
+      "headerTitle": "Color resources",
+      "description": "Use color tools and tutorials to quickly create and apply color palettes",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/color/resources",
+      "updated": "2026-07-17T04:58:29.062Z",
+      "pageCanonId": "e5cd1701-c004-498e-a4ec-620446227c51",
+      "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/styles/color/resources.md",
+          "sourceUrl": "https://m3.material.io/styles/color/resources"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/color/resources.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/icons",
+      "carbonPath": "m3/pages/icons",
+      "fileId": "17aed561-a58a-44d4-852e-1e5be253a641.json",
+      "title": "Icons",
+      "headerTitle": "Icons",
+      "description": "Icons are small symbols to easily identify actions and categories",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/icons",
+      "updated": "2026-07-17T05:07:23.551Z",
+      "pageCanonId": "17aed561-a58a-44d4-852e-1e5be253a641",
+      "headerImage": "skills/material-design/assets/images/511d9036-mroe74iw-customizing-material.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/styles/icons/overview.md",
+          "sourceUrl": "https://m3.material.io/styles/icons/overview"
+        },
+        {
+          "label": "Designing icons",
+          "slug": "designing-icons",
+          "file": "skills/material-design/references/styles/icons/designing-icons.md",
+          "sourceUrl": "https://m3.material.io/styles/icons/designing-icons"
+        },
+        {
+          "label": "Applying icons",
+          "slug": "applying-icons",
+          "file": "skills/material-design/references/styles/icons/applying-icons.md",
+          "sourceUrl": "https://m3.material.io/styles/icons/applying-icons"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/icons/overview.md",
+        "skills/material-design/references/styles/icons/designing-icons.md",
+        "skills/material-design/references/styles/icons/applying-icons.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/shape",
+      "carbonPath": "m3/pages/shape",
+      "fileId": "5e04e8f6-7da6-475e-a1b0-3818021c0cea.json",
+      "title": "Shape",
+      "headerTitle": "Shape",
+      "description": "The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/shape",
+      "updated": "2026-07-17T05:28:54.725Z",
+      "pageCanonId": "5e04e8f6-7da6-475e-a1b0-3818021c0cea",
+      "headerImage": "skills/material-design/assets/images/cda400b1-mroeagzl-shape.webp",
+      "tabs": [
+        {
+          "label": "Overview & principles",
+          "slug": "overview-principles",
+          "file": "skills/material-design/references/styles/shape/overview-principles.md",
+          "sourceUrl": "https://m3.material.io/styles/shape/overview-principles"
+        },
+        {
+          "label": "Corner radius scale",
+          "slug": "corner-radius-scale",
+          "file": "skills/material-design/references/styles/shape/corner-radius-scale.md",
+          "sourceUrl": "https://m3.material.io/styles/shape/corner-radius-scale"
+        },
+        {
+          "label": "Shape morph",
+          "slug": "shape-morph",
+          "file": "skills/material-design/references/styles/shape/shape-morph.md",
+          "sourceUrl": "https://m3.material.io/styles/shape/shape-morph"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/shape/overview-principles.md",
+        "skills/material-design/references/styles/shape/corner-radius-scale.md",
+        "skills/material-design/references/styles/shape/shape-morph.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/spacing",
+      "carbonPath": "m3/pages/spacing",
+      "fileId": "36e81931-9b87-406f-9ec5-c0cc049564d8.json",
+      "title": "Spacing",
+      "headerTitle": "Spacing",
+      "description": "Spacing is the distance around and between component and layout elements",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/spacing",
+      "updated": "2026-07-17T05:30:24.800Z",
+      "pageCanonId": "36e81931-9b87-406f-9ec5-c0cc049564d8",
+      "headerImage": "skills/material-design/assets/images/8d52b9aa-mroeb49a-spacing.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/styles/spacing/overview.md",
+          "sourceUrl": "https://m3.material.io/styles/spacing/overview"
+        },
+        {
+          "label": "Applying spacing",
+          "slug": "applying-spacing",
+          "file": "skills/material-design/references/styles/spacing/applying-spacing.md",
+          "sourceUrl": "https://m3.material.io/styles/spacing/applying-spacing"
+        },
+        {
+          "label": "Tokens",
+          "slug": "tokens",
+          "file": "skills/material-design/references/styles/spacing/tokens.md",
+          "sourceUrl": "https://m3.material.io/styles/spacing/tokens"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/spacing/overview.md",
+        "skills/material-design/references/styles/spacing/applying-spacing.md",
+        "skills/material-design/references/styles/spacing/tokens.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/typography",
+      "carbonPath": "m3/pages/typography",
+      "fileId": "f6a1d89a-1bbf-46d1-a177-f13b074897a5.json",
+      "title": "Typography",
+      "headerTitle": "Typography",
+      "description": "Use typography to make content readable and beautiful",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/typography",
+      "updated": "2026-08-28T15:09:40.768Z",
+      "pageCanonId": "f6a1d89a-1bbf-46d1-a177-f13b074897a5",
+      "headerImage": "skills/material-design/assets/images/d80420f7-mroebtvb-typography.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/styles/typography/overview.md",
+          "sourceUrl": "https://m3.material.io/styles/typography/overview"
+        },
+        {
+          "label": "Fonts",
+          "slug": "fonts",
+          "file": "skills/material-design/references/styles/typography/fonts.md",
+          "sourceUrl": "https://m3.material.io/styles/typography/fonts"
+        },
+        {
+          "label": "Type scale & tokens",
+          "slug": "type-scale-tokens",
+          "file": "skills/material-design/references/styles/typography/type-scale-tokens.md",
+          "sourceUrl": "https://m3.material.io/styles/typography/type-scale-tokens"
+        },
+        {
+          "label": "Applying type",
+          "slug": "applying-type",
+          "file": "skills/material-design/references/styles/typography/applying-type.md",
+          "sourceUrl": "https://m3.material.io/styles/typography/applying-type"
+        },
+        {
+          "label": "Editorial treatments",
+          "slug": "editorial-treatments",
+          "file": "skills/material-design/references/styles/typography/editorial-treatments.md",
+          "sourceUrl": "https://m3.material.io/styles/typography/editorial-treatments"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/typography/overview.md",
+        "skills/material-design/references/styles/typography/fonts.md",
+        "skills/material-design/references/styles/typography/type-scale-tokens.md",
+        "skills/material-design/references/styles/typography/applying-type.md",
+        "skills/material-design/references/styles/typography/editorial-treatments.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/elevation",
+      "carbonPath": "m3/pages/elevation",
+      "fileId": "38354be9-206b-4988-96a8-0f2a88074511.json",
+      "title": "Elevation",
+      "headerTitle": "Elevation",
+      "description": "Elevation is the distance between two surfaces on the z-axis",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/elevation",
+      "updated": "2026-07-17T05:03:59.318Z",
+      "pageCanonId": "38354be9-206b-4988-96a8-0f2a88074511",
+      "headerImage": "skills/material-design/assets/images/861cb0a4-mroe5jof-elevation.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/styles/elevation/overview.md",
+          "sourceUrl": "https://m3.material.io/styles/elevation/overview"
+        },
+        {
+          "label": "Applying elevation",
+          "slug": "applying-elevation",
+          "file": "skills/material-design/references/styles/elevation/applying-elevation.md",
+          "sourceUrl": "https://m3.material.io/styles/elevation/applying-elevation"
+        },
+        {
+          "label": "Tokens",
+          "slug": "tokens",
+          "file": "skills/material-design/references/styles/elevation/tokens.md",
+          "sourceUrl": "https://m3.material.io/styles/elevation/tokens"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/elevation/overview.md",
+        "skills/material-design/references/styles/elevation/applying-elevation.md",
+        "skills/material-design/references/styles/elevation/tokens.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/motion/overview",
+      "carbonPath": "m3/pages/motion-overview",
+      "fileId": "ccf2c3e9-82b5-4c4a-9570-b0d08d95c0c1.json",
+      "title": "Motion physics system",
+      "headerTitle": "Motion physics system",
+      "description": "The motion physics system makes a UI expressive and easy to use",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/motion/overview",
+      "updated": "2026-07-17T05:25:55.367Z",
+      "pageCanonId": "ccf2c3e9-82b5-4c4a-9570-b0d08d95c0c1",
+      "headerImage": "skills/material-design/assets/images/61e083a5-mroe7x9e-motion.webp",
+      "tabs": [
+        {
+          "label": "How it works",
+          "slug": "how-it-works",
+          "file": "skills/material-design/references/styles/motion/overview/how-it-works.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/overview/how-it-works"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/styles/motion/overview/specs.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/overview/specs"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/motion/overview/how-it-works.md",
+        "skills/material-design/references/styles/motion/overview/specs.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/motion/easing-and-duration",
+      "carbonPath": "m3/pages/motion-easing-and-duration",
+      "fileId": "1d658c3f-ba19-48be-9b71-872c72c7166e.json",
+      "title": "Easing and duration",
+      "headerTitle": "Easing and duration",
+      "description": "Easing and duration create responsive and expressive motion",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/motion/easing-and-duration",
+      "updated": "2026-07-17T05:03:58.337Z",
+      "pageCanonId": "1d658c3f-ba19-48be-9b71-872c72c7166e",
+      "headerImage": "skills/material-design/assets/images/61e083a5-mroe7x9e-motion.webp",
+      "tabs": [
+        {
+          "label": "Applying easing and duration",
+          "slug": "applying-easing-and-duration",
+          "file": "skills/material-design/references/styles/motion/easing-and-duration/applying-easing-and-duration.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration"
+        },
+        {
+          "label": "Tokens & specs",
+          "slug": "tokens-specs",
+          "file": "skills/material-design/references/styles/motion/easing-and-duration/tokens-specs.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/motion/easing-and-duration/applying-easing-and-duration.md",
+        "skills/material-design/references/styles/motion/easing-and-duration/tokens-specs.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "styles/motion/transitions",
+      "carbonPath": "m3/pages/motion-transitions",
+      "fileId": "2b9bdc79-df8e-4ad2-bdca-e0a3f083cd33.json",
+      "title": "Transitions",
+      "headerTitle": "Transitions",
+      "description": "Transitions help guide people as they navigate an app",
+      "section": "styles",
+      "sourceUrl": "https://m3.material.io/styles/motion/transitions",
+      "updated": "2026-07-17T05:34:42.925Z",
+      "pageCanonId": "2b9bdc79-df8e-4ad2-bdca-e0a3f083cd33",
+      "headerImage": "skills/material-design/assets/images/61e083a5-mroe7x9e-motion.webp",
+      "tabs": [
+        {
+          "label": "Transition patterns",
+          "slug": "transition-patterns",
+          "file": "skills/material-design/references/styles/motion/transitions/transition-patterns.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/transitions/transition-patterns"
+        },
+        {
+          "label": "Applying transitions",
+          "slug": "applying-transitions",
+          "file": "skills/material-design/references/styles/motion/transitions/applying-transitions.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/transitions/applying-transitions"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/styles/motion/transitions/transition-patterns.md",
+        "skills/material-design/references/styles/motion/transitions/applying-transitions.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components",
+      "carbonPath": "m3/pages/components",
+      "fileId": "1624d6a1-96ea-437d-b846-dc6f00ebb49c.json",
+      "title": "Components",
+      "headerTitle": "Components",
+      "description": "Components are interactive building blocks for creating a user interface. They can be organized into categories based on their purpose: Action, containment, communication, navigation, selection, and text input.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components",
+      "updated": "2026-09-01T07:50:47.382Z",
+      "pageCanonId": "1624d6a1-96ea-437d-b846-dc6f00ebb49c",
+      "headerImage": "skills/material-design/assets/images/41ad0990-mroehtir-component-overview.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/components.md",
+          "sourceUrl": "https://m3.material.io/components"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/all-buttons",
+      "carbonPath": "m3/pages/all-buttons",
+      "fileId": "276f1bd7-d048-49fd-8483-f267f2ece13d.json",
+      "title": "All buttons",
+      "headerTitle": "All buttons",
+      "description": "When choosing the right button for an action, consider the level of emphasis each button type provides",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/all-buttons",
+      "updated": "2026-07-17T06:58:41.575Z",
+      "pageCanonId": "276f1bd7-d048-49fd-8483-f267f2ece13d",
+      "headerImage": "skills/material-design/assets/images/48ca741b-mrokrjo9-all-buttons.webp",
+      "tabs": [
+        {
+          "label": "Tab 1",
+          "slug": "",
+          "file": "skills/material-design/references/components/all-buttons.md",
+          "sourceUrl": "https://m3.material.io/components/all-buttons"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/all-buttons.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/buttons",
+      "carbonPath": "m3/pages/common-buttons",
+      "fileId": "e31df68a-59d4-41dc-8743-8c48b476d4f8.json",
+      "title": "Buttons",
+      "headerTitle": "Buttons",
+      "description": "Buttons help people take action, such as sending an email, sharing a document, or liking a comment. Common buttons prompt most actions in a UI.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/buttons",
+      "updated": "2026-07-24T06:19:49.216Z",
+      "pageCanonId": "e31df68a-59d4-41dc-8743-8c48b476d4f8",
+      "headerImage": "skills/material-design/assets/images/26e051f0-mrokw4sd-buttons.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/buttons/overview.md",
+          "sourceUrl": "https://m3.material.io/components/buttons/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/buttons/specs.md",
+          "sourceUrl": "https://m3.material.io/components/buttons/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/buttons/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/buttons/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/buttons/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/buttons/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/buttons/overview.md",
+        "skills/material-design/references/components/buttons/specs.md",
+        "skills/material-design/references/components/buttons/guidelines.md",
+        "skills/material-design/references/components/buttons/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/button-groups",
+      "carbonPath": "m3/pages/button-groups",
+      "fileId": "93a2bf4e-18ac-49a4-8560-8d2a7dffc678.json",
+      "title": "Button groups",
+      "headerTitle": "Button groups",
+      "description": "Button groups organize buttons and add interactions between them",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/button-groups",
+      "updated": "2026-09-16T18:25:16.117Z",
+      "pageCanonId": "93a2bf4e-18ac-49a4-8560-8d2a7dffc678",
+      "headerImage": "skills/material-design/assets/images/7472eaec-mrokt52j-button-groups.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/button-groups/overview.md",
+          "sourceUrl": "https://m3.material.io/components/button-groups/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/button-groups/specs.md",
+          "sourceUrl": "https://m3.material.io/components/button-groups/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/button-groups/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/button-groups/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/button-groups/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/button-groups/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/button-groups/overview.md",
+        "skills/material-design/references/components/button-groups/specs.md",
+        "skills/material-design/references/components/button-groups/guidelines.md",
+        "skills/material-design/references/components/button-groups/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/floating-action-button",
+      "carbonPath": "m3/pages/fab",
+      "fileId": "1e52f150-575c-45fa-8f5f-75868c5ab068.json",
+      "title": "FABs",
+      "headerTitle": "FABs",
+      "description": "Floating action buttons (FABs) help people take primary actions. They’re used to represent the most important action on a screen, such as Create or Reply.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/floating-action-button",
+      "updated": "2026-07-27T13:59:42.096Z",
+      "pageCanonId": "1e52f150-575c-45fa-8f5f-75868c5ab068",
+      "headerImage": "skills/material-design/assets/images/5e6c8131-mrol052s-fab.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/floating-action-button/overview.md",
+          "sourceUrl": "https://m3.material.io/components/floating-action-button/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/floating-action-button/specs.md",
+          "sourceUrl": "https://m3.material.io/components/floating-action-button/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/floating-action-button/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/floating-action-button/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/floating-action-button/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/floating-action-button/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/floating-action-button/overview.md",
+        "skills/material-design/references/components/floating-action-button/specs.md",
+        "skills/material-design/references/components/floating-action-button/guidelines.md",
+        "skills/material-design/references/components/floating-action-button/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/extended-fab",
+      "carbonPath": "m3/pages/extended-fab",
+      "fileId": "94487cf5-eb79-43b1-b6b1-470512cfcc88.json",
+      "title": "Extended FABs",
+      "headerTitle": "Extended FABs",
+      "description": "Extended floating action buttons (extended FABs) help people take primary actions, just like FABs. They’re wider than FABs and include a text label, providing more detail and a larger target surface.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/extended-fab",
+      "updated": "2026-07-27T13:55:35.429Z",
+      "pageCanonId": "94487cf5-eb79-43b1-b6b1-470512cfcc88",
+      "headerImage": "skills/material-design/assets/images/887b4662-mrokxauh-exfab.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/extended-fab/overview.md",
+          "sourceUrl": "https://m3.material.io/components/extended-fab/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/extended-fab/specs.md",
+          "sourceUrl": "https://m3.material.io/components/extended-fab/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/extended-fab/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/extended-fab/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/extended-fab/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/extended-fab/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/extended-fab/overview.md",
+        "skills/material-design/references/components/extended-fab/specs.md",
+        "skills/material-design/references/components/extended-fab/guidelines.md",
+        "skills/material-design/references/components/extended-fab/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/fab-menu",
+      "carbonPath": "m3/pages/fab-menu",
+      "fileId": "f00af5db-3477-49da-bae5-44b90b3dd7ba.json",
+      "title": "FAB menu",
+      "headerTitle": "FAB menu",
+      "description": "The floating action button (FAB) menu opens from a FAB to display multiple related actions",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/fab-menu",
+      "updated": "2026-07-17T06:58:41.835Z",
+      "pageCanonId": "f00af5db-3477-49da-bae5-44b90b3dd7ba",
+      "headerImage": "skills/material-design/assets/images/951102e8-mrokyk8h-fab_menu.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/fab-menu/overview.md",
+          "sourceUrl": "https://m3.material.io/components/fab-menu/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/fab-menu/specs.md",
+          "sourceUrl": "https://m3.material.io/components/fab-menu/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/fab-menu/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/fab-menu/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/fab-menu/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/fab-menu/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/fab-menu/overview.md",
+        "skills/material-design/references/components/fab-menu/specs.md",
+        "skills/material-design/references/components/fab-menu/guidelines.md",
+        "skills/material-design/references/components/fab-menu/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/icon-buttons",
+      "carbonPath": "m3/pages/icon-buttons",
+      "fileId": "71391cd0-92f8-4a8e-a625-828f5413a221.json",
+      "title": "Icon buttons",
+      "headerTitle": "Icon buttons",
+      "description": "Icon buttons help people take supplementary actions with a single tap.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/icon-buttons",
+      "updated": "2026-07-17T07:05:22.141Z",
+      "pageCanonId": "71391cd0-92f8-4a8e-a625-828f5413a221",
+      "headerImage": "skills/material-design/assets/images/72ddaf8e-mrol32vl-icons-buttons.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/icon-buttons/overview.md",
+          "sourceUrl": "https://m3.material.io/components/icon-buttons/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/icon-buttons/specs.md",
+          "sourceUrl": "https://m3.material.io/components/icon-buttons/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/icon-buttons/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/icon-buttons/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/icon-buttons/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/icon-buttons/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/icon-buttons/overview.md",
+        "skills/material-design/references/components/icon-buttons/specs.md",
+        "skills/material-design/references/components/icon-buttons/guidelines.md",
+        "skills/material-design/references/components/icon-buttons/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/segmented-buttons",
+      "carbonPath": "m3/pages/segmented-buttons",
+      "fileId": "409b50be-403a-4846-932c-706a9b2137dd.json",
+      "title": "Segmented buttons",
+      "headerTitle": "Segmented buttons",
+      "description": "Segmented buttons help people select options, switch views, or sort elements.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/segmented-buttons",
+      "updated": "2026-09-16T18:18:17.328Z",
+      "pageCanonId": "409b50be-403a-4846-932c-706a9b2137dd",
+      "headerImage": "skills/material-design/assets/images/92787107-mrol3xad-seg-buttons.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/segmented-buttons/overview.md",
+          "sourceUrl": "https://m3.material.io/components/segmented-buttons/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/segmented-buttons/specs.md",
+          "sourceUrl": "https://m3.material.io/components/segmented-buttons/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/segmented-buttons/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/segmented-buttons/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/segmented-buttons/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/segmented-buttons/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/segmented-buttons/overview.md",
+        "skills/material-design/references/components/segmented-buttons/specs.md",
+        "skills/material-design/references/components/segmented-buttons/guidelines.md",
+        "skills/material-design/references/components/segmented-buttons/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/split-button",
+      "carbonPath": "m3/pages/split-button",
+      "fileId": "1341051a-3131-40d4-abbf-69e37b307651.json",
+      "title": "Split buttons",
+      "headerTitle": "Split buttons",
+      "description": "Split buttons combine a primary action with a secondary action in a single component.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/split-button",
+      "updated": "2026-09-08T09:29:46.314Z",
+      "pageCanonId": "1341051a-3131-40d4-abbf-69e37b307651",
+      "headerImage": "skills/material-design/assets/images/46f7ba45-mrol53tq-split-buttons.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/split-button/overview.md",
+          "sourceUrl": "https://m3.material.io/components/split-button/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/split-button/specs.md",
+          "sourceUrl": "https://m3.material.io/components/split-button/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/split-button/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/split-button/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/split-button/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/split-button/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/split-button/overview.md",
+        "skills/material-design/references/components/split-button/specs.md",
+        "skills/material-design/references/components/split-button/guidelines.md",
+        "skills/material-design/references/components/split-button/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/toolbars",
+      "carbonPath": "m3/pages/toolbars",
+      "fileId": "4dc1681d-978a-4927-9ffa-8e2bd3796f64.json",
+      "title": "Toolbars",
+      "headerTitle": "Toolbars",
+      "description": "Toolbars display frequently used actions relevant to the current page.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/toolbars",
+      "updated": "2026-07-28T08:14:45.120Z",
+      "pageCanonId": "4dc1681d-978a-4927-9ffa-8e2bd3796f64",
+      "headerImage": "skills/material-design/assets/images/9649b7c4-mrokzcly-toolbar.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/toolbars/overview.md",
+          "sourceUrl": "https://m3.material.io/components/toolbars/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/toolbars/specs.md",
+          "sourceUrl": "https://m3.material.io/components/toolbars/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/toolbars/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/toolbars/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/toolbars/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/toolbars/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/toolbars/overview.md",
+        "skills/material-design/references/components/toolbars/specs.md",
+        "skills/material-design/references/components/toolbars/guidelines.md",
+        "skills/material-design/references/components/toolbars/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/bottom-sheets",
+      "carbonPath": "m3/pages/bottom-sheets",
+      "fileId": "aa6f9af2-d539-4b22-9af5-838e7cfc4a85.json",
+      "title": "Bottom sheets",
+      "headerTitle": "Bottom sheets",
+      "description": "Bottom sheets are surfaces containing supplementary content, anchored to the bottom of the screen.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/bottom-sheets",
+      "updated": "2026-07-28T07:45:12.661Z",
+      "pageCanonId": "aa6f9af2-d539-4b22-9af5-838e7cfc4a85",
+      "headerImage": "skills/material-design/assets/images/6c46e006-mrolk9tf-bottom-sheet.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/bottom-sheets/overview.md",
+          "sourceUrl": "https://m3.material.io/components/bottom-sheets/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/bottom-sheets/specs.md",
+          "sourceUrl": "https://m3.material.io/components/bottom-sheets/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/bottom-sheets/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/bottom-sheets/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/bottom-sheets/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/bottom-sheets/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/bottom-sheets/overview.md",
+        "skills/material-design/references/components/bottom-sheets/specs.md",
+        "skills/material-design/references/components/bottom-sheets/guidelines.md",
+        "skills/material-design/references/components/bottom-sheets/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/cards",
+      "carbonPath": "m3/pages/cards",
+      "fileId": "1a23fbe7-0474-444c-abfb-717bb148d3a8.json",
+      "title": "Cards",
+      "headerTitle": "Cards",
+      "description": "Cards display content and actions about a single subject.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/cards",
+      "updated": "2026-07-24T06:14:10.548Z",
+      "pageCanonId": "1a23fbe7-0474-444c-abfb-717bb148d3a8",
+      "headerImage": "skills/material-design/assets/images/e6cac4be-mrol77ga-card.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/cards/overview.md",
+          "sourceUrl": "https://m3.material.io/components/cards/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/cards/specs.md",
+          "sourceUrl": "https://m3.material.io/components/cards/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/cards/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/cards/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/cards/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/cards/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/cards/overview.md",
+        "skills/material-design/references/components/cards/specs.md",
+        "skills/material-design/references/components/cards/guidelines.md",
+        "skills/material-design/references/components/cards/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/carousel",
+      "carbonPath": "m3/pages/carousel",
+      "fileId": "b0726223-2639-4157-84ae-cb84c07ee2e5.json",
+      "title": "Carousel",
+      "headerTitle": "Carousel",
+      "description": "Carousels show a collection of items that can be scrolled on and off the screen. Contain visual items like images or video, along with optional label text.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/carousel",
+      "updated": "2026-08-18T17:48:11.944Z",
+      "pageCanonId": "b0726223-2639-4157-84ae-cb84c07ee2e5",
+      "headerImage": "skills/material-design/assets/images/02bf71b0-mrol8uqv-carousel.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/carousel/overview.md",
+          "sourceUrl": "https://m3.material.io/components/carousel/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/carousel/specs.md",
+          "sourceUrl": "https://m3.material.io/components/carousel/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/carousel/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/carousel/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/carousel/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/carousel/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/carousel/overview.md",
+        "skills/material-design/references/components/carousel/specs.md",
+        "skills/material-design/references/components/carousel/guidelines.md",
+        "skills/material-design/references/components/carousel/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/chips",
+      "carbonPath": "m3/pages/chips",
+      "fileId": "592d28d0-0c82-4642-a203-556b1e0581b0.json",
+      "title": "Chips",
+      "headerTitle": "Chips",
+      "description": "Chips help people enter information, make selections, filter content, or trigger actions. Use chips to show options for a specific context.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/chips",
+      "updated": "2026-07-17T07:05:14.328Z",
+      "pageCanonId": "592d28d0-0c82-4642-a203-556b1e0581b0",
+      "headerImage": "skills/material-design/assets/images/a66e46c5-mrolc0c0-chips.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/chips/overview.md",
+          "sourceUrl": "https://m3.material.io/components/chips/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/chips/specs.md",
+          "sourceUrl": "https://m3.material.io/components/chips/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/chips/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/chips/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/chips/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/chips/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/chips/overview.md",
+        "skills/material-design/references/components/chips/specs.md",
+        "skills/material-design/references/components/chips/guidelines.md",
+        "skills/material-design/references/components/chips/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/dialogs",
+      "carbonPath": "m3/pages/dialogs",
+      "fileId": "79c01ab5-d09a-4f6c-9aca-f76d310583bc.json",
+      "title": "Dialogs",
+      "headerTitle": "Dialogs",
+      "description": "Dialogs provide important prompts in a user flow. Use dialogs to make sure users act on information",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/dialogs",
+      "updated": "2026-07-28T07:11:33.307Z",
+      "pageCanonId": "79c01ab5-d09a-4f6c-9aca-f76d310583bc",
+      "headerImage": "skills/material-design/assets/images/982ed86e-mrolg618-dialog.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/dialogs/overview.md",
+          "sourceUrl": "https://m3.material.io/components/dialogs/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/dialogs/specs.md",
+          "sourceUrl": "https://m3.material.io/components/dialogs/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/dialogs/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/dialogs/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/dialogs/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/dialogs/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/dialogs/overview.md",
+        "skills/material-design/references/components/dialogs/specs.md",
+        "skills/material-design/references/components/dialogs/guidelines.md",
+        "skills/material-design/references/components/dialogs/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/divider",
+      "carbonPath": "m3/pages/divider",
+      "fileId": "843ffaa9-e73e-45a7-bff7-f198cac0a7c8.json",
+      "title": "Divider",
+      "headerTitle": "Divider",
+      "description": "A divider is a thin line that groups content in lists and containers.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/divider",
+      "updated": "2026-07-17T07:13:07.955Z",
+      "pageCanonId": "843ffaa9-e73e-45a7-bff7-f198cac0a7c8",
+      "headerImage": "skills/material-design/assets/images/a7c150fd-mrolhaoy-divider.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/divider/overview.md",
+          "sourceUrl": "https://m3.material.io/components/divider/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/divider/specs.md",
+          "sourceUrl": "https://m3.material.io/components/divider/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/divider/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/divider/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/divider/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/divider/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/divider/overview.md",
+        "skills/material-design/references/components/divider/specs.md",
+        "skills/material-design/references/components/divider/guidelines.md",
+        "skills/material-design/references/components/divider/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/menus",
+      "carbonPath": "m3/pages/menus",
+      "fileId": "24b60c3f-1ec7-48df-b175-0d8e011a8106.json",
+      "title": "Menus",
+      "headerTitle": "Menus",
+      "description": "Menus display a list of choices on a temporary surface. Menus can open from a variety of components, including icon buttons and text fields.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/menus",
+      "updated": "2026-07-28T07:32:19.493Z",
+      "pageCanonId": "24b60c3f-1ec7-48df-b175-0d8e011a8106",
+      "headerImage": "skills/material-design/assets/images/28de6038-mrolo9uj-menu.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/menus/overview.md",
+          "sourceUrl": "https://m3.material.io/components/menus/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/menus/specs.md",
+          "sourceUrl": "https://m3.material.io/components/menus/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/menus/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/menus/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/menus/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/menus/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/menus/overview.md",
+        "skills/material-design/references/components/menus/specs.md",
+        "skills/material-design/references/components/menus/guidelines.md",
+        "skills/material-design/references/components/menus/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/navigation-bar",
+      "carbonPath": "m3/pages/navigation-bar",
+      "fileId": "9e4cdffa-f7fd-425f-9915-867aafbcc7d6.json",
+      "title": "Navigation bar",
+      "headerTitle": "Navigation bar",
+      "description": "Navigation bars let people switch between UI views on smaller devices. They’re a common navigation component on handheld screens.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/navigation-bar",
+      "updated": "2026-07-28T07:36:27.700Z",
+      "pageCanonId": "9e4cdffa-f7fd-425f-9915-867aafbcc7d6",
+      "headerImage": "skills/material-design/assets/images/ed5a347d-mrolprcj-nav-bar.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/navigation-bar/overview.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-bar/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/navigation-bar/specs.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-bar/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/navigation-bar/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-bar/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/navigation-bar/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-bar/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/navigation-bar/overview.md",
+        "skills/material-design/references/components/navigation-bar/specs.md",
+        "skills/material-design/references/components/navigation-bar/guidelines.md",
+        "skills/material-design/references/components/navigation-bar/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/navigation-drawer",
+      "carbonPath": "m3/pages/navigation-drawer",
+      "fileId": "d2a1a290-0db4-4622-8a4b-bd11b6a4ec8d.json",
+      "title": "Navigation drawer",
+      "headerTitle": "Navigation drawer",
+      "description": "Navigation drawers let people switch between UI views on larger devices. Navigation drawers provide access to destinations in your app.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/navigation-drawer",
+      "updated": "2026-07-30T05:22:52.002Z",
+      "pageCanonId": "d2a1a290-0db4-4622-8a4b-bd11b6a4ec8d",
+      "headerImage": "skills/material-design/assets/images/d8c55002-mrolqnn9-nav-drawer.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/navigation-drawer/overview.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-drawer/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/navigation-drawer/specs.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-drawer/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/navigation-drawer/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-drawer/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/navigation-drawer/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-drawer/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/navigation-drawer/overview.md",
+        "skills/material-design/references/components/navigation-drawer/specs.md",
+        "skills/material-design/references/components/navigation-drawer/guidelines.md",
+        "skills/material-design/references/components/navigation-drawer/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/navigation-rail",
+      "carbonPath": "m3/pages/navigation-rail",
+      "fileId": "98fe42bd-9bb1-4307-9e92-e61e57c3e9da.json",
+      "title": "Navigation rail",
+      "headerTitle": "Navigation rail",
+      "description": "Navigation rails let people switch between UI views on mid-sized devices. They can contain 3-7 destinations plus an optional FAB.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/navigation-rail",
+      "updated": "2026-07-24T07:30:37.949Z",
+      "pageCanonId": "98fe42bd-9bb1-4307-9e92-e61e57c3e9da",
+      "headerImage": "skills/material-design/assets/images/8152bf64-mrols341-nav-rail.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/navigation-rail/overview.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-rail/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/navigation-rail/specs.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-rail/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/navigation-rail/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-rail/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/navigation-rail/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/navigation-rail/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/navigation-rail/overview.md",
+        "skills/material-design/references/components/navigation-rail/specs.md",
+        "skills/material-design/references/components/navigation-rail/guidelines.md",
+        "skills/material-design/references/components/navigation-rail/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/loading-indicator",
+      "carbonPath": "m3/pages/loading-indicator",
+      "fileId": "eb6cf431-55ab-4d41-b3c5-cf4da1bae66f.json",
+      "title": "Loading indicator",
+      "headerTitle": "Loading indicator",
+      "description": "Loading indicators show the progress of a process for a short wait time",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/loading-indicator",
+      "updated": "2026-07-29T13:35:08.589Z",
+      "pageCanonId": "eb6cf431-55ab-4d41-b3c5-cf4da1bae66f",
+      "headerImage": "skills/material-design/assets/images/9db90a3a-mroll4xd-loading-indicator.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/loading-indicator/overview.md",
+          "sourceUrl": "https://m3.material.io/components/loading-indicator/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/loading-indicator/specs.md",
+          "sourceUrl": "https://m3.material.io/components/loading-indicator/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/loading-indicator/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/loading-indicator/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/loading-indicator/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/loading-indicator/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/loading-indicator/overview.md",
+        "skills/material-design/references/components/loading-indicator/specs.md",
+        "skills/material-design/references/components/loading-indicator/guidelines.md",
+        "skills/material-design/references/components/loading-indicator/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/progress-indicators",
+      "carbonPath": "m3/pages/progress-indicators",
+      "fileId": "9a92bb46-ccc8-4752-a144-b770d47fe1dd.json",
+      "title": "Progress indicators",
+      "headerTitle": "Progress indicators",
+      "description": "Progress indicators inform users about the status of ongoing processes, such as loading an app. It show the status of a process in real time.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/progress-indicators",
+      "updated": "2026-07-29T13:37:52.778Z",
+      "pageCanonId": "9a92bb46-ccc8-4752-a144-b770d47fe1dd",
+      "headerImage": "skills/material-design/assets/images/b98c24cf-mrolmmmc-progress-indicator.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/progress-indicators/overview.md",
+          "sourceUrl": "https://m3.material.io/components/progress-indicators/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/progress-indicators/specs.md",
+          "sourceUrl": "https://m3.material.io/components/progress-indicators/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/progress-indicators/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/progress-indicators/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/progress-indicators/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/progress-indicators/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/progress-indicators/overview.md",
+        "skills/material-design/references/components/progress-indicators/specs.md",
+        "skills/material-design/references/components/progress-indicators/guidelines.md",
+        "skills/material-design/references/components/progress-indicators/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/radio-button",
+      "carbonPath": "m3/pages/radio-button",
+      "fileId": "091d4b7c-1ab2-4050-963a-4e2558ee5d08.json",
+      "title": "Radio button",
+      "headerTitle": "Radio button",
+      "description": "Radio buttons allow users to select one option from a set.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/radio-button",
+      "updated": "2026-07-17T07:17:47.331Z",
+      "pageCanonId": "091d4b7c-1ab2-4050-963a-4e2558ee5d08",
+      "headerImage": "skills/material-design/assets/images/4f5493ed-mrolqz3g-radio-button.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/radio-button/overview.md",
+          "sourceUrl": "https://m3.material.io/components/radio-button/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/radio-button/specs.md",
+          "sourceUrl": "https://m3.material.io/components/radio-button/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/radio-button/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/radio-button/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/radio-button/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/radio-button/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/radio-button/overview.md",
+        "skills/material-design/references/components/radio-button/specs.md",
+        "skills/material-design/references/components/radio-button/guidelines.md",
+        "skills/material-design/references/components/radio-button/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/search",
+      "carbonPath": "m3/pages/search",
+      "fileId": "22081e54-b56a-47b2-b137-9ba82953f05e.json",
+      "title": "Search",
+      "headerTitle": "Search",
+      "description": "Search lets people enter a keyword or phrase to get relevant information. Search bars can display suggested keywords or phrases as the user types.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/search",
+      "updated": "2026-07-27T04:04:05.736Z",
+      "pageCanonId": "22081e54-b56a-47b2-b137-9ba82953f05e",
+      "headerImage": "skills/material-design/assets/images/6aa7eaea-mrolplrw-search-bar.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/search/overview.md",
+          "sourceUrl": "https://m3.material.io/components/search/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/search/specs.md",
+          "sourceUrl": "https://m3.material.io/components/search/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/search/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/search/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/search/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/search/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/search/overview.md",
+        "skills/material-design/references/components/search/specs.md",
+        "skills/material-design/references/components/search/guidelines.md",
+        "skills/material-design/references/components/search/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/side-sheets",
+      "carbonPath": "m3/pages/side-sheets",
+      "fileId": "040dabe3-ed0f-4759-824d-812224e78af3.json",
+      "title": "Side sheets",
+      "headerTitle": "Side sheets",
+      "description": "Side sheets are surfaces containing supplementary content or actions to support tasks as part of a flow.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/side-sheets",
+      "updated": "2026-07-28T07:57:48.089Z",
+      "pageCanonId": "040dabe3-ed0f-4759-824d-812224e78af3",
+      "headerImage": "skills/material-design/assets/images/8356bb92-mrogenhe-hero-1x1.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/side-sheets/overview.md",
+          "sourceUrl": "https://m3.material.io/components/side-sheets/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/side-sheets/specs.md",
+          "sourceUrl": "https://m3.material.io/components/side-sheets/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/side-sheets/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/side-sheets/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/side-sheets/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/side-sheets/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/side-sheets/overview.md",
+        "skills/material-design/references/components/side-sheets/specs.md",
+        "skills/material-design/references/components/side-sheets/guidelines.md",
+        "skills/material-design/references/components/side-sheets/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/sliders",
+      "carbonPath": "m3/pages/sliders",
+      "fileId": "4d160e88-c954-4614-8d11-4ec3ed399c92.json",
+      "title": "Sliders",
+      "headerTitle": "Sliders",
+      "description": "Sliders let users make selections from a range of values. There are four configurations: continuous, discrete, centered, range selection.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/sliders",
+      "updated": "2026-07-17T07:13:18.037Z",
+      "pageCanonId": "4d160e88-c954-4614-8d11-4ec3ed399c92",
+      "headerImage": "skills/material-design/assets/images/df25d8e8-mroleghn-slider.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/sliders/overview.md",
+          "sourceUrl": "https://m3.material.io/components/sliders/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/sliders/specs.md",
+          "sourceUrl": "https://m3.material.io/components/sliders/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/sliders/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/sliders/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/sliders/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/sliders/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/sliders/overview.md",
+        "skills/material-design/references/components/sliders/specs.md",
+        "skills/material-design/references/components/sliders/guidelines.md",
+        "skills/material-design/references/components/sliders/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/switch",
+      "carbonPath": "m3/pages/switch",
+      "fileId": "a4ad43f1-5c39-44b2-ae15-a7110bdf4fa6.json",
+      "title": "Switch",
+      "headerTitle": "Switch",
+      "description": "Switches toggle the selection of an item on or off. Switches are the best way to let users adjust settings.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/switch",
+      "updated": "2026-07-17T07:03:01.922Z",
+      "pageCanonId": "a4ad43f1-5c39-44b2-ae15-a7110bdf4fa6",
+      "headerImage": "skills/material-design/assets/images/78ac94dc-mrol9oru-switch.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/switch/overview.md",
+          "sourceUrl": "https://m3.material.io/components/switch/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/switch/specs.md",
+          "sourceUrl": "https://m3.material.io/components/switch/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/switch/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/switch/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/switch/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/switch/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/switch/overview.md",
+        "skills/material-design/references/components/switch/specs.md",
+        "skills/material-design/references/components/switch/guidelines.md",
+        "skills/material-design/references/components/switch/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/text-fields",
+      "carbonPath": "m3/pages/text-fields",
+      "fileId": "8741ef66-1a80-4b39-adb1-66bea5e6992f.json",
+      "title": "Text fields",
+      "headerTitle": "Text fields",
+      "description": "Text fields let users enter text into a UI. They typically appear in forms and dialogs.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/text-fields",
+      "updated": "2026-09-08T08:21:17.878Z",
+      "pageCanonId": "8741ef66-1a80-4b39-adb1-66bea5e6992f",
+      "headerImage": "skills/material-design/assets/images/d5f29b17-mrol2zzv-textfields.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/text-fields/overview.md",
+          "sourceUrl": "https://m3.material.io/components/text-fields/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/text-fields/specs.md",
+          "sourceUrl": "https://m3.material.io/components/text-fields/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/text-fields/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/text-fields/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/text-fields/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/text-fields/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/text-fields/overview.md",
+        "skills/material-design/references/components/text-fields/specs.md",
+        "skills/material-design/references/components/text-fields/guidelines.md",
+        "skills/material-design/references/components/text-fields/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/tooltips",
+      "carbonPath": "m3/pages/tooltips",
+      "fileId": "cb07b841-eae0-4959-bbab-25b1971714ca.json",
+      "title": "Tooltips",
+      "headerTitle": "Tooltips",
+      "description": "Tooltips display brief labels or messages. Tooltips are informative, specific, and action-oriented text labels that provide contextual support",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/tooltips",
+      "updated": "2026-07-17T07:03:02.412Z",
+      "pageCanonId": "cb07b841-eae0-4959-bbab-25b1971714ca",
+      "headerImage": "skills/material-design/assets/images/85dcf0fb-mrokvaf6-tooltips.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/tooltips/overview.md",
+          "sourceUrl": "https://m3.material.io/components/tooltips/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/tooltips/specs.md",
+          "sourceUrl": "https://m3.material.io/components/tooltips/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/tooltips/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/tooltips/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/tooltips/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/tooltips/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/tooltips/overview.md",
+        "skills/material-design/references/components/tooltips/specs.md",
+        "skills/material-design/references/components/tooltips/guidelines.md",
+        "skills/material-design/references/components/tooltips/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/app-bars",
+      "carbonPath": "m3/pages/app-bars",
+      "fileId": "4135ef28-314c-44dc-b829-6e94a36b69f2.json",
+      "title": "App bars",
+      "headerTitle": "App bars",
+      "description": "Top app bars display navigation, actions, and text at the top of a screen. They contain a title and actions related to the current screen.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/app-bars",
+      "updated": "2026-07-24T06:22:06.561Z",
+      "pageCanonId": "4135ef28-314c-44dc-b829-6e94a36b69f2",
+      "headerImage": "skills/material-design/assets/images/e7ae438b-mroev7y0-hero-1x1-light.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/app-bars/overview.md",
+          "sourceUrl": "https://m3.material.io/components/app-bars/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/app-bars/specs.md",
+          "sourceUrl": "https://m3.material.io/components/app-bars/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/app-bars/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/app-bars/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/app-bars/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/app-bars/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/app-bars/overview.md",
+        "skills/material-design/references/components/app-bars/specs.md",
+        "skills/material-design/references/components/app-bars/guidelines.md",
+        "skills/material-design/references/components/app-bars/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/lists",
+      "carbonPath": "m3/pages/lists",
+      "fileId": "6d4033c2-f92c-4c43-b585-b3bce8468d48.json",
+      "title": "Lists",
+      "headerTitle": "Lists",
+      "description": "Lists are continuous, vertical indexes of text or images.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/lists",
+      "updated": "2026-08-06T17:09:16.197Z",
+      "pageCanonId": "6d4033c2-f92c-4c43-b585-b3bce8468d48",
+      "headerImage": "skills/material-design/assets/images/5ecbc028-mrolj0m0-list.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/lists/overview.md",
+          "sourceUrl": "https://m3.material.io/components/lists/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/lists/specs.md",
+          "sourceUrl": "https://m3.material.io/components/lists/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/lists/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/lists/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/lists/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/lists/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/lists/overview.md",
+        "skills/material-design/references/components/lists/specs.md",
+        "skills/material-design/references/components/lists/guidelines.md",
+        "skills/material-design/references/components/lists/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/badges",
+      "carbonPath": "m3/pages/badges",
+      "fileId": "e18a73ff-b00d-46e7-af20-ab9dd24bf579.json",
+      "title": "Badges",
+      "headerTitle": "Badges",
+      "description": "Badges are used as indicators to convey dynamic information, such as counts or status. A badge can include labels or numbers.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/badges",
+      "updated": "2026-07-17T06:58:42.753Z",
+      "pageCanonId": "e18a73ff-b00d-46e7-af20-ab9dd24bf579",
+      "headerImage": "skills/material-design/assets/images/2f85757a-mrokq7vv-badge.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/badges/overview.md",
+          "sourceUrl": "https://m3.material.io/components/badges/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/badges/specs.md",
+          "sourceUrl": "https://m3.material.io/components/badges/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/badges/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/badges/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/badges/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/badges/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/badges/overview.md",
+        "skills/material-design/references/components/badges/specs.md",
+        "skills/material-design/references/components/badges/guidelines.md",
+        "skills/material-design/references/components/badges/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/tabs",
+      "carbonPath": "m3/pages/tabs",
+      "fileId": "f37f47ba-8e67-4f1e-98a3-3bea94879e52.json",
+      "title": "Tabs",
+      "headerTitle": "Tabs",
+      "description": "Tabs organize content across different screens, data sets, and other interactions.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/tabs",
+      "updated": "2026-07-17T07:03:01.541Z",
+      "pageCanonId": "f37f47ba-8e67-4f1e-98a3-3bea94879e52",
+      "headerImage": "skills/material-design/assets/images/2b3549ca-mrol7c2h-tabs.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/tabs/overview.md",
+          "sourceUrl": "https://m3.material.io/components/tabs/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/tabs/specs.md",
+          "sourceUrl": "https://m3.material.io/components/tabs/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/tabs/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/tabs/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/tabs/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/tabs/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/tabs/overview.md",
+        "skills/material-design/references/components/tabs/specs.md",
+        "skills/material-design/references/components/tabs/guidelines.md",
+        "skills/material-design/references/components/tabs/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/checkbox",
+      "carbonPath": "m3/pages/checkbox",
+      "fileId": "c0332583-8417-4b80-a0a1-e283781d31c6.json",
+      "title": "Checkbox",
+      "headerTitle": "Checkbox",
+      "description": "Checkboxes allow users to select one or more items from a set. Checkboxes can turn an option on or off.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/checkbox",
+      "updated": "2026-08-12T09:53:04.800Z",
+      "pageCanonId": "c0332583-8417-4b80-a0a1-e283781d31c6",
+      "headerImage": "skills/material-design/assets/images/004cd063-mrolb4sl-checkbox.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/checkbox/overview.md",
+          "sourceUrl": "https://m3.material.io/components/checkbox/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/checkbox/specs.md",
+          "sourceUrl": "https://m3.material.io/components/checkbox/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/checkbox/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/checkbox/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/checkbox/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/checkbox/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/checkbox/overview.md",
+        "skills/material-design/references/components/checkbox/specs.md",
+        "skills/material-design/references/components/checkbox/guidelines.md",
+        "skills/material-design/references/components/checkbox/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/date-pickers",
+      "carbonPath": "m3/pages/date-pickers",
+      "fileId": "523144a0-9184-44bd-93f0-5b4c7355f421.json",
+      "title": "Date pickers",
+      "headerTitle": "Date pickers",
+      "description": "Date pickers let people select a date, or a range of dates. Date pickers can display past, present, or future dates.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/date-pickers",
+      "updated": "2026-07-27T14:12:27.562Z",
+      "pageCanonId": "523144a0-9184-44bd-93f0-5b4c7355f421",
+      "headerImage": "skills/material-design/assets/images/f7780654-mrolej37-date-picker.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/date-pickers/overview.md",
+          "sourceUrl": "https://m3.material.io/components/date-pickers/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/date-pickers/specs.md",
+          "sourceUrl": "https://m3.material.io/components/date-pickers/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/date-pickers/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/date-pickers/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/date-pickers/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/date-pickers/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/date-pickers/overview.md",
+        "skills/material-design/references/components/date-pickers/specs.md",
+        "skills/material-design/references/components/date-pickers/guidelines.md",
+        "skills/material-design/references/components/date-pickers/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/time-pickers",
+      "carbonPath": "m3/pages/time-pickers",
+      "fileId": "ec8e6da4-b726-403d-bab7-3fb660b6ef86.json",
+      "title": "Time pickers",
+      "headerTitle": "Time pickers",
+      "description": "Time pickers help users select and set a specific time. There are two types of time pickers: dial and input.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/time-pickers",
+      "updated": "2026-07-17T07:13:07.343Z",
+      "pageCanonId": "ec8e6da4-b726-403d-bab7-3fb660b6ef86",
+      "headerImage": "skills/material-design/assets/images/f1088cc3-mrolf3da-time-picker.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/time-pickers/overview.md",
+          "sourceUrl": "https://m3.material.io/components/time-pickers/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/time-pickers/specs.md",
+          "sourceUrl": "https://m3.material.io/components/time-pickers/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/time-pickers/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/time-pickers/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/time-pickers/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/time-pickers/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/time-pickers/overview.md",
+        "skills/material-design/references/components/time-pickers/specs.md",
+        "skills/material-design/references/components/time-pickers/guidelines.md",
+        "skills/material-design/references/components/time-pickers/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "components/snackbar",
+      "carbonPath": "m3/pages/snackbar",
+      "fileId": "26cf2750-80f7-43f8-a155-834aa01276df.json",
+      "title": "Snackbar",
+      "headerTitle": "Snackbar",
+      "description": "Snackbars provide brief messages about app processes at the bottom of the screen.",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/snackbar",
+      "updated": "2026-07-28T08:03:08.607Z",
+      "pageCanonId": "26cf2750-80f7-43f8-a155-834aa01276df",
+      "headerImage": "skills/material-design/assets/images/80fde276-mrolbxf9-snack-bars.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/snackbar/overview.md",
+          "sourceUrl": "https://m3.material.io/components/snackbar/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/snackbar/specs.md",
+          "sourceUrl": "https://m3.material.io/components/snackbar/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/snackbar/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/snackbar/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/snackbar/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/snackbar/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/snackbar/overview.md",
+        "skills/material-design/references/components/snackbar/specs.md",
+        "skills/material-design/references/components/snackbar/guidelines.md",
+        "skills/material-design/references/components/snackbar/accessibility.md"
+      ],
+      "hidden": false
+    }
+  ]
+}
