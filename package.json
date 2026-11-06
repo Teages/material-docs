@@ -1,5 +1,5 @@
 {
-  "name": "material-design",
+  "name": "material-docs",
   "type": "module",
   "version": "0.0.0",
   "devEngines": {
@@ -17,7 +17,7 @@
   "private": true,
   "description": "Offline Markdown mirror of the Material Design 3 documentation",
   "license": "Apache-2.0 OR CC-BY-4.0",
-  "repository": "Teages/material-design",
+  "repository": "Teages/material-docs",
   "scripts": {
     "test": "vitest run",
     "lint": "eslint --cache .",
