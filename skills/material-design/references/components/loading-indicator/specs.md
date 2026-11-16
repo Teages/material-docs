@@ -41,8 +41,8 @@ Loading indicators show the progress of a process for a short wait time
 
 Loading indicators have a single token set.
 
-::: token-table token-table-68895be451a51c31-07386fca
-**Loading indicator tokens** · 1 token set · 8 tokens · [live token table](https://m3.material.io/components/loading-indicator/specs) · DSDB `TOKEN_TABLE.68895be451a51c31`
+::: token-table loading-indicator
+**Loading indicator tokens** · 1 token set · 8 tokens · [live token table](https://m3.material.io/components/loading-indicator/specs) · [full token data](../../../tokens/tables/loading-indicator.json) · DSDB `TOKEN_TABLE.68895be451a51c31`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

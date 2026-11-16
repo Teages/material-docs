@@ -43,8 +43,8 @@ Three color sets:
 
 Use the table's menu to switch token sets. The FAB menu has a common token set and six color sets, three for each element (close button and menu item). [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-1a076cec8bc202c2-ee63ce38
-**FAB menu tokens** · 7 token sets · 117 tokens · [live token table](https://m3.material.io/components/fab-menu/specs) · DSDB `TOKEN_TABLE.1a076cec8bc202c2`
+::: token-table fab-menu
+**FAB menu tokens** · 7 token sets · 117 tokens · [live token table](https://m3.material.io/components/fab-menu/specs) · [full token data](../../../tokens/tables/fab-menu.json) · DSDB `TOKEN_TABLE.1a076cec8bc202c2`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

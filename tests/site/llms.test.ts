@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   buildAssetMap,
   rewriteAssetLinks,
+  rewriteTokenLinks,
   splitFrontmatter,
   toMarkdownSource,
 } from '../../.vitepress/llms.ts'
@@ -59,5 +60,17 @@ describe('llms markdown source', () => {
   it('keeps the original link when the asset was not emitted', () => {
     const markdown = '![Missing](../../../assets/images/missing.webp)'
     expect(rewriteAssetLinks(markdown, () => undefined)).toBe(markdown)
+  })
+
+  it('rewrites relative token links to the published path', () => {
+    expect(rewriteTokenLinks('[full token data](../../../tokens/tables/token-table-a-12345678.json)'))
+      .toBe('[full token data](/tokens/tables/token-table-a-12345678.json)')
+    expect(rewriteTokenLinks('[full token data](../tokens/tables/a.json)', '/base/'))
+      .toBe('[full token data](/base/tokens/tables/a.json)')
+  })
+
+  it('leaves remote token links alone', () => {
+    const markdown = '[data](https://example.com/tokens/tables/a.json)'
+    expect(rewriteTokenLinks(markdown)).toBe(markdown)
   })
 })

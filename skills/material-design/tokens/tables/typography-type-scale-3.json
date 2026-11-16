@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "typography-type-scale-3",
+  "title": "Typography",
+  "moduleType": "TYPOGRAPHY",
+  "resourceName": "designSystems/20543ce18892f7d9",
+  "source": "https://m3.material.io/styles/typography/type-scale-tokens",
+  "dataKey": "TYPOGRAPHY.20543ce18892f7d9",
+  "contextGroups": [{"name":"theme","label":"Theme","selected":"light","options":[{"name":"light","label":"Light"}],"offered":false},{"name":"platform","label":"Platform","selected":"android","options":[{"name":"android","label":"Android"}],"offered":true},{"name":"audience","label":"Audience","selected":"3p","options":[{"name":"3p","label":"3P"}],"offered":true},{"name":"motion.scheme","label":"Motion scheme","selected":"standard","options":[{"name":"standard","label":"Standard"}],"offered":false},{"name":"font","label":"Font","selected":"static","options":[{"name":"static","label":"Static"}],"offered":true},{"name":"contrast","label":"Contrast","selected":"default","options":[{"name":"default","label":"Default"}],"offered":false},{"name":"ios.dark.theme.elevation","label":"iOS dark theme elevation","selected":"none","options":[{"name":"none","label":"None"}],"offered":false},{"name":"ios.weight.setting","label":"iOS weight setting","selected":"default","options":[{"name":"default","label":"Default"}],"offered":false},{"name":"language.height","label":"Language height","selected":"small","options":[{"name":"small","label":"Small"}],"offered":false}],
+  "contexts": [{"key":"","label":"Default","tags":{"theme":"light","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"default","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}}],
+  "unmatchedSets": [],
+  "unmatchedContexts": [],
+  "stats": {"tokens":28,"unresolved":0},
+  "sets": [
+    {"name":"md.ref.typeface","label":"Fonts & weights","description":"Font and weight tokens","groups":[
+      {"label":"Brand","tokens":[
+        {"name":"md.ref.typeface.brand","label":"Brand typeface","type":"FONT_NAMES","values":[{"refs":[],"text":"Roboto","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Plain","tokens":[
+        {"name":"md.ref.typeface.plain","label":"Plain typeface","type":"FONT_NAMES","values":[{"refs":[],"text":"Roboto","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Variable","tokens":[
+        {"name":"md.ref.typeface.variable.brand","label":"Variable brand typeface","type":"FONT_NAMES","values":[{"refs":[],"text":"Roboto Flex","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.variable.plain","label":"Variable plain typeface","type":"FONT_NAMES","values":[{"refs":[],"text":"Roboto Flex","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Weight","tokens":[
+        {"name":"md.ref.typeface.weight-regular","label":"Regular weight","type":"FONT_WEIGHT","values":[{"refs":[],"text":"400","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.weight-medium","label":"Medium weight","type":"FONT_WEIGHT","values":[{"refs":[],"text":"500","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.weight-semibold","label":"Semi bold weight","type":"FONT_WEIGHT","values":[{"refs":[],"text":"600","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.weight-bold","label":"Bold weight","type":"FONT_WEIGHT","values":[{"refs":[],"text":"700","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Variable wght","tokens":[
+        {"name":"md.ref.typeface.variable.wght-medium","label":"Variable medium wght","type":"AXIS_VALUE","values":[{"refs":[],"text":"wght 500","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.variable.wght-semibold","label":"Variable semi bold wght","type":"AXIS_VALUE","values":[{"refs":[],"text":"wght 600","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.variable.wght-bold","label":"Variable bold wght","type":"AXIS_VALUE","values":[{"refs":[],"text":"wght 700","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.variable.wght-regular","label":"Variable regular wght","type":"AXIS_VALUE","values":[{"refs":[],"text":"wght 400","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Roundness","tokens":[
+        {"name":"md.ref.typeface.emphasized.rond","label":"Emphasized rond","type":"AXIS_VALUE","values":[{"refs":[],"text":"ROND 0","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Line height","tokens":[
+        {"name":"md.ref.typeface.display-medium.line-height","label":"Display medium line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"52pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.display-small.line-height","label":"Display small line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"44pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.headline-large.line-height","label":"Headline large line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"40pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.headline-medium.line-height","label":"Headline medium line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"36pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.headline-small.line-height","label":"Headline small line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"32pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.title-large.line-height","label":"Title large line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"28pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.title-medium.line-height","label":"Title medium line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"24pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.title-small.line-height","label":"Title small line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"20pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.label-large.line-height","label":"Label large line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"20pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.label-medium.line-height","label":"Label medium line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"16pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.label-small.line-height","label":"Label small line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"16pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.body-large.line-height","label":"Body large line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"24pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.body-medium.line-height","label":"Body medium line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"20pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.body-small.line-height","label":"Body small line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"16pt","resolved":true}],"byContext":[0]},
+        {"name":"md.ref.typeface.display-large.line-height","label":"Display large line height","type":"LINE_HEIGHT","values":[{"refs":[],"text":"64pt","resolved":true}],"byContext":[0]}
+      ]}
+    ]}
+  ]
+}

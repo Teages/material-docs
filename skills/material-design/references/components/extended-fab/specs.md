@@ -42,8 +42,8 @@ The baseline extended FAB is no longer recommended in the M3 expressive update. 
 
 Use the table's menu to select a token set. Extended FAB tokens are organized by size and color.
 
-::: token-table token-table-36500f77b86d20a5-5232fe44
-**Extended FAB tokens** · 9 token sets · 219 tokens · [live token table](https://m3.material.io/components/extended-fab/specs) · DSDB `TOKEN_TABLE.36500f77b86d20a5`
+::: token-table extended-fab
+**Extended FAB tokens** · 9 token sets · 219 tokens · [live token table](https://m3.material.io/components/extended-fab/specs) · [full token data](../../../tokens/tables/extended-fab.json) · DSDB `TOKEN_TABLE.36500f77b86d20a5`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -415,8 +415,8 @@ Without icon
 
 Use the table's menu to select a token set. The baseline extended FAB token sets are organized by common tokens, then by surface and branded color styles. Other color styles like primary, secondary, and tertiary are still used by the latest extended FABs.
 
-::: token-table token-table-36500f77b86d20a5-ad57b2e7
-**Extended FAB tokens** · 12 token sets · 298 tokens · [live token table](https://m3.material.io/components/extended-fab/specs) · DSDB `TOKEN_TABLE.36500f77b86d20a5`
+::: token-table extended-fab-2
+**Extended FAB tokens** · 12 token sets · 298 tokens · [live token table](https://m3.material.io/components/extended-fab/specs) · [full token data](../../../tokens/tables/extended-fab-2.json) · DSDB `TOKEN_TABLE.36500f77b86d20a5`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

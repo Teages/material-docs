@@ -27,8 +27,8 @@ Modal bottom sheets are above a scrim while standard bottom sheets don't have a 
 
 Browse the component elements, attributes, tokens, and their values. [*Learn more about design tokens*](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-75e530a1014802b3-9e98136c
-**Bottom sheets tokens** · 1 token set · 13 tokens · [live token table](https://m3.material.io/components/bottom-sheets/specs) · DSDB `TOKEN_TABLE.75e530a1014802b3`
+::: token-table bottom-sheets
+**Bottom sheets tokens** · 1 token set · 13 tokens · [live token table](https://m3.material.io/components/bottom-sheets/specs) · [full token data](../../../tokens/tables/bottom-sheets.json) · DSDB `TOKEN_TABLE.75e530a1014802b3`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

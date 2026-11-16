@@ -5,6 +5,7 @@ export default antfu({
     '.vitepress/**',
     'assets/**',
     'skills/material-design/references/**',
+    'skills/material-design/tokens/**',
     'skills/material-design/assets/**',
     'meta/**',
     'cache/**',

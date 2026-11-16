@@ -17,12 +17,20 @@ interface Variant {
   index: number
 }
 
-export function tokenTableMarkdown(data: TokenTableData): string {
+export interface TokenTableMarkdownOptions {
+  /** Relative link from the current page to the full token JSON. */
+  dataLink?: string
+}
+
+export function tokenTableMarkdown(data: TokenTableData, options: TokenTableMarkdownOptions = {}): string {
   const switchable = switchableGroups(data.contextGroups)
   const variants = singleAxisVariants(data)
+  const dataLink = options.dataLink
+    ? ` · ${markdownLink('full token data', options.dataLink)}`
+    : ''
   const lines: string[] = [
     `::: ${TOKEN_TABLE_CONTAINER} ${data.id}`,
-    `**${inline(data.title)} tokens** · ${count(data.sets.length, 'token set')} · ${count(data.stats.tokens, 'token')} · ${markdownLink('live token table', data.source)} · DSDB \`${data.dataKey}\``,
+    `**${inline(data.title)} tokens** · ${count(data.sets.length, 'token set')} · ${count(data.stats.tokens, 'token')} · ${markdownLink('live token table', data.source)}${dataLink} · DSDB \`${data.dataKey}\``,
     '',
     `- Default context: ${contextList(data.contextGroups.filter(group => group.offered))}`,
   ]

@@ -21,8 +21,8 @@ The spacing system tokens are only used on Jetpack Compose.
 
 ## System spacing tokens
 
-::: token-table measurement-20543ce18892f7d9-c15fd561
-**Measurement tokens** · 1 token set · 18 tokens · [live token table](https://m3.material.io/styles/spacing/tokens) · DSDB `MEASUREMENT.20543ce18892f7d9`
+::: token-table spacing
+**Measurement tokens** · 1 token set · 18 tokens · [live token table](https://m3.material.io/styles/spacing/tokens) · [full token data](../../../tokens/tables/spacing.json) · DSDB `MEASUREMENT.20543ce18892f7d9`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

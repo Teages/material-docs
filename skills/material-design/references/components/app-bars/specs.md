@@ -62,8 +62,8 @@ Text labels, including supporting text, can be aligned to the leading edge or ce
 
 Select a token set to view in the table's menu. App bar token sets are organized into a common token set, and size-specific tokens. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-3ec622835c7987b5-b5807e31
-**App bars tokens** · 4 token sets · 34 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · DSDB `TOKEN_TABLE.3ec622835c7987b5`
+::: token-table app-bars
+**App bars tokens** · 4 token sets · 34 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · [full token data](../../../tokens/tables/app-bars.json) · DSDB `TOKEN_TABLE.3ec622835c7987b5`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
 - Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
@@ -136,8 +136,8 @@ For the large flexible app bar.
 
 The default [search](../search/overview.md "Search lets people enter a keyword or phrase to get relevant information.") component tokens are used in the search app bar.
 
-::: token-table token-table-07341534518f78d0-3408b106
-**Search tokens** · 2 token sets · 85 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · DSDB `TOKEN_TABLE.07341534518f78d0`
+::: token-table app-bars-2
+**Search tokens** · 2 token sets · 85 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · [full token data](../../../tokens/tables/app-bars-2.json) · DSDB `TOKEN_TABLE.07341534518f78d0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small
@@ -398,8 +398,8 @@ Medium and large app bars have the same elements:
 
 Select a token set to view in the table's menu. Baseline app bar token sets are organized into medium, large, and older baseline token sets. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-3ec622835c7987b5-4da6e74f
-**App bars tokens** · 6 token sets · 80 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · DSDB `TOKEN_TABLE.3ec622835c7987b5`
+::: token-table app-bars-3
+**App bars tokens** · 6 token sets · 80 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · [full token data](../../../tokens/tables/app-bars-3.json) · DSDB `TOKEN_TABLE.3ec622835c7987b5`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

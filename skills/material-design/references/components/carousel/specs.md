@@ -26,8 +26,8 @@ Carousels show a collection of items that can be scrolled on and off the screen.
 
 Browse the component elements, attributes, tokens, and their values.
 
-::: token-table token-table-43a124d2adc8a2ef-ac9cdbf9
-**Carousel tokens** · 1 token set · 27 tokens · [live token table](https://m3.material.io/components/carousel/specs) · DSDB `TOKEN_TABLE.43a124d2adc8a2ef`
+::: token-table carousel
+**Carousel tokens** · 1 token set · 27 tokens · [live token table](https://m3.material.io/components/carousel/specs) · [full token data](../../../tokens/tables/carousel.json) · DSDB `TOKEN_TABLE.43a124d2adc8a2ef`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

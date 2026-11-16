@@ -21,8 +21,8 @@ Time pickers help users select and set a specific time. There are two types of t
 
 Select a component variant below to see its elements, attributes, tokens, and their values. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-39f4b152dd9bd292-e1c4fa05
-**Time pickers tokens** · 2 token sets · 174 tokens · [live token table](https://m3.material.io/components/time-pickers/specs) · DSDB `TOKEN_TABLE.39f4b152dd9bd292`
+::: token-table time-pickers
+**Time pickers tokens** · 2 token sets · 174 tokens · [live token table](https://m3.material.io/components/time-pickers/specs) · [full token data](../../../tokens/tables/time-pickers.json) · DSDB `TOKEN_TABLE.39f4b152dd9bd292`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

@@ -59,8 +59,8 @@ A baseline **menu** has square corners, as compared to a **vertical menu’s** r
 
 Browse the component elements, attributes, tokens, and their values. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-385a28e5d3bb3dd0-0cc26be5
-**Menus tokens** · 3 token sets · 213 tokens · [live token table](https://m3.material.io/components/menus/specs) · DSDB `TOKEN_TABLE.385a28e5d3bb3dd0`
+::: token-table menus
+**Menus tokens** · 3 token sets · 213 tokens · [live token table](https://m3.material.io/components/menus/specs) · [full token data](../../../tokens/tables/menus.json) · DSDB `TOKEN_TABLE.385a28e5d3bb3dd0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small
@@ -409,8 +409,8 @@ Browse the component elements, attributes, tokens, and their values. [Learn abou
 
 <a id="c811d2fa-469a-4e4e-9d9f-0f535c5c9b4c"></a>
 
-::: token-table token-table-385a28e5d3bb3dd0-50e7068d
-**Menus tokens** · 1 token set · 49 tokens · [live token table](https://m3.material.io/components/menus/specs) · DSDB `TOKEN_TABLE.385a28e5d3bb3dd0`
+::: token-table menus-2
+**Menus tokens** · 1 token set · 49 tokens · [live token table](https://m3.material.io/components/menus/specs) · [full token data](../../../tokens/tables/menus-2.json) · DSDB `TOKEN_TABLE.385a28e5d3bb3dd0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

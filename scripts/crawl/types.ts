@@ -202,6 +202,10 @@ export interface BuildContext {
   brokenLinks: Set<string>
   /** Normalized token tables referenced by generated Markdown, keyed by table id. */
   tokenTables?: Map<string, TokenTableData>
+  /** Markdown pages that embed each token table, keyed by table id. */
+  tokenTablePages?: Map<string, Set<string>>
+  /** Table ids planned per `tokenTableKey(sourceUrl, chunk)`. */
+  tokenTableIds?: Map<string, string>
   rewriteHref: (href: string, currentFile: string) => string
   resolveMedia: (source: string, currentFile: string) => string
 }

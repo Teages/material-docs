@@ -4,7 +4,7 @@ import { computed, onMounted, reactive, ref, useId } from 'vue'
 
 const props = defineProps<{ tableId: string }>()
 
-const loaders = import.meta.glob<TokenTableData>('../../data/token-tables/*.json', { import: 'default' })
+const loaders = import.meta.glob<TokenTableData>('../../../skills/material-design/tokens/tables/*.json', { import: 'default' })
 
 const status = ref<'idle' | 'loading' | 'ready' | 'missing' | 'error'>('idle')
 const data = ref<TokenTableData | null>(null)
@@ -14,7 +14,7 @@ const selection = reactive<Record<string, string>>({})
 const uid = useId()
 
 onMounted(async () => {
-  const loader = loaders[`../../data/token-tables/${props.tableId}.json`]
+  const loader = loaders[`../../../skills/material-design/tokens/tables/${props.tableId}.json`]
   if (!loader) {
     status.value = 'missing'
     return

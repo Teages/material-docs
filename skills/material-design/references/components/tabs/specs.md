@@ -19,8 +19,8 @@ Tabs organize content across different screens, data sets, and other interaction
 
 Select a component variant below to see its elements, attributes, tokens, and their values.
 
-::: token-table token-table-6039f0080a95df1e-7010d0a2
-**Tabs tokens** · 2 token sets · 83 tokens · [live token table](https://m3.material.io/components/tabs/specs) · DSDB `TOKEN_TABLE.6039f0080a95df1e`
+::: token-table tabs
+**Tabs tokens** · 2 token sets · 83 tokens · [live token table](https://m3.material.io/components/tabs/specs) · [full token data](../../../tokens/tables/tabs.json) · DSDB `TOKEN_TABLE.6039f0080a95df1e`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

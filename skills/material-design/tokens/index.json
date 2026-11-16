@@ -1,0 +1,1036 @@
+{
+  "schema": 1,
+  "tables": [
+    {
+      "id": "app-bars",
+      "title": "App bars",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/app-bars/specs",
+      "dataKey": "TOKEN_TABLE.3ec622835c7987b5",
+      "pages": [
+        "skills/material-design/references/components/app-bars/specs.md"
+      ],
+      "sets": [
+        "md.comp.app-bar",
+        "md.comp.app-bar.small",
+        "md.comp.app-bar.medium-flexible",
+        "md.comp.app-bar.large-flexible"
+      ],
+      "tokens": 34,
+      "contexts": 1
+    },
+    {
+      "id": "app-bars-3",
+      "title": "App bars",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/app-bars/specs",
+      "dataKey": "TOKEN_TABLE.3ec622835c7987b5",
+      "pages": [
+        "skills/material-design/references/components/app-bars/specs.md"
+      ],
+      "sets": [
+        "md.comp.app-bar.medium",
+        "md.comp.app-bar.large",
+        "md.comp.top-app-bar.small",
+        "md.comp.top-app-bar.medium",
+        "md.comp.top-app-bar.large",
+        "md.comp.top-app-bar.small.centered"
+      ],
+      "tokens": 80,
+      "contexts": 6
+    },
+    {
+      "id": "badges",
+      "title": "Badges",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/badges/specs",
+      "dataKey": "TOKEN_TABLE.59a1b3a9a90ca8b3",
+      "pages": [
+        "skills/material-design/references/components/badges/specs.md"
+      ],
+      "sets": [
+        "md.comp.badge"
+      ],
+      "tokens": 13,
+      "contexts": 6
+    },
+    {
+      "id": "bottom-sheets",
+      "title": "Bottom sheets",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/bottom-sheets/specs",
+      "dataKey": "TOKEN_TABLE.75e530a1014802b3",
+      "pages": [
+        "skills/material-design/references/components/bottom-sheets/specs.md"
+      ],
+      "sets": [
+        "md.comp.sheet.bottom"
+      ],
+      "tokens": 13,
+      "contexts": 6
+    },
+    {
+      "id": "button-groups",
+      "title": "Button groups",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/button-groups/specs",
+      "dataKey": "TOKEN_TABLE.082d7fd6e058b011",
+      "pages": [
+        "skills/material-design/references/components/button-groups/specs.md"
+      ],
+      "sets": [
+        "md.comp.button-group.standard.xsmall",
+        "md.comp.button-group.standard.small",
+        "md.comp.button-group.standard.medium",
+        "md.comp.button-group.standard.large",
+        "md.comp.button-group.standard.xlarge",
+        "md.comp.button-group.connected.xsmall",
+        "md.comp.button-group.connected.small",
+        "md.comp.button-group.connected.medium",
+        "md.comp.button-group.connected.large",
+        "md.comp.button-group.connected.xlarge"
+      ],
+      "tokens": 55,
+      "contexts": 1
+    },
+    {
+      "id": "buttons",
+      "title": "Buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/buttons/specs",
+      "dataKey": "TOKEN_TABLE.1c4257f8804f9478",
+      "pages": [
+        "skills/material-design/references/components/buttons/specs.md"
+      ],
+      "sets": [
+        "md.comp.button.elevated",
+        "md.comp.button.filled",
+        "md.comp.button.tonal",
+        "md.comp.button.outlined",
+        "md.comp.button.text",
+        "md.comp.button.xsmall",
+        "md.comp.button.small",
+        "md.comp.button.medium",
+        "md.comp.button.large",
+        "md.comp.button.xlarge"
+      ],
+      "tokens": 295,
+      "contexts": 6
+    },
+    {
+      "id": "buttons-2",
+      "title": "Buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/buttons/specs",
+      "dataKey": "TOKEN_TABLE.1c4257f8804f9478",
+      "pages": [
+        "skills/material-design/references/components/buttons/specs.md"
+      ],
+      "sets": [
+        "md.comp.elevated-button",
+        "md.comp.filled-button",
+        "md.comp.filled-tonal-button",
+        "md.comp.outlined-button",
+        "md.comp.text-button"
+      ],
+      "tokens": 192,
+      "contexts": 6
+    },
+    {
+      "id": "cards",
+      "title": "Cards",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/cards/specs",
+      "dataKey": "TOKEN_TABLE.100ebfb4332adab1",
+      "pages": [
+        "skills/material-design/references/components/cards/specs.md"
+      ],
+      "sets": [
+        "md.comp.elevated-card",
+        "md.comp.filled-card",
+        "md.comp.outlined-card"
+      ],
+      "tokens": 81,
+      "contexts": 6
+    },
+    {
+      "id": "carousel",
+      "title": "Carousel",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/carousel/specs",
+      "dataKey": "TOKEN_TABLE.43a124d2adc8a2ef",
+      "pages": [
+        "skills/material-design/references/components/carousel/specs.md"
+      ],
+      "sets": [
+        "md.comp.carousel-item"
+      ],
+      "tokens": 27,
+      "contexts": 6
+    },
+    {
+      "id": "checkbox",
+      "title": "Checkbox",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/checkbox/specs",
+      "dataKey": "TOKEN_TABLE.31f16b44fe03b0c0",
+      "pages": [
+        "skills/material-design/references/components/checkbox/specs.md"
+      ],
+      "sets": [
+        "md.comp.checkbox"
+      ],
+      "tokens": 81,
+      "contexts": 6
+    },
+    {
+      "id": "chips",
+      "title": "Chips",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/chips/specs",
+      "dataKey": "TOKEN_TABLE.484a63be03b01a17",
+      "pages": [
+        "skills/material-design/references/components/chips/specs.md"
+      ],
+      "sets": [
+        "md.comp.assist-chip",
+        "md.comp.filter-chip",
+        "md.comp.input-chip",
+        "md.comp.suggestion-chip"
+      ],
+      "tokens": 316,
+      "contexts": 6
+    },
+    {
+      "id": "color-static-baseline",
+      "title": "Color",
+      "moduleType": "COLOR",
+      "source": "https://m3.material.io/styles/color/static/baseline",
+      "dataKey": "COLOR.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/color/static/baseline.md"
+      ],
+      "sets": [
+        "md.sys.color",
+        "md.ref.palette"
+      ],
+      "tokens": 289,
+      "contexts": 6
+    },
+    {
+      "id": "date-pickers",
+      "title": "Date pickers",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/date-pickers/specs",
+      "dataKey": "TOKEN_TABLE.01c5310367774eb8",
+      "pages": [
+        "skills/material-design/references/components/date-pickers/specs.md"
+      ],
+      "sets": [
+        "md.comp.date-picker.docked",
+        "md.comp.date-picker.modal",
+        "md.comp.date-input.modal"
+      ],
+      "tokens": 229,
+      "contexts": 6
+    },
+    {
+      "id": "dialogs",
+      "title": "Dialogs",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/dialogs/specs",
+      "dataKey": "TOKEN_TABLE.0b1e39a67d5bafdc",
+      "pages": [
+        "skills/material-design/references/components/dialogs/specs.md"
+      ],
+      "sets": [
+        "md.comp.dialog",
+        "md.comp.full-screen-dialog"
+      ],
+      "tokens": 101,
+      "contexts": 6
+    },
+    {
+      "id": "divider",
+      "title": "Divider",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/divider/specs",
+      "dataKey": "TOKEN_TABLE.77f7657eb270e53d",
+      "pages": [
+        "skills/material-design/references/components/divider/specs.md"
+      ],
+      "sets": [
+        "md.comp.divider"
+      ],
+      "tokens": 2,
+      "contexts": 6
+    },
+    {
+      "id": "elevation",
+      "title": "Elevation",
+      "moduleType": "ELEVATION",
+      "source": "https://m3.material.io/styles/elevation/tokens",
+      "dataKey": "ELEVATION.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/elevation/tokens.md"
+      ],
+      "sets": [
+        "md.sys.elevation"
+      ],
+      "tokens": 7,
+      "contexts": 6
+    },
+    {
+      "id": "extended-fab",
+      "title": "Extended FAB",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/extended-fab/specs",
+      "dataKey": "TOKEN_TABLE.36500f77b86d20a5",
+      "pages": [
+        "skills/material-design/references/components/extended-fab/specs.md"
+      ],
+      "sets": [
+        "md.comp.extended-fab.small",
+        "md.comp.extended-fab.medium",
+        "md.comp.extended-fab.large",
+        "md.comp.extended-fab.primary-container",
+        "md.comp.extended-fab.secondary-container",
+        "md.comp.extended-fab.tertiary-container",
+        "md.comp.extended-fab.primary",
+        "md.comp.extended-fab.secondary",
+        "md.comp.extended-fab.tertiary"
+      ],
+      "tokens": 219,
+      "contexts": 6
+    },
+    {
+      "id": "extended-fab-2",
+      "title": "Extended FAB",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/extended-fab/specs",
+      "dataKey": "TOKEN_TABLE.36500f77b86d20a5",
+      "pages": [
+        "skills/material-design/references/components/extended-fab/specs.md"
+      ],
+      "sets": [
+        "md.comp.extended-fab.primary-container",
+        "md.comp.extended-fab.primary",
+        "md.comp.extended-fab.large",
+        "md.comp.extended-fab.medium",
+        "md.comp.extended-fab.secondary-container",
+        "md.comp.extended-fab.tertiary-container",
+        "md.comp.extended-fab.small",
+        "md.comp.extended-fab",
+        "md.comp.extended-fab.tertiary",
+        "md.comp.extended-fab.surface",
+        "md.comp.extended-fab.secondary",
+        "md.comp.extended-fab.branded"
+      ],
+      "tokens": 298,
+      "contexts": 1
+    },
+    {
+      "id": "fab-menu",
+      "title": "FAB menu",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/fab-menu/specs",
+      "dataKey": "TOKEN_TABLE.1a076cec8bc202c2",
+      "pages": [
+        "skills/material-design/references/components/fab-menu/specs.md"
+      ],
+      "sets": [
+        "md.comp.fab-menu",
+        "md.comp.fab-menu.primary.close-button",
+        "md.comp.fab-menu.secondary.close-button",
+        "md.comp.fab-menu.tertiary.close-button",
+        "md.comp.fab-menu.primary-container",
+        "md.comp.fab-menu.secondary-container",
+        "md.comp.fab-menu.tertiary-container"
+      ],
+      "tokens": 117,
+      "contexts": 6
+    },
+    {
+      "id": "floating-action-button",
+      "title": "Floating action buttons (FABs)",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/floating-action-button/specs",
+      "dataKey": "TOKEN_TABLE.41587918e51cca98",
+      "pages": [
+        "skills/material-design/references/components/floating-action-button/specs.md"
+      ],
+      "sets": [
+        "md.comp.fab",
+        "md.comp.fab.medium",
+        "md.comp.fab.large",
+        "md.comp.fab.primary-container",
+        "md.comp.fab.secondary-container",
+        "md.comp.fab.tertiary-container",
+        "md.comp.fab.primary",
+        "md.comp.fab.secondary",
+        "md.comp.fab.tertiary"
+      ],
+      "tokens": 165,
+      "contexts": 6
+    },
+    {
+      "id": "floating-action-button-2",
+      "title": "Floating action buttons (FABs)",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/floating-action-button/specs",
+      "dataKey": "TOKEN_TABLE.41587918e51cca98",
+      "pages": [
+        "skills/material-design/references/components/floating-action-button/specs.md"
+      ],
+      "sets": [
+        "md.comp.fab.surface"
+      ],
+      "tokens": 29,
+      "contexts": 6
+    },
+    {
+      "id": "icon-buttons",
+      "title": "Icon buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/icon-buttons/specs",
+      "dataKey": "TOKEN_TABLE.0fe2282006ae098b",
+      "pages": [
+        "skills/material-design/references/components/icon-buttons/specs.md"
+      ],
+      "sets": [
+        "md.comp.icon-button.filled",
+        "md.comp.icon-button.tonal",
+        "md.comp.icon-button.outlined",
+        "md.comp.icon-button.standard",
+        "md.comp.icon-button.xsmall",
+        "md.comp.icon-button.small",
+        "md.comp.icon-button.medium",
+        "md.comp.icon-button.large",
+        "md.comp.icon-button.xlarge"
+      ],
+      "tokens": 201,
+      "contexts": 12
+    },
+    {
+      "id": "icon-buttons-2",
+      "title": "Icon buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/icon-buttons/specs",
+      "dataKey": "TOKEN_TABLE.0fe2282006ae098b",
+      "pages": [
+        "skills/material-design/references/components/icon-buttons/specs.md"
+      ],
+      "sets": [
+        "md.comp.filled-icon-button",
+        "md.comp.filled-tonal-icon-button",
+        "md.outlined-icon-button"
+      ],
+      "tokens": 114,
+      "contexts": 6
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/lists/specs",
+      "dataKey": "TOKEN_TABLE.6c818a16475113bd",
+      "pages": [
+        "skills/material-design/references/components/lists/specs.md"
+      ],
+      "sets": [
+        "md.comp.list",
+        "md.comp.list.expand"
+      ],
+      "tokens": 179,
+      "contexts": 6
+    },
+    {
+      "id": "lists-2",
+      "title": "Lists",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/lists/specs",
+      "dataKey": "TOKEN_TABLE.6c818a16475113bd",
+      "pages": [
+        "skills/material-design/references/components/lists/specs.md"
+      ],
+      "sets": [
+        "md.comp.list"
+      ],
+      "tokens": 171,
+      "contexts": 6
+    },
+    {
+      "id": "loading-indicator",
+      "title": "Loading indicator",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/loading-indicator/specs",
+      "dataKey": "TOKEN_TABLE.68895be451a51c31",
+      "pages": [
+        "skills/material-design/references/components/loading-indicator/specs.md"
+      ],
+      "sets": [
+        "md.comp.loading-indicator"
+      ],
+      "tokens": 8,
+      "contexts": 6
+    },
+    {
+      "id": "spacing",
+      "title": "Measurement",
+      "moduleType": "MEASUREMENT",
+      "source": "https://m3.material.io/styles/spacing/tokens",
+      "dataKey": "MEASUREMENT.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/spacing/tokens.md"
+      ],
+      "sets": [
+        "md.sys.measurement"
+      ],
+      "tokens": 18,
+      "contexts": 1
+    },
+    {
+      "id": "menus",
+      "title": "Menus",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/menus/specs",
+      "dataKey": "TOKEN_TABLE.385a28e5d3bb3dd0",
+      "pages": [
+        "skills/material-design/references/components/menus/specs.md"
+      ],
+      "sets": [
+        "md.comp.menus",
+        "md.comp.menus.vibrant",
+        "md.comp.menus.standard"
+      ],
+      "tokens": 213,
+      "contexts": 6
+    },
+    {
+      "id": "menus-2",
+      "title": "Menus",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/menus/specs",
+      "dataKey": "TOKEN_TABLE.385a28e5d3bb3dd0",
+      "pages": [
+        "skills/material-design/references/components/menus/specs.md"
+      ],
+      "sets": [
+        "md.comp.menu"
+      ],
+      "tokens": 49,
+      "contexts": 6
+    },
+    {
+      "id": "motion-easing-and-duration-tokens-specs",
+      "title": "Motion",
+      "moduleType": "TOKEN_TYPE_UNSPECIFIED",
+      "source": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs",
+      "dataKey": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/motion/easing-and-duration/tokens-specs.md"
+      ],
+      "sets": [
+        "md.sys.motion"
+      ],
+      "tokens": 45,
+      "contexts": 6
+    },
+    {
+      "id": "motion-overview",
+      "title": "Motion",
+      "moduleType": "TOKEN_TYPE_UNSPECIFIED",
+      "source": "https://m3.material.io/styles/motion/overview/specs",
+      "dataKey": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/motion/overview/specs.md"
+      ],
+      "sets": [
+        "md.sys.motion"
+      ],
+      "tokens": 45,
+      "contexts": 6
+    },
+    {
+      "id": "navigation-bar",
+      "title": "Navigation bar",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/navigation-bar/specs",
+      "dataKey": "TOKEN_TABLE.52865380210a9b69",
+      "pages": [
+        "skills/material-design/references/components/navigation-bar/specs.md"
+      ],
+      "sets": [
+        "md.comp.nav-bar",
+        "md.comp.nav-bar.item.vertical",
+        "md.comp.nav-bar.item.horizontal"
+      ],
+      "tokens": 33,
+      "contexts": 6
+    },
+    {
+      "id": "navigation-bar-2",
+      "title": "Navigation bar",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/navigation-bar/specs",
+      "dataKey": "TOKEN_TABLE.52865380210a9b69",
+      "pages": [
+        "skills/material-design/references/components/navigation-bar/specs.md"
+      ],
+      "sets": [
+        "md.comp.navigation-bar",
+        "md.comp.nav-bar",
+        "md.comp.nav-bar.item.vertical",
+        "md.comp.nav-bar.item.horizontal"
+      ],
+      "tokens": 85,
+      "contexts": 6
+    },
+    {
+      "id": "navigation-drawer",
+      "title": "Navigation drawer",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/navigation-drawer/specs",
+      "dataKey": "TOKEN_TABLE.376969f91547be8e",
+      "pages": [
+        "skills/material-design/references/components/navigation-drawer/specs.md"
+      ],
+      "sets": [
+        "md.comp.navigation-drawer"
+      ],
+      "tokens": 67,
+      "contexts": 6
+    },
+    {
+      "id": "navigation-rail",
+      "title": "Navigation rail",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/navigation-rail/specs",
+      "dataKey": "TOKEN_TABLE.5b55bd7cc1ea6e29",
+      "pages": [
+        "skills/material-design/references/components/navigation-rail/specs.md"
+      ],
+      "sets": [
+        "md.comp.nav-rail",
+        "md.comp.nav-rail.collapsed",
+        "md.comp.nav-rail.expanded",
+        "md.comp.nav-rail.item",
+        "md.comp.nav-rail.item.vertical",
+        "md.comp.nav-rail.item.horizontal"
+      ],
+      "tokens": 53,
+      "contexts": 6
+    },
+    {
+      "id": "navigation-rail-2",
+      "title": "Navigation rail",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/navigation-rail/specs",
+      "dataKey": "TOKEN_TABLE.5b55bd7cc1ea6e29",
+      "pages": [
+        "skills/material-design/references/components/navigation-rail/specs.md"
+      ],
+      "sets": [
+        "md.comp.navigation-rail",
+        "md.comp.nav-rail.item.horizontal",
+        "md.comp.nav-rail.item",
+        "md.comp.nav-rail",
+        "md.comp.nav-rail.collapsed",
+        "md.comp.nav-rail.expanded",
+        "md.comp.nav-rail.item.vertical"
+      ],
+      "tokens": 124,
+      "contexts": 1
+    },
+    {
+      "id": "progress-indicators",
+      "title": "Progress indicators",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/progress-indicators/specs",
+      "dataKey": "TOKEN_TABLE.6f51f7ab7775a392",
+      "pages": [
+        "skills/material-design/references/components/progress-indicators/specs.md"
+      ],
+      "sets": [
+        "md.comp.progress-indicator.linear",
+        "md.comp.progress-indicator.circular",
+        "md.comp.progress-indicator"
+      ],
+      "tokens": 38,
+      "contexts": 6
+    },
+    {
+      "id": "progress-indicators-2",
+      "title": "Progress indicators",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/progress-indicators/specs",
+      "dataKey": "TOKEN_TABLE.6f51f7ab7775a392",
+      "pages": [
+        "skills/material-design/references/components/progress-indicators/specs.md"
+      ],
+      "sets": [
+        "md.comp.circular-progress-indicator",
+        "md.comp.linear-progress-indicator"
+      ],
+      "tokens": 18,
+      "contexts": 6
+    },
+    {
+      "id": "radio-button",
+      "title": "Radio button",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/radio-button/specs",
+      "dataKey": "TOKEN_TABLE.6acb269a58d5f93f",
+      "pages": [
+        "skills/material-design/references/components/radio-button/specs.md"
+      ],
+      "sets": [
+        "md.comp.radio-button"
+      ],
+      "tokens": 26,
+      "contexts": 6
+    },
+    {
+      "id": "app-bars-2",
+      "title": "Search",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/app-bars/specs",
+      "dataKey": "TOKEN_TABLE.07341534518f78d0",
+      "pages": [
+        "skills/material-design/references/components/app-bars/specs.md"
+      ],
+      "sets": [
+        "md.comp.search-bar",
+        "md.comp.search-view"
+      ],
+      "tokens": 85,
+      "contexts": 6
+    },
+    {
+      "id": "search",
+      "title": "Search",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/search/specs",
+      "dataKey": "TOKEN_TABLE.07341534518f78d0",
+      "pages": [
+        "skills/material-design/references/components/search/specs.md"
+      ],
+      "sets": [
+        "md.comp.search-bar",
+        "md.comp.search-view"
+      ],
+      "tokens": 85,
+      "contexts": 18
+    },
+    {
+      "id": "segmented-buttons",
+      "title": "Segmented buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/segmented-buttons/specs",
+      "dataKey": "TOKEN_TABLE.67e2613d87ca6f98",
+      "pages": [
+        "skills/material-design/references/components/segmented-buttons/specs.md"
+      ],
+      "sets": [
+        "md.comp.outlined-segmented-button"
+      ],
+      "tokens": 46,
+      "contexts": 6
+    },
+    {
+      "id": "shape-corner-radius-scale",
+      "title": "Shape",
+      "moduleType": "TOKEN_TYPE_UNSPECIFIED",
+      "source": "https://m3.material.io/styles/shape/corner-radius-scale",
+      "dataKey": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/shape/corner-radius-scale.md"
+      ],
+      "sets": [
+        "md.sys.shape"
+      ],
+      "tokens": 24,
+      "contexts": 1
+    },
+    {
+      "id": "side-sheets",
+      "title": "Side sheets",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/side-sheets/specs",
+      "dataKey": "TOKEN_TABLE.06c2c925cf96adca",
+      "pages": [
+        "skills/material-design/references/components/side-sheets/specs.md"
+      ],
+      "sets": [
+        "md.comp.sheet.side"
+      ],
+      "tokens": 31,
+      "contexts": 6
+    },
+    {
+      "id": "sliders",
+      "title": "Sliders",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/sliders/specs",
+      "dataKey": "TOKEN_TABLE.0045edb815f2325e",
+      "pages": [
+        "skills/material-design/references/components/sliders/specs.md"
+      ],
+      "sets": [
+        "md.comp.slider",
+        "md.comp.slider.xsmall",
+        "md.comp.slider.small",
+        "md.comp.slider.medium",
+        "md.comp.slider.large",
+        "md.comp.slider.xlarge"
+      ],
+      "tokens": 127,
+      "contexts": 6
+    },
+    {
+      "id": "snackbar",
+      "title": "Snackbar",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/snackbar/specs",
+      "dataKey": "TOKEN_TABLE.346ae12a744b45dd",
+      "pages": [
+        "skills/material-design/references/components/snackbar/specs.md"
+      ],
+      "sets": [
+        "md.comp.snackbar"
+      ],
+      "tokens": 40,
+      "contexts": 6
+    },
+    {
+      "id": "split-button",
+      "title": "Split buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/split-button/specs",
+      "dataKey": "TOKEN_TABLE.624e8f2da4007fc8",
+      "pages": [
+        "skills/material-design/references/components/split-button/specs.md"
+      ],
+      "sets": [
+        "md.comp.split-button.xsmall",
+        "md.comp.split-button.small",
+        "md.comp.split-button.medium",
+        "md.comp.split-button.large",
+        "md.comp.split-button.xlarge"
+      ],
+      "tokens": 61,
+      "contexts": 18
+    },
+    {
+      "id": "split-button-2",
+      "title": "Split buttons",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/split-button/specs",
+      "dataKey": "TOKEN_TABLE.624e8f2da4007fc8",
+      "pages": [
+        "skills/material-design/references/components/split-button/specs.md"
+      ],
+      "sets": [
+        "md.comp.button.elevated",
+        "md.comp.button.filled",
+        "md.comp.button.tonal",
+        "md.comp.button.outlined"
+      ],
+      "tokens": 205,
+      "contexts": 6
+    },
+    {
+      "id": "interaction-states-state-layers",
+      "title": "State opacities",
+      "moduleType": "TOKEN_TYPE_UNSPECIFIED",
+      "source": "https://m3.material.io/foundations/interaction/states/state-layers",
+      "dataKey": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/foundations/interaction/states/state-layers.md"
+      ],
+      "sets": [
+        "md.sys.state"
+      ],
+      "tokens": 5,
+      "contexts": 1
+    },
+    {
+      "id": "switch",
+      "title": "Switch",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/switch/specs",
+      "dataKey": "TOKEN_TABLE.33b1b2925d9ff561",
+      "pages": [
+        "skills/material-design/references/components/switch/specs.md"
+      ],
+      "sets": [
+        "md.comp.switch"
+      ],
+      "tokens": 78,
+      "contexts": 6
+    },
+    {
+      "id": "tabs",
+      "title": "Tabs",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/tabs/specs",
+      "dataKey": "TOKEN_TABLE.6039f0080a95df1e",
+      "pages": [
+        "skills/material-design/references/components/tabs/specs.md"
+      ],
+      "sets": [
+        "md.comp.primary-navigation-tab",
+        "md.comp.secondary-navigation-tab"
+      ],
+      "tokens": 83,
+      "contexts": 6
+    },
+    {
+      "id": "text-fields",
+      "title": "Text fields",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/text-fields/specs",
+      "dataKey": "TOKEN_TABLE.60990dd98dea0998",
+      "pages": [
+        "skills/material-design/references/components/text-fields/specs.md"
+      ],
+      "sets": [
+        "md.comp.filled-text-field",
+        "md.comp.outlined-text-field"
+      ],
+      "tokens": 173,
+      "contexts": 6
+    },
+    {
+      "id": "time-pickers",
+      "title": "Time pickers",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/time-pickers/specs",
+      "dataKey": "TOKEN_TABLE.39f4b152dd9bd292",
+      "pages": [
+        "skills/material-design/references/components/time-pickers/specs.md"
+      ],
+      "sets": [
+        "md.comp.time-picker",
+        "md.comp.time-input"
+      ],
+      "tokens": 174,
+      "contexts": 6
+    },
+    {
+      "id": "toolbars",
+      "title": "Toolbars",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/toolbars/specs",
+      "dataKey": "TOKEN_TABLE.2956a7939bf0879c",
+      "pages": [
+        "skills/material-design/references/components/toolbars/specs.md"
+      ],
+      "sets": [
+        "md.comp.toolbar.standard",
+        "md.comp.toolbar.vibrant",
+        "md.comp.toolbar.docked",
+        "md.comp.toolbar.floating",
+        "md.comp.toolbar.floating.fab"
+      ],
+      "tokens": 106,
+      "contexts": 6
+    },
+    {
+      "id": "toolbars-2",
+      "title": "Toolbars",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/toolbars/specs",
+      "dataKey": "TOKEN_TABLE.2956a7939bf0879c",
+      "pages": [
+        "skills/material-design/references/components/toolbars/specs.md"
+      ],
+      "sets": [
+        "md.comp.bottom-app-bar",
+        "md.comp.toolbar.docked",
+        "md.comp.toolbar.floating",
+        "md.comp.toolbar.standard",
+        "md.comp.toolbar.vibrant",
+        "md.comp.toolbar.floating.fab"
+      ],
+      "tokens": 112,
+      "contexts": 1
+    },
+    {
+      "id": "tooltips",
+      "title": "Tooltips",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/tooltips/specs",
+      "dataKey": "TOKEN_TABLE.37697297db0555a6",
+      "pages": [
+        "skills/material-design/references/components/tooltips/specs.md"
+      ],
+      "sets": [
+        "md.comp.plain-tooltip",
+        "md.comp.rich-tooltip"
+      ],
+      "tokens": 44,
+      "contexts": 6
+    },
+    {
+      "id": "typography-type-scale",
+      "title": "Typography",
+      "moduleType": "TYPOGRAPHY",
+      "source": "https://m3.material.io/styles/typography/type-scale-tokens",
+      "dataKey": "TYPOGRAPHY.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/typography/type-scale-tokens.md"
+      ],
+      "sets": [
+        "md.sys.typescale"
+      ],
+      "tokens": 228,
+      "contexts": 1
+    },
+    {
+      "id": "typography-type-scale-2",
+      "title": "Typography",
+      "moduleType": "TYPOGRAPHY",
+      "source": "https://m3.material.io/styles/typography/type-scale-tokens",
+      "dataKey": "TYPOGRAPHY.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/typography/type-scale-tokens.md"
+      ],
+      "sets": [
+        "md.sys.typescale.emphasized"
+      ],
+      "tokens": 225,
+      "contexts": 1
+    },
+    {
+      "id": "typography-type-scale-3",
+      "title": "Typography",
+      "moduleType": "TYPOGRAPHY",
+      "source": "https://m3.material.io/styles/typography/type-scale-tokens",
+      "dataKey": "TYPOGRAPHY.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/typography/type-scale-tokens.md"
+      ],
+      "sets": [
+        "md.ref.typeface"
+      ],
+      "tokens": 28,
+      "contexts": 1
+    },
+    {
+      "id": "typography-type-scale-4",
+      "title": "Typography",
+      "moduleType": "TYPOGRAPHY",
+      "source": "https://m3.material.io/styles/typography/type-scale-tokens",
+      "dataKey": "TYPOGRAPHY.20543ce18892f7d9",
+      "pages": [
+        "skills/material-design/references/styles/typography/type-scale-tokens.md"
+      ],
+      "sets": [
+        "md.ref.typeface"
+      ],
+      "tokens": 28,
+      "contexts": 4
+    }
+  ]
+}

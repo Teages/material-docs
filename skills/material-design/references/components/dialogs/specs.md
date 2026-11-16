@@ -19,8 +19,8 @@ Dialogs provide important prompts in a user flow. Use dialogs to make sure users
 
 Select a component variant below to see its elements, attributes, [tokens](../../foundations/design-tokens/overview.md "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code."), and their values.
 
-::: token-table token-table-0b1e39a67d5bafdc-13667ab0
-**Dialogs tokens** · 2 token sets · 101 tokens · [live token table](https://m3.material.io/components/dialogs/specs) · DSDB `TOKEN_TABLE.0b1e39a67d5bafdc`
+::: token-table dialogs
+**Dialogs tokens** · 2 token sets · 101 tokens · [live token table](https://m3.material.io/components/dialogs/specs) · [full token data](../../../tokens/tables/dialogs.json) · DSDB `TOKEN_TABLE.0b1e39a67d5bafdc`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

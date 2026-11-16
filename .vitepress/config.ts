@@ -7,9 +7,11 @@ import llmstxt from 'vitepress-plugin-llms'
 import { captureBuildAssets, rewriteGeneratedMarkdown, serveMarkdownSources } from './llms.ts'
 import { tokenTablePlugin } from './markdown/token-table.ts'
 import { buildSidebar } from './sidebar.ts'
+import { copyTokenData, serveTokenData } from './tokens.ts'
 
 const repoRoot = fileURLToPath(new URL('../', import.meta.url))
 const skillAssetsDir = path.join(repoRoot, 'skills', 'material-design', 'assets')
+const skillTokensDir = path.join(repoRoot, 'skills', 'material-design', 'tokens')
 
 const MIME_TYPES: Record<string, string> = {
   '.avif': 'image/avif',
@@ -78,6 +80,8 @@ export default defineConfig({
     // `vitepress-plugin-llms` copies image URLs verbatim; point them at the
     // hashed assets Vite emitted so the raw Markdown works offline too.
     await rewriteGeneratedMarkdown(siteConfig)
+    // `tokens/` lives outside `srcDir`, so publish it explicitly.
+    await copyTokenData(siteConfig, skillTokensDir)
   },
   vite: {
     plugins: [
@@ -91,6 +95,7 @@ export default defineConfig({
         stripHTML: false,
       }),
       serveRootAssets(),
+      serveTokenData(skillTokensDir),
       captureBuildAssets(),
     ],
     build: {

@@ -109,7 +109,7 @@ async function chunkToMarkdown(
     case 'VIDEO':
       return videoMarkdown(chunk, page, currentFile, processor, context)
     case 'RESOURCE':
-      return resourceMarkdown(chunk, tab, context)
+      return resourceMarkdown(chunk, tab, currentFile, context)
     case 'SNIPPET':
       return snippetMarkdown(chunk)
     case 'EMPTY':
@@ -224,17 +224,22 @@ function captionLabel(chunk: CarbonChunk): string {
   return chunk.captionModifierCustomName?.trim() || toTitleCase(chunk.captionModifier!.trim())
 }
 
-async function resourceMarkdown(chunk: CarbonChunk, tab: OutputTab, context: BuildContext): Promise<string> {
+async function resourceMarkdown(chunk: CarbonChunk, tab: OutputTab, currentFile: string, context: BuildContext): Promise<string> {
   const result = await renderResource(chunk, {
     carbonVersion: context.carbonVersion,
     sourceUrl: tab.sourceUrl,
     state: context.state,
+    currentFile,
+    tokenTableIds: context.tokenTableIds,
   })
   if (result.warning) {
     context.warnings.push(result.warning)
   }
   if (result.tokenTable) {
     context.tokenTables?.set(result.tokenTable.id, result.tokenTable)
+    const pages = context.tokenTablePages?.get(result.tokenTable.id) ?? new Set<string>()
+    pages.add(currentFile)
+    context.tokenTablePages?.set(result.tokenTable.id, pages)
   }
   return result.markdown.trim()
 }
@@ -252,13 +257,13 @@ function snippetMarkdown(chunk: CarbonChunk): string {
 }
 
 export async function pageToRawHtml(input: PageMarkdownInput, context: BuildContext): Promise<string> {
-  const { page, description, section, tab } = input
+  const { page, description, section, tab, currentFile } = input
   const title = pageTitle(page)
   const blocks: string[] = []
   for (const block of visibleBlocks(section)) {
     const chunks: string[] = []
     for (const chunk of block.contentChunks) {
-      chunks.push(await rawChunkHtml(chunk, tab, context))
+      chunks.push(await rawChunkHtml(chunk, tab, currentFile, context))
     }
     blocks.push(`<section class="block" id="${block.pageContentBlockCanonId}">${block.title?.trim()
       ? `<h2>${escapeHtml(block.title)}</h2>`
@@ -285,7 +290,7 @@ export async function pageToRawHtml(input: PageMarkdownInput, context: BuildCont
   ].join('\n')
 }
 
-async function rawChunkHtml(chunk: CarbonChunk, tab: OutputTab, context: BuildContext): Promise<string> {
+async function rawChunkHtml(chunk: CarbonChunk, tab: OutputTab, currentFile: string, context: BuildContext): Promise<string> {
   switch (chunk.contentChunkType) {
     case 'TEXT':
       return `<div class="text">${chunk.htmlValue ?? ''}</div>`
@@ -313,6 +318,8 @@ async function rawChunkHtml(chunk: CarbonChunk, tab: OutputTab, context: BuildCo
         carbonVersion: context.carbonVersion,
         sourceUrl: tab.sourceUrl,
         state: context.state,
+        currentFile,
+        tokenTableIds: context.tokenTableIds,
       })
       return `<div class="resource" data-type="${escapeHtml(chunk.libraryModuleType ?? '')}">${result.html}</div>`
     }

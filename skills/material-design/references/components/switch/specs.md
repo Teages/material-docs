@@ -27,8 +27,8 @@ Switches toggle the selection of an item on or off. Switches are the best way to
 
 Browse the component elements, attributes, tokens, and their values. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-33b1b2925d9ff561-65e10c72
-**Switch tokens** · 1 token set · 78 tokens · [live token table](https://m3.material.io/components/switch/specs) · DSDB `TOKEN_TABLE.33b1b2925d9ff561`
+::: token-table switch
+**Switch tokens** · 1 token set · 78 tokens · [live token table](https://m3.material.io/components/switch/specs) · [full token data](../../../tokens/tables/switch.json) · DSDB `TOKEN_TABLE.33b1b2925d9ff561`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

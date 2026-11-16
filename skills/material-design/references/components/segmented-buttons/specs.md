@@ -29,8 +29,8 @@ Segmented buttons are no longer recommended in the Material 3 expressive update.
 
 Browse the component elements, attributes, tokens, and their values. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-67e2613d87ca6f98-85d86808
-**Segmented buttons tokens** · 1 token set · 46 tokens · [live token table](https://m3.material.io/components/segmented-buttons/specs) · DSDB `TOKEN_TABLE.67e2613d87ca6f98`
+::: token-table segmented-buttons
+**Segmented buttons tokens** · 1 token set · 46 tokens · [live token table](https://m3.material.io/components/segmented-buttons/specs) · [full token data](../../../tokens/tables/segmented-buttons.json) · DSDB `TOKEN_TABLE.67e2613d87ca6f98`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

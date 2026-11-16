@@ -50,8 +50,8 @@ Icon buttons help people take supplementary actions with a single tap.
 
 Icon button token sets are organized by common tokens, color, and size. Select the token set from the table’s menu. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-0fe2282006ae098b-91da5800
-**Icon buttons tokens** · 9 token sets · 201 tokens · [live token table](https://m3.material.io/components/icon-buttons/specs) · DSDB `TOKEN_TABLE.0fe2282006ae098b`
+::: token-table icon-buttons
+**Icon buttons tokens** · 9 token sets · 201 tokens · [live token table](https://m3.material.io/components/icon-buttons/specs) · [full token data](../../../tokens/tables/icon-buttons.json) · DSDB `TOKEN_TABLE.0fe2282006ae098b`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Font: Static · Language height: Small
@@ -528,8 +528,8 @@ A. Extra small icon button size  B. Small icon button size
 
 Use the table's menu to select a token set. Filled, tonal, and outlined icon button tokens are now deprecated in favor of the new token sets. All other tokens are still available in the module at the top of the page.
 
-::: token-table token-table-0fe2282006ae098b-4b99c4c0
-**Icon buttons tokens** · 3 token sets · 114 tokens · [live token table](https://m3.material.io/components/icon-buttons/specs) · DSDB `TOKEN_TABLE.0fe2282006ae098b`
+::: token-table icon-buttons-2
+**Icon buttons tokens** · 3 token sets · 114 tokens · [live token table](https://m3.material.io/components/icon-buttons/specs) · [full token data](../../../tokens/tables/icon-buttons-2.json) · DSDB `TOKEN_TABLE.0fe2282006ae098b`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

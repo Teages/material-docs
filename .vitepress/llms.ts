@@ -18,6 +18,7 @@ import { parse as parseYaml, stringify as stringifyYaml } from 'yaml'
 
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---[ \t]*\r?\n?/
 const ASSET_LINK_RE = /(?:\.{1,2}\/)+assets\/images\/([^)\s"'<>]+)/g
+const TOKEN_LINK_RE = /(?:\.{1,2}\/)+tokens\/tables\/([\w.-]+\.json)/g
 const HASHED_ASSET_RE = /^(?<stem>.+)\.(?<hash>[A-Za-z0-9_-]{8})\.(?<extension>[a-z0-9]+)$/
 const IMAGE_EXTENSIONS = new Set(['avif', 'gif', 'jpeg', 'jpg', 'png', 'svg', 'webp'])
 
@@ -68,6 +69,14 @@ export function rewriteAssetLinks(
   resolveAsset: (name: string) => string | undefined,
 ): string {
   return markdown.replace(ASSET_LINK_RE, (match, name: string) => resolveAsset(name) ?? match)
+}
+
+/**
+ * The token JSON is published under `/tokens/tables/`, so make page-relative
+ * links absolute for `llms-full.txt`, which lives at the site root.
+ */
+export function rewriteTokenLinks(markdown: string, base = '/'): string {
+  return markdown.replace(TOKEN_LINK_RE, (_match, file: string) => sitePath(base, `tokens/tables/${file}`))
 }
 
 /**
@@ -171,7 +180,7 @@ export async function rewriteGeneratedMarkdown(siteConfig: SiteConfig): Promise<
     }
     const file = path.join(outDir, relative)
     const source = await readFile(file, 'utf8')
-    const next = rewriteAssetLinks(source, resolveAsset)
+    const next = rewriteTokenLinks(rewriteAssetLinks(source, resolveAsset), site.base)
     if (next !== source) {
       await writeFile(file, next)
       files += 1
@@ -258,11 +267,14 @@ export function serveMarkdownSources(): Plugin {
           next()
           return
         }
-        const markdown = toMarkdownSource(
-          readFileSync(source.file, 'utf8'),
-          `/${source.relative}`,
-          // Same tree the dev server exposes through `serveRootAssets`.
-          name => sitePath(config.site.base, `assets/images/${name}`),
+        const markdown = rewriteTokenLinks(
+          toMarkdownSource(
+            readFileSync(source.file, 'utf8'),
+            `/${source.relative}`,
+            // Same tree the dev server exposes through `serveRootAssets`.
+            name => sitePath(config.site.base, `assets/images/${name}`),
+          ),
+          config.site.base,
         )
         response.statusCode = 200
         response.setHeader('Content-Type', 'text/plain; charset=utf-8')

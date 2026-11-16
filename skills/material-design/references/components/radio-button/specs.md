@@ -25,8 +25,8 @@ Radio buttons allow users to select one option from a set.
 
 [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-6acb269a58d5f93f-4f12d0ef
-**Radio button tokens** · 1 token set · 26 tokens · [live token table](https://m3.material.io/components/radio-button/specs) · DSDB `TOKEN_TABLE.6acb269a58d5f93f`
+::: token-table radio-button
+**Radio button tokens** · 1 token set · 26 tokens · [live token table](https://m3.material.io/components/radio-button/specs) · [full token data](../../../tokens/tables/radio-button.json) · DSDB `TOKEN_TABLE.6acb269a58d5f93f`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

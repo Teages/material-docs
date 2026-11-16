@@ -333,10 +333,11 @@ Resolution rules (`scripts/crawl/tokens.ts`):
 **VitePress display**:
 
 - `.vitepress/markdown/token-table.ts` registers the `token-table` container through `@mdit/plugin-container` (the same container plugin VitePress uses internally) and renders `<TokenTable table-id="…">` around the content. The parameter must be a single `[\w-]+` id; otherwise it is not recognized as this container.
-- `.vitepress/theme/components/TokenTable.vue`: during SSR and without JavaScript, the Markdown table inside the container is shown directly. After mount, the component lazily loads `.vitepress/data/token-tables/<id>.json` by id (`import.meta.glob`, one chunk per table), renders the interactive view, and moves the original Markdown table into a collapsed "Machine-readable relationship table" section.
+- `.vitepress/theme/components/TokenTable.vue`: during SSR and without JavaScript, the Markdown table inside the container is shown directly. After mount, the component lazily loads `skills/material-design/tokens/tables/<id>.json` by id (`import.meta.glob`, one chunk per table), renders the interactive view, and moves the original Markdown table into a collapsed "Machine-readable relationship table" section.
+- The `::: token-table` header line also links to the table's JSON (`full token data`), using a path relative to the current page. Because `tokens/` sits outside VitePress's `srcDir`, `.vitepress/tokens.ts` serves it at `/tokens/*` in dev and copies it into `dist/` in `buildEnd`; `.vitepress/llms.ts` rewrites the link to `/tokens/tables/<id>.json` in generated Markdown and `llms-full.txt`.
 - Interactive view: token-set picker (including "All token sets"), filter by name/alias/value, context segmented controls (radio buttons, keyboard accessible), fixed-context chips; each token row shows a preview (color swatch/opacity/shape/font `Aa`/elevation shadow), name, token name, alias chain, and current context value. Expanding a row shows every value → alias chain → applicable contexts plus composite fields. On narrow screens the value moves to a second line.
 
-**Why the data files are committed**: `.vitepress/data/token-tables/<id>.json` is compact normalized data (the main Buttons table is about 190 KB versus 19 MB raw) and is committed with the Markdown, so a clean clone can run `pnpm docs:build` without downloading the roughly 174 MB raw cache. Each JSON token is on one line, keeping diffs readable. `<id>` = `<type>-<componentId|systemId>-<sha256(config + source page)[0:8]>`; the id is stable as long as the page configuration does not change. `--only` builds write only the tables they touch; a full `--prune` removes data files that are no longer referenced.
+**Why the data files are committed**: `skills/material-design/tokens/tables/<id>.json` is compact normalized data (the main Buttons table is about 190 KB versus 19 MB raw) and is committed with the Markdown, so a clean clone can run `pnpm docs:build` without downloading the roughly 174 MB raw cache. Each JSON token is on one line, keeping diffs readable and `rg`-friendly. `<id>` = `<type>-<componentId|systemId>-<sha256(config + source page)[0:8]>`; the id is stable as long as the page configuration does not change. `--only` builds write only the tables they touch; a full `--prune` removes data files that are no longer referenced. `tokens/index.json` and `tokens/README.md` are regenerated from the files on disk after each build (the page mapping for untouched tables is carried over from the previous index).
 
 ### 4.6 Images / videos / code snippets
 
@@ -365,7 +366,8 @@ Resolution rules (`scripts/crawl/tokens.ts`):
 - `.vitepress/theme/Layout.vue`: places `SourceLink` in the default theme's `doc-footer-before` slot, aligned with VitePress's "Edit this page".
 - `.vitepress/theme/components/SourceLink.vue`: reads frontmatter `source` and renders a "View original on m3.material.io" link (host only); pages without `source` show nothing.
 - `.vitepress/markdown/token-table.ts`: the `::: token-table <id>` container plugin, registered in `config.ts` under `markdown.config`.
-- `.vitepress/data/token-tables/`: normalized token-table JSON (generated and committed).
+- `skills/material-design/tokens/tables/`: normalized token-table JSON (generated and committed). `tokens/index.json` and `tokens/README.md` index it.
+- `.vitepress/tokens.ts`: dev middleware for `/tokens/*` and `buildEnd` copy of `tokens/` into `dist/`.
 - `skills/material-design/references/README.md`: catalog for GitHub and for the external skill. VitePress excludes it via `srcExclude`. It links only inside the skill directory.
 - `skills/material-design/SKILL.md`: handwritten lookup instructions for the external skill. The crawler does not overwrite it.
 - `skills/material-design/references/ATTRIBUTION.md`: source, license, and trademark statements. Public license URLs only.
@@ -422,7 +424,7 @@ Existing coverage includes:
 ## 8. Known limitations and extension points
 
 1. **Token tables**
-   - Mirrored: a full build converts every visible `TOKEN_TABLE` / `TYPOGRAPHY` / `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` module into `::: token-table`. The current run produces **60 tables / 44 pages**, with about 3.4 MB of normalized JSON (`.vitepress/data/token-tables/`, committed); the corresponding 41 raw data modules are about 174 MB in `cache/dsdb/` (not committed).
+   - Mirrored: a full build converts every visible `TOKEN_TABLE` / `TYPOGRAPHY` / `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` module into `::: token-table`. The current run produces **60 tables / 44 pages**, with about 3.4 MB of normalized JSON (`skills/material-design/tokens/tables/`, committed); the corresponding 41 raw data modules are about 174 MB in `cache/dsdb/` (not committed).
    - `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` also generate successfully through the `{type}.{systemId}` rule (covered by the current full build); missing or unparsable modules still fall back to a placeholder with a warning.
    - Markdown writes only the default context plus single-dimension differences; multi-dimensional combinations (for example Dark + High contrast) live only in the JSON and interactive view.
    - Units are preserved from DSDB (`POINTS` → `pt`) and are not converted to Android `sp`.

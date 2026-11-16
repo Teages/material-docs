@@ -51,8 +51,8 @@ In the expressive update, the **primary**, **secondary**, and **tertiary** set c
 
 Use the table's menu to select a token set. FAB tokens are organized by size and color. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-41587918e51cca98-0fa46101
-**Floating action buttons (FABs) tokens** · 9 token sets · 165 tokens · [live token table](https://m3.material.io/components/floating-action-button/specs) · DSDB `TOKEN_TABLE.41587918e51cca98`
+::: token-table floating-action-button
+**Floating action buttons (FABs) tokens** · 9 token sets · 165 tokens · [live token table](https://m3.material.io/components/floating-action-button/specs) · [full token data](../../../tokens/tables/floating-action-button.json) · DSDB `TOKEN_TABLE.41587918e51cca98`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -372,8 +372,8 @@ Large FAB padding measurements
 
 Use the table's menu to select a token set. This only includes tokens for small and surface FABs, which are both no longer recommended. It doesn't include other colors, or large or regular FABs, since those are still currently used.
 
-::: token-table token-table-41587918e51cca98-7c0e419b
-**Floating action buttons (FABs) tokens** · 1 token set · 29 tokens · [live token table](https://m3.material.io/components/floating-action-button/specs) · DSDB `TOKEN_TABLE.41587918e51cca98`
+::: token-table floating-action-button-2
+**Floating action buttons (FABs) tokens** · 1 token set · 29 tokens · [live token table](https://m3.material.io/components/floating-action-button/specs) · [full token data](../../../tokens/tables/floating-action-button-2.json) · DSDB `TOKEN_TABLE.41587918e51cca98`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

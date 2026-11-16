@@ -30,7 +30,11 @@ Skip `references/index.md`. That file is the website homepage, and its links are
 
 ## Tokens
 
-Use the table in the page. Keep `Unresolved` as unresolved. The table has the default context, the alias chain, and values that change when one context differs. The website's full context matrix is not in this skill.
+Each `::: token-table <id>` block in a page links to `tokens/tables/<id>.json`, the full normalized table. `tokens/index.json` maps table ids to pages, token sets, and counts; `tokens/README.md` is the same index for humans.
+
+- Use the Markdown table in the page for the default context, the alias chain, and values that change when one context differs.
+- Open the JSON when you need another context, the full matrix, or a machine-readable value. Each token is one line, so `rg "md.sys.color.primary" tokens/tables/` works.
+- Keep `Unresolved` as unresolved.
 
 Videos stay at their remote URL unless this copy was built with videos downloaded.
 

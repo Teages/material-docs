@@ -8,6 +8,7 @@ import {
   serializeTokenTable,
   tokenTableId,
   tokenTableOptions,
+  tokenTableSlug,
 } from '../../scripts/crawl/tokens.ts'
 
 /**
@@ -18,6 +19,7 @@ import {
 const system = (JSON.parse(readFileSync(new URL('../fixtures/dsdb-token-table-buttons.trimmed.json', import.meta.url), 'utf8')) as { system: DsdbSystem }).system
 
 const base = {
+  id: 'buttons',
   moduleType: 'TOKEN_TABLE',
   resourceName: 'designSystems/20543ce18892f7d9/components/1c4257f8804f9478',
   dataKey: 'TOKEN_TABLE.1c4257f8804f9478',
@@ -344,18 +346,34 @@ describe('resolved value formatting', () => {
   })
 })
 
-describe('token table data files', () => {
-  it('derives stable ids from the module configuration', () => {
+describe('token table ids', () => {
+  it('builds readable ids from the page url and the table position', () => {
+    const slug = tokenTableSlug('https://m3.material.io/components/navigation-bar/specs')
+    expect(slug).toBe('navigation-bar')
+    expect(tokenTableId(slug)).toBe('navigation-bar')
+    expect(tokenTableId(slug, 1)).toBe('navigation-bar-2')
+  })
+
+  it('keeps meaningful path segments and drops grouping sections', () => {
+    const slug = (path: string): string => tokenTableSlug(`https://m3.material.io/${path}`)
+    expect(slug('components/buttons/specs')).toBe('buttons')
+    expect(slug('styles/color/static/baseline')).toBe('color-static-baseline')
+    expect(slug('styles/spacing/tokens')).toBe('spacing')
+    expect(slug('styles/typography/type-scale-tokens')).toBe('typography-type-scale')
+    expect(slug('components/app-bars/specs')).toBe('app-bars')
+  })
+
+  it('does not depend on the module configuration', () => {
     const options: TokenTableOptions = tokenTableOptions({
       tokenSets: ['A'],
       contextTags: ['Light'],
     }, base)
-    expect(tokenTableId(options)).toMatch(/^token-table-1c4257f8804f9478-[0-9a-f]{8}$/)
-    expect(tokenTableId(options)).toBe(tokenTableId({ ...options }))
-    expect(tokenTableId(options)).not.toBe(tokenTableId({
+    expect(options.id).toBe('buttons')
+    expect(normalizeTokenTable(system, options).id).toBe('buttons')
+    expect(normalizeTokenTable(system, {
       ...options,
       contextTags: ['Dark'],
-    }))
+    }).id).toBe('buttons')
   })
 
   it('serializes one token per line and round-trips', () => {

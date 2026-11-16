@@ -23,8 +23,8 @@ Raw JSON, DSDB data, and original images are cached in `cache/`, which is ignore
 ## Structure
 
 ```text
-skills/material-design/   external skill: SKILL.md, references/, assets/
-.vitepress/               VitePress config, theme, sidebar, and token JSON
+skills/material-design/   external skill: SKILL.md, references/, tokens/, assets/
+.vitepress/               VitePress config, theme, and sidebar
 meta/                     page / tab / source URL mappings
 scripts/                  crawler, converter, media, and CLI
 cache/                    raw JSON, HTML snapshots, original images (not committed)
@@ -34,6 +34,7 @@ cache/                    raw JSON, HTML snapshots, original images (not committ
 ## Notes
 
 - `get-started`, `search.html`, and the blog are not mirrored yet; links point to the live site.
-- Token-table Markdown includes the default context, alias chains, and single-dimension context differences; the full matrix is available in the interactive view and JSON.
+- Token-table Markdown includes the default context, alias chains, and single-dimension context differences; the full matrix is in `skills/material-design/tokens/tables/<id>.json`, indexed by `tokens/index.json` and `tokens/README.md`.
 - Front-end changes to the site may break route-manifest extraction; `discover` will fail with a clear error.
-- Every built page also ships as raw Markdown (`/components/buttons/overview.md`), next to `llms.txt` and `llms-full.txt`. `vitepress-plugin-llms` generates them; `.vitepress/llms.ts` serves the source files in dev and rewrites image links to the hashed build assets.
+- Every built page also ships as raw Markdown (`/components/buttons/overview.md`), next to `llms.txt` and `llms-full.txt`. `vitepress-plugin-llms` generates them; `.vitepress/llms.ts` serves the source files in dev and rewrites image and token links to their build URLs.
+- `tokens/` is outside VitePress's `srcDir`; `.vitepress/tokens.ts` serves it at `/tokens/*` in dev and copies it into `dist/` at build time.

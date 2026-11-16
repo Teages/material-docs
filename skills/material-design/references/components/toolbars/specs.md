@@ -64,8 +64,8 @@ Implementation differs per platform. On Jetpack Compose, the floating toolbar is
 
 Browse the component elements, attributes, tokens, and their values. [Jump to baseline bottom app bar specs](#ad142675-3e3b-43b8-ba53-12c1f0b7138d)
 
-::: token-table token-table-2956a7939bf0879c-60569487
-**Toolbars tokens** · 5 token sets · 106 tokens · [live token table](https://m3.material.io/components/toolbars/specs) · DSDB `TOKEN_TABLE.2956a7939bf0879c`
+::: token-table toolbars
+**Toolbars tokens** · 5 token sets · 106 tokens · [live token table](https://m3.material.io/components/toolbars/specs) · [full token data](../../../tokens/tables/toolbars.json) · DSDB `TOKEN_TABLE.2956a7939bf0879c`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -303,8 +303,8 @@ Floating toolbar margins
 
 Bottom app bar tokens are in one token set.
 
-::: token-table token-table-2956a7939bf0879c-9fec80ea
-**Toolbars tokens** · 6 token sets · 112 tokens · [live token table](https://m3.material.io/components/toolbars/specs) · DSDB `TOKEN_TABLE.2956a7939bf0879c`
+::: token-table toolbars-2
+**Toolbars tokens** · 6 token sets · 112 tokens · [live token table](https://m3.material.io/components/toolbars/specs) · [full token data](../../../tokens/tables/toolbars-2.json) · DSDB `TOKEN_TABLE.2956a7939bf0879c`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

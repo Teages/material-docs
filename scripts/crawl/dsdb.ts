@@ -6,7 +6,7 @@ import { fetchJsonCached, readIfExists } from './http.ts'
 import { tokenTableMarkdown } from './markdown/tokens.ts'
 import { escapeLinkText, escapeMarkdownText, escapeTableCell } from './markdown/util.ts'
 import { normalizeText } from './text.ts'
-import { normalizeTokenTable, tokenTableId, tokenTableOptions, typeLabel } from './tokens.ts'
+import { normalizeTokenTable, tokenTableOptions, tokenTableSlug, typeLabel } from './tokens.ts'
 
 export interface ResourceResult {
   markdown: string
@@ -45,9 +45,29 @@ export function dsdbCacheFile(version: string, key: string): string {
   return path.join(PATHS.dsdb, version, `${key}.json`)
 }
 
+export interface ResourceContext {
+  carbonVersion: string
+  sourceUrl: string
+  state: CacheState
+  /** Absolute path of the Markdown page being generated, when available. */
+  currentFile?: string
+  /** Table ids planned per `tokenTableKey(sourceUrl, chunk)`. */
+  tokenTableIds?: Map<string, string>
+}
+
+/** Whether the chunk renders as a design-token table (not an availability table). */
+export function isTokenTableChunk(chunk: CarbonChunk): boolean {
+  return resourceKey(chunk) !== null
+    && (chunk.libraryModuleType?.trim() ?? '') !== 'STATUS_TABLE'
+}
+
+export function tokenTableKey(sourceUrl: string, chunk: CarbonChunk): string {
+  return `${sourceUrl}\u0000${chunk.pageContentChunkCanonId}`
+}
+
 export async function renderResource(
   chunk: CarbonChunk,
-  context: { carbonVersion: string, sourceUrl: string, state: CacheState },
+  context: ResourceContext,
 ): Promise<ResourceResult> {
   const type = chunk.libraryModuleType?.trim() || 'UNKNOWN'
   const key = resourceKey(chunk)
@@ -78,15 +98,17 @@ async function renderTokenTable(
   chunk: CarbonChunk,
   key: string,
   type: string,
-  context: { carbonVersion: string, sourceUrl: string, state: CacheState },
+  context: ResourceContext,
 ): Promise<ResourceResult> {
+  const id = context.tokenTableIds?.get(tokenTableKey(context.sourceUrl, chunk))
+    ?? tokenTableSlug(context.sourceUrl)
   const options = tokenTableOptions(chunk.moduleConfigurationOverrides, {
+    id,
     moduleType: type,
     resourceName: chunk.resourceName?.trim() ?? '',
     dataKey: key,
     source: context.sourceUrl,
   })
-  const id = tokenTableId(options)
   let data = tokenTableCache.get(id)
   if (!data) {
     try {
@@ -104,11 +126,23 @@ async function renderTokenTable(
       }
     }
   }
+  const markdown = tokenTableMarkdown(data, {
+    dataLink: tokenDataLink(data, context.currentFile),
+  })
   return {
-    markdown: tokenTableMarkdown(data),
+    markdown,
     html: tokenTableHtml(data),
     tokenTable: data,
   }
+}
+
+/** Relative link from the page to `tokens/tables/<id>.json`. */
+function tokenDataLink(data: TokenTableData, currentFile?: string): string | undefined {
+  if (!currentFile) {
+    return undefined
+  }
+  const target = path.join(PATHS.tokenData, `${data.id}.json`)
+  return path.relative(path.dirname(currentFile), target).split(path.sep).join('/')
 }
 
 /**

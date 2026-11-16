@@ -70,6 +70,11 @@ describe('token table markdown', () => {
     expect(markdown.trimEnd().endsWith('\n:::')).toBe(true)
   })
 
+  it('links to the full token JSON when a path is provided', () => {
+    const output = tokenTableMarkdown(data, { dataLink: '../../../tokens/tables/example.json' })
+    expect(output).toContain('[full token data](../../../tokens/tables/example.json)')
+  })
+
   it('states the default context and the compared contexts', () => {
     expect(markdown).toContain('- Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default')
     expect(markdown).toContain('- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small')

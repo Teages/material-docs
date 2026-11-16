@@ -1,7 +1,7 @@
-import { createHash } from 'node:crypto'
 import { normalizeText } from './text.ts'
 
 export const TOKEN_TABLE_SCHEMA = 1
+export const TOKEN_INDEX_SCHEMA = 1
 
 export interface DsdbTokenSet {
   name: string
@@ -157,7 +157,41 @@ export interface TokenTableData {
   stats: { tokens: number, unresolved: number }
 }
 
+export interface TokenIndexEntry {
+  id: string
+  title: string
+  moduleType: string
+  source: string
+  dataKey: string
+  /** Repo-relative Markdown pages that embed this table. */
+  pages: string[]
+  sets: string[]
+  tokens: number
+  contexts: number
+}
+
+export interface TokenIndex {
+  schema: number
+  tables: TokenIndexEntry[]
+}
+
+export function tokenIndexEntry(data: TokenTableData, pages: string[]): TokenIndexEntry {
+  return {
+    id: data.id,
+    title: data.title,
+    moduleType: data.moduleType,
+    source: data.source,
+    dataKey: data.dataKey,
+    pages: pages.toSorted(),
+    sets: data.sets.map(set => set.name),
+    tokens: data.stats.tokens,
+    contexts: data.contexts.length,
+  }
+}
+
 export interface TokenTableOptions {
+  /** Readable table id, see {@link tokenTableId}. */
+  id: string
   moduleType: string
   resourceName: string
   dataKey: string
@@ -169,7 +203,7 @@ export interface TokenTableOptions {
 
 export function tokenTableOptions(
   overrides: Record<string, unknown> | null | undefined,
-  base: Pick<TokenTableOptions, 'moduleType' | 'resourceName' | 'dataKey' | 'source'>,
+  base: Pick<TokenTableOptions, 'id' | 'moduleType' | 'resourceName' | 'dataKey' | 'source'>,
 ): TokenTableOptions {
   return {
     ...base,
@@ -179,19 +213,59 @@ export function tokenTableOptions(
   }
 }
 
-export function tokenTableId(options: TokenTableOptions): string {
-  const hash = createHash('sha256')
-    .update(JSON.stringify([
-      options.dataKey,
-      options.source,
-      options.tokenSets,
-      options.tokenSetOrder,
-      options.contextTags,
-    ]))
-    .digest('hex')
-    .slice(0, 8)
-  const [type = 'tokens', id = ''] = options.dataKey.split('.')
-  return `${type.toLowerCase().replaceAll('_', '-')}-${id}-${hash}`
+/**
+ * Table id for the `ordinal`-th table of a page: `navigation-bar`, then
+ * `navigation-bar-2`, `navigation-bar-3`, … Only the page URL and the table's
+ * position on the page matter, so the id survives token-set and context edits
+ * upstream.
+ */
+export function tokenTableId(slug: string, ordinal = 0): string {
+  return ordinal > 0
+    ? `${slug}-${ordinal + 1}`
+    : slug
+}
+
+/** Sections that only group pages, plus trailing words that carry no meaning. */
+const SLUG_SECTIONS = new Set([
+  'foundations',
+  'styles',
+  'components',
+  'develop',
+])
+const SLUG_NOISE = new Set(['specs', 'tokens'])
+
+/** `https://m3.material.io/components/navigation-bar/specs` → `navigation-bar`. */
+export function tokenTableSlug(source: string): string {
+  const pathname = sourceUrlPath(source)
+  const segments = pathname.split('/').filter(Boolean)
+  if (segments.length > 1 && SLUG_SECTIONS.has(segments[0]!)) {
+    segments.shift()
+  }
+  while (segments.length > 1 && SLUG_NOISE.has(segments.at(-1)!)) {
+    segments.pop()
+  }
+  const last = segments.at(-1)
+  if (segments.length > 1 && last?.endsWith('-tokens')) {
+    segments[segments.length - 1] = last.slice(0, -'-tokens'.length)
+  }
+  const slug = segments.map(segment => slugify(segment)).filter(Boolean).join('-')
+  return slug || 'tokens'
+}
+
+function sourceUrlPath(source: string): string {
+  try {
+    return new URL(source).pathname
+  }
+  catch {
+    return source
+  }
+}
+
+function slugify(value: string): string {
+  return value
+    .toLowerCase()
+    .replaceAll(/[^a-z0-9]+/g, '-')
+    .replaceAll(/^-+|-+$/g, '')
 }
 
 export function normalizeTokenTable(system: DsdbSystem, options: TokenTableOptions): TokenTableData {
@@ -233,7 +307,7 @@ export function normalizeTokenTable(system: DsdbSystem, options: TokenTableOptio
 
   return {
     schema: TOKEN_TABLE_SCHEMA,
-    id: tokenTableId(options),
+    id: options.id,
     title: tableTitle(system, options),
     moduleType: options.moduleType,
     resourceName: options.resourceName,

@@ -19,8 +19,8 @@ Text fields let users enter text into a UI. They typically appear in forms and d
 
 Browse the component elements, attributes, tokens, and their values. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-60990dd98dea0998-5e892d0b
-**Text fields tokens** · 2 token sets · 173 tokens · [live token table](https://m3.material.io/components/text-fields/specs) · DSDB `TOKEN_TABLE.60990dd98dea0998`
+::: token-table text-fields
+**Text fields tokens** · 2 token sets · 173 tokens · [live token table](https://m3.material.io/components/text-fields/specs) · [full token data](../../../tokens/tables/text-fields.json) · DSDB `TOKEN_TABLE.60990dd98dea0998`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

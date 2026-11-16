@@ -47,8 +47,8 @@ Progress indicators inform users about the status of ongoing processes, such as 
 
 Browse the component elements, attributes, tokens, and their values. [View baseline tokens](#c6f484b0-2bc6-4d37-bd75-f859a35a3594)
 
-::: token-table token-table-6f51f7ab7775a392-ab026e7f
-**Progress indicators tokens** · 3 token sets · 38 tokens · [live token table](https://m3.material.io/components/progress-indicators/specs) · DSDB `TOKEN_TABLE.6f51f7ab7775a392`
+::: token-table progress-indicators
+**Progress indicators tokens** · 3 token sets · 38 tokens · [live token table](https://m3.material.io/components/progress-indicators/specs) · [full token data](../../../tokens/tables/progress-indicators.json) · DSDB `TOKEN_TABLE.6f51f7ab7775a392`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -162,8 +162,8 @@ The linear progress indicator is inset from the edge of the screen by 4dp
 
 The circular and linear progress indicator had separate token sets. These are no longer recommended.
 
-::: token-table token-table-6f51f7ab7775a392-199fd9a8
-**Progress indicators tokens** · 2 token sets · 18 tokens · [live token table](https://m3.material.io/components/progress-indicators/specs) · DSDB `TOKEN_TABLE.6f51f7ab7775a392`
+::: token-table progress-indicators-2
+**Progress indicators tokens** · 2 token sets · 18 tokens · [live token table](https://m3.material.io/components/progress-indicators/specs) · [full token data](../../../tokens/tables/progress-indicators-2.json) · DSDB `TOKEN_TABLE.6f51f7ab7775a392`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

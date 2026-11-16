@@ -65,8 +65,8 @@ Four overlay states and their values:
 
 <br>
 
-::: token-table token-type-unspecified-20543ce18892f7d9-1778341c
-**State opacities tokens** · 1 token set · 5 tokens · [live token table](https://m3.material.io/foundations/interaction/states/state-layers) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
+::: token-table interaction-states-state-layers
+**State opacities tokens** · 1 token set · 5 tokens · [live token table](https://m3.material.io/foundations/interaction/states/state-layers) · [full token data](../../../../tokens/tables/interaction-states-state-layers.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

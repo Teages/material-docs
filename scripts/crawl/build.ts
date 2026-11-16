@@ -1,3 +1,4 @@
+import type { TokenIndex, TokenIndexEntry, TokenTableData } from './tokens.ts'
 import type {
   BuildContext,
   CarbonManifest,
@@ -13,17 +14,18 @@ import path from 'node:path'
 import { stringify as yamlStringify } from 'yaml'
 import { loadCacheState, readJsonFile, saveCacheState, writeJsonAtomic, writeJsonFile } from './cache.ts'
 import { absoluteAsset, PATHS, repoRelative, SITE } from './config.ts'
-import { collectMedia, fetchPage, pageDescription, pageSourceUrl, pageTitle, visibleSections } from './content.ts'
+import { collectMedia, fetchPage, pageDescription, pageSourceUrl, pageTitle, visibleChunks, visibleSections } from './content.ts'
 import { discover, routeTabs } from './discover.ts'
+import { isTokenTableChunk, tokenTableKey } from './dsdb.ts'
 import { fileExists, mapLimit, writeIfChanged } from './http.ts'
 import { createHtmlProcessor } from './markdown/html.ts'
 import { buildLinkMap, buildSiteUrlMap, createHrefRewriter } from './markdown/links.ts'
 import { pageToMarkdown, pageToRawHtml } from './markdown/page.ts'
-import { escapeLinkText, escapeMarkdownText } from './markdown/util.ts'
+import { escapeLinkText, escapeMarkdownText, markdownLink } from './markdown/util.ts'
 import { downloadMedia, mediaInventory, mediaSummary } from './media.ts'
 import { findEscapingLinks } from './skill-links.ts'
 import { normalizeText } from './text.ts'
-import { serializeTokenTable } from './tokens.ts'
+import { serializeTokenTable, TOKEN_INDEX_SCHEMA, tokenIndexEntry, tokenTableId, tokenTableSlug } from './tokens.ts'
 
 export interface RunOptions {
   only: string[]
@@ -176,6 +178,7 @@ export async function build(options: BuildOptions): Promise<OutputManifest> {
     mediaEntries,
     state,
     videos: options.videos,
+    tokenTableIds: planTokenTableIds(outputPages, selected),
   })
 
   const expected = new Set<string>([
@@ -253,6 +256,11 @@ export async function build(options: BuildOptions): Promise<OutputManifest> {
         ...tokenTables.keys(),
       ].map(id => path.join(PATHS.tokenData, `${id}.json`))))
     }
+    const tokenIndex = await collectTokenIndex(context.tokenTablePages ?? new Map())
+    if (await writeIfChanged(PATHS.tokenIndex, `${JSON.stringify(tokenIndex, null, 2)}\n`)) {
+      options.onLog?.('token index: updated')
+    }
+    await writeIfChanged(PATHS.tokenReadme, renderTokenReadme(tokenIndex))
   }
   if (!options.dryRun) {
     if (fullRun) {
@@ -313,6 +321,36 @@ interface CreateContextOptions {
   mediaEntries: Map<string, MediaEntry>
   state: Awaited<ReturnType<typeof loadCacheState>>
   videos: 'link' | 'download' | 'skip'
+  tokenTableIds: Map<string, string>
+}
+
+/**
+ * Assigns readable table ids (`navigation-bar`, `buttons-2`, …) up front, so the
+ * Markdown and raw-HTML passes agree on them without depending on render order.
+ */
+function planTokenTableIds(pages: OutputPage[], selected: FetchedPage[]): Map<string, string> {
+  const ids = new Map<string, string>()
+  for (const page of pages) {
+    const item = selected.find(entry => entry.route.slug === page.slug)
+    if (!item) {
+      continue
+    }
+    const sections = visibleSections(item.page)
+    page.tabs.forEach((tab, index) => {
+      const section = sections.find(candidate => candidate.name === tab.label) ?? sections[index]
+      if (!section) {
+        return
+      }
+      const slug = tokenTableSlug(tab.sourceUrl)
+      let ordinal = 0
+      for (const chunk of visibleChunks(section)) {
+        if (isTokenTableChunk(chunk)) {
+          ids.set(tokenTableKey(tab.sourceUrl, chunk), tokenTableId(slug, ordinal++))
+        }
+      }
+    })
+  }
+  return ids
 }
 
 function createBuildContext(options: CreateContextOptions): BuildContext {
@@ -346,6 +384,8 @@ function createBuildContext(options: CreateContextOptions): BuildContext {
     warnings,
     brokenLinks,
     tokenTables: new Map(),
+    tokenTablePages: new Map(),
+    tokenTableIds: options.tokenTableIds,
     rewriteHref: (href, currentFile) => rewriter(currentFile)(href),
     resolveMedia: (source, currentFile) => {
       const normalized = new URL(source, SITE).toString()
@@ -686,6 +726,74 @@ function renderIndex(pages: OutputPage[], manifest: CarbonManifest): string {
 
 function relativeFromDocs(file: string): string {
   const relative = path.relative(PATHS.docs, file).split(path.sep).join('/')
+  return `./${relative}`
+}
+
+/**
+ * Rebuilds `tokens/index.json` from the table files on disk, keeping the page
+ * mapping recorded by previous (including `--only`) builds.
+ */
+async function collectTokenIndex(pagesById: Map<string, Set<string>>): Promise<TokenIndex> {
+  const existing = await readJsonFile<TokenIndex>(PATHS.tokenIndex)
+  const pages = new Map<string, string[]>()
+  for (const entry of existing?.tables ?? []) {
+    pages.set(entry.id, entry.pages)
+  }
+  for (const [id, files] of pagesById) {
+    pages.set(id, [...files].map(portablePath).toSorted())
+  }
+  const tables: TokenIndexEntry[] = []
+  if (await fileExists(PATHS.tokenData)) {
+    for (const file of await readdir(PATHS.tokenData)) {
+      if (!file.endsWith('.json')) {
+        continue
+      }
+      const data = JSON.parse(await readFile(path.join(PATHS.tokenData, file), 'utf8')) as TokenTableData
+      tables.push(tokenIndexEntry(data, pages.get(data.id) ?? []))
+    }
+  }
+  tables.sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id))
+  return { schema: TOKEN_INDEX_SCHEMA, tables }
+}
+
+function renderTokenReadme(index: TokenIndex): string {
+  const totalTokens = index.tables.reduce((sum, table) => sum + table.tokens, 0)
+  const lines: string[] = [
+    '# Token data',
+    '',
+    'Normalized design-token tables from m3.material.io, one JSON file per table.',
+    '',
+    '- `tables/<id>.json` — full context matrix. One token per line, so `rg` works.',
+    '- `index.json` — machine-readable index of tables, pages, and token counts.',
+    '',
+    'The Markdown tables in `../references/` show the default context plus values that change when a single context differs. Use these files for the full matrix.',
+    '',
+    `Tables: ${index.tables.length} · Tokens: ${totalTokens}`,
+    '',
+    '| Table | Tokens | Contexts | Page | Source |',
+    '| --- | ---: | ---: | --- | --- |',
+  ]
+  for (const table of index.tables) {
+    const page = table.pages[0]
+      ? relativeFromTokens(table.pages[0])
+      : ''
+    const title = table.title.replaceAll('|', '\\|')
+    lines.push(`| ${markdownLink(title, `tables/${table.id}.json`)} | ${table.tokens} | ${table.contexts} | ${page
+      ? markdownLink('page', page)
+      : '—'} | ${markdownLink('source', table.source)} |`)
+  }
+  lines.push('')
+  return lines.join('\n')
+}
+
+function relativeFromTokens(file: string): string {
+  const absolute = path.isAbsolute(file)
+    ? file
+    : path.join(PATHS.root, file)
+  const relative = path.relative(path.dirname(PATHS.tokenReadme), absolute).split(path.sep).join('/')
+  if (relative.startsWith('.')) {
+    return relative
+  }
   return `./${relative}`
 }
 

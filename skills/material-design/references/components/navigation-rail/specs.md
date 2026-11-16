@@ -53,8 +53,8 @@ The baseline navigation rail is no longer recommended, and should be replaced by
 
 Browse the component elements, attributes, tokens, and their values. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
-::: token-table token-table-5b55bd7cc1ea6e29-6ef10717
-**Navigation rail tokens** · 6 token sets · 53 tokens · [live token table](https://m3.material.io/components/navigation-rail/specs) · DSDB `TOKEN_TABLE.5b55bd7cc1ea6e29`
+::: token-table navigation-rail
+**Navigation rail tokens** · 6 token sets · 53 tokens · [live token table](https://m3.material.io/components/navigation-rail/specs) · [full token data](../../../tokens/tables/navigation-rail.json) · DSDB `TOKEN_TABLE.5b55bd7cc1ea6e29`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -242,8 +242,8 @@ Navigation rail padding and size measurements
 
 ### Tokens & specs
 
-::: token-table token-table-5b55bd7cc1ea6e29-31a02958
-**Navigation rail tokens** · 7 token sets · 124 tokens · [live token table](https://m3.material.io/components/navigation-rail/specs) · DSDB `TOKEN_TABLE.5b55bd7cc1ea6e29`
+::: token-table navigation-rail-2
+**Navigation rail tokens** · 7 token sets · 124 tokens · [live token table](https://m3.material.io/components/navigation-rail/specs) · [full token data](../../../tokens/tables/navigation-rail-2.json) · DSDB `TOKEN_TABLE.5b55bd7cc1ea6e29`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
