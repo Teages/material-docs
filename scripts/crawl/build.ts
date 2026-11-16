@@ -257,7 +257,7 @@ export async function build(options: BuildOptions): Promise<OutputManifest> {
   if (!options.dryRun) {
     if (fullRun) {
       await writeIfChanged(path.join(PATHS.docs, 'README.md'), renderIndex(outputPages, manifest))
-      await writeIfChanged(path.join(PATHS.docs, 'index.md'), renderVitePressHome(outputPages, manifest, mediaEntries))
+      await writeIfChanged(path.join(PATHS.docs, 'index.md'), renderVitePressHome())
       await writeIfChanged(path.join(PATHS.docs, 'ATTRIBUTION.md'), renderAttribution())
       const portablePages = outputPages.map(page => ({
         ...page,
@@ -554,20 +554,13 @@ async function pruneDocs(expected: Set<string>): Promise<void> {
   }
 }
 
-function renderVitePressHome(pages: OutputPage[], manifest: CarbonManifest, media: Map<string, MediaEntry>): string {
-  const tabPages = pages.reduce((sum, page) => sum + page.tabs.length, 0)
-  const imageCount = new Set([
-    ...media.values(),
-  ].map(entry => entry.path)).size
-  const imageLabel = imageCount > 0
-    ? ` · ${imageCount.toLocaleString('en-US')} images`
-    : ''
+function renderVitePressHome(): string {
   const frontmatter = {
     layout: 'home',
     hero: {
       name: 'Material Design 3',
       text: 'Offline Reference',
-      tagline: `Markdown mirror of m3.material.io · ${pages.length} pages · ${tabPages} tab pages${imageLabel}`,
+      tagline: 'Markdown mirror of m3.material.io',
       actions: [
         { theme: 'brand', text: 'Browse Foundations', link: '/foundations/overview/principles' },
         { theme: 'alt', text: 'Components', link: '/components/buttons/overview' },
