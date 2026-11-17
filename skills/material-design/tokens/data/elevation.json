@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "id": "elevation",
+  "title": "Elevation",
+  "moduleType": "ELEVATION",
+  "resourceName": "designSystems/20543ce18892f7d9",
+  "source": "https://m3.material.io/styles/elevation/tokens",
+  "dataKey": "ELEVATION.20543ce18892f7d9",
+  "contextGroups": [{"name":"theme","label":"Theme","selected":"light","options":[{"name":"light","label":"Light"},{"name":"dark","label":"Dark"}],"offered":true},{"name":"platform","label":"Platform","selected":"android","options":[{"name":"android","label":"Android"}],"offered":true},{"name":"audience","label":"Audience","selected":"3p","options":[{"name":"3p","label":"3P"}],"offered":true},{"name":"motion.scheme","label":"Motion scheme","selected":"standard","options":[{"name":"standard","label":"Standard"}],"offered":false},{"name":"font","label":"Font","selected":"static","options":[{"name":"static","label":"Static"}],"offered":false},{"name":"contrast","label":"Contrast","selected":"default","options":[{"name":"default","label":"Default"},{"name":"medium.contrast","label":"Medium contrast"},{"name":"high.contrast","label":"High contrast"}],"offered":true},{"name":"ios.dark.theme.elevation","label":"iOS dark theme elevation","selected":"none","options":[{"name":"none","label":"None"}],"offered":true},{"name":"ios.weight.setting","label":"iOS weight setting","selected":"default","options":[{"name":"default","label":"Default"}],"offered":true},{"name":"language.height","label":"Language height","selected":"small","options":[{"name":"small","label":"Small"}],"offered":false}],
+  "contexts": [{"key":"theme=light,contrast=default","label":"Theme: Light · Contrast: Default","tags":{"theme":"light","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"default","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}},{"key":"theme=light,contrast=medium.contrast","label":"Theme: Light · Contrast: Medium contrast","tags":{"theme":"light","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"medium.contrast","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}},{"key":"theme=light,contrast=high.contrast","label":"Theme: Light · Contrast: High contrast","tags":{"theme":"light","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"high.contrast","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}},{"key":"theme=dark,contrast=default","label":"Theme: Dark · Contrast: Default","tags":{"theme":"dark","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"default","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}},{"key":"theme=dark,contrast=medium.contrast","label":"Theme: Dark · Contrast: Medium contrast","tags":{"theme":"dark","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"medium.contrast","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}},{"key":"theme=dark,contrast=high.contrast","label":"Theme: Dark · Contrast: High contrast","tags":{"theme":"dark","platform":"android","audience":"3p","motion.scheme":"standard","font":"static","contrast":"high.contrast","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}}],
+  "unmatchedSets": [],
+  "unmatchedContexts": [],
+  "stats": {"tokens":6,"unresolved":0},
+  "sets": [
+    {"name":"md.sys.elevation","label":"Elevation","description":"Elevation level tokens","groups":[
+      {"label":"All tokens","tokens":[
+        {"name":"md.sys.elevation.level5","label":"+5","type":"ELEVATION","values":[{"refs":[],"text":"12dp","resolved":true}],"byContext":[0,0,0,0,0,0]},
+        {"name":"md.sys.elevation.level4","label":"+4","type":"ELEVATION","values":[{"refs":[],"text":"8dp","resolved":true}],"byContext":[0,0,0,0,0,0]},
+        {"name":"md.sys.elevation.level3","label":"+3","type":"ELEVATION","values":[{"refs":[],"text":"6dp","resolved":true}],"byContext":[0,0,0,0,0,0]},
+        {"name":"md.sys.elevation.level2","label":"+2","type":"ELEVATION","values":[{"refs":[],"text":"3dp","resolved":true}],"byContext":[0,0,0,0,0,0]},
+        {"name":"md.sys.elevation.level1","label":"+1","type":"ELEVATION","values":[{"refs":[],"text":"1dp","resolved":true}],"byContext":[0,0,0,0,0,0]},
+        {"name":"md.sys.elevation.level0","label":"0","type":"ELEVATION","values":[{"refs":[],"text":"0dp","resolved":true}],"byContext":[0,0,0,0,0,0]}
+      ]}
+    ]}
+  ]
+}

@@ -1,0 +1,2893 @@
+{
+  "schema": 1,
+  "tables": [
+    {
+      "id": "app-bars",
+      "source": "https://m3.material.io/components/app-bars/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.app-bar.small.icon.size",
+          "successors": [],
+          "reason": "Please use icon size token in the common app bar set"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "app-bars-2",
+      "source": "https://m3.material.io/components/app-bars/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.search-bar.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.search-view.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "app-bars-3",
+      "source": "https://m3.material.io/components/app-bars/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.app-bar.medium",
+          "tokens": 4,
+          "successors": [
+            "md.comp.app-bar.medium-flexible"
+          ],
+          "reason": "For the baseline medium app bar. In expressive, consider using medium flexible instead `md.comp.app-bar.medium-flexible`."
+        },
+        {
+          "name": "md.comp.app-bar.large",
+          "tokens": 4,
+          "successors": [
+            "md.comp.app-bar.large-flexible"
+          ],
+          "reason": "For the baseline large app bar. In expressive, consider using large flexible instead `md.comp.app-bar.large-flexible`."
+        },
+        {
+          "name": "md.comp.top-app-bar.small",
+          "tokens": 19,
+          "successors": [
+            "md.comp.app-bar",
+            "md.comp.app-bar.small"
+          ]
+        },
+        {
+          "name": "md.comp.top-app-bar.medium",
+          "tokens": 16,
+          "successors": [
+            "md.comp.app-bar",
+            "md.comp.app-bar.medium"
+          ]
+        },
+        {
+          "name": "md.comp.top-app-bar.large",
+          "tokens": 16,
+          "successors": [
+            "md.comp.app-bar",
+            "md.comp.app-bar.large"
+          ]
+        },
+        {
+          "name": "md.comp.top-app-bar.small.centered",
+          "tokens": 21,
+          "successors": [
+            "md.comp.app-bar",
+            "md.comp.app-bar.small"
+          ]
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "bottom-sheets",
+      "source": "https://m3.material.io/components/bottom-sheets/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.sheet.bottom.docked.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.sheet.bottom.docked.drag-handle.opacity",
+          "successors": [],
+          "reason": "Deprecated per b/278783477"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "buttons",
+      "source": "https://m3.material.io/components/buttons/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.button.elevated.hovered.container.elevation",
+          "successors": [],
+          "reason": "No longer part of the design spec"
+        },
+        {
+          "name": "md.comp.button.filled.hovered.container.elevation",
+          "successors": [],
+          "reason": "No longer part of the design spec"
+        },
+        {
+          "name": "md.comp.button.tonal.hovered.container.elevation",
+          "successors": [],
+          "reason": "No longer part of the design spec"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "buttons-2",
+      "source": "https://m3.material.io/components/buttons/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.elevated-button",
+          "tokens": 40,
+          "successors": [
+            "md.comp.button",
+            "md.comp.button.elevated"
+          ]
+        },
+        {
+          "name": "md.comp.filled-button",
+          "tokens": 44,
+          "successors": [
+            "md.comp.button",
+            "md.comp.button.filled"
+          ]
+        },
+        {
+          "name": "md.comp.filled-tonal-button",
+          "tokens": 39,
+          "successors": [
+            "md.comp.button",
+            "md.comp.button.tonal"
+          ]
+        },
+        {
+          "name": "md.comp.outlined-button",
+          "tokens": 38,
+          "successors": [
+            "md.comp.button",
+            "md.comp.button.outlined"
+          ]
+        },
+        {
+          "name": "md.comp.text-button",
+          "tokens": 31,
+          "successors": [
+            "md.comp.button",
+            "md.comp.button.text"
+          ]
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "cards",
+      "source": "https://m3.material.io/components/cards/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.elevated-card.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.filled-card.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Bug fix. Removing surface-tint token, since the tint does not apply to components using surface-variant as container color."
+        },
+        {
+          "name": "md.comp.outlined-card.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "carousel",
+      "source": "https://m3.material.io/components/carousel/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.carousel-item.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "checkbox",
+      "source": "https://m3.material.io/components/checkbox/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.checkbox.container.width",
+          "successors": [],
+          "reason": "Combining height and width into a single size token"
+        },
+        {
+          "name": "md.comp.checkbox.container.height",
+          "successors": [],
+          "reason": "Combining height and width into a single size token"
+        },
+        {
+          "name": "md.comp.checkbox.unselected.icon.color",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.disabled.selected.icon.color",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.disabled.selected.icon.opacity",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.disabled.unselected.icon.color",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.disabled.unselected.icon.opacity",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.unselected.error.hover.outline.width",
+          "successors": [
+            "md.comp.checkbox.selected.outline.width",
+            "md.comp.checkbox.unselected.outline.width"
+          ]
+        },
+        {
+          "name": "md.comp.checkbox.selected.error.hover.outline.width",
+          "successors": [
+            "md.comp.checkbox.selected.outline.width",
+            "md.comp.checkbox.unselected.outline.width"
+          ]
+        },
+        {
+          "name": "md.comp.checkbox.unselected.hover.icon.color",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.unselected.error.focus.outline.width",
+          "successors": [
+            "md.comp.checkbox.selected.outline.width",
+            "md.comp.checkbox.unselected.outline.width"
+          ]
+        },
+        {
+          "name": "md.comp.checkbox.selected.error.focus.outline.width",
+          "successors": [
+            "md.comp.checkbox.selected.outline.width",
+            "md.comp.checkbox.unselected.outline.width"
+          ]
+        },
+        {
+          "name": "md.comp.checkbox.unselected.focus.icon.color",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.checkbox.unselected.error.pressed.outline.width",
+          "successors": [
+            "md.comp.checkbox.selected.outline.width",
+            "md.comp.checkbox.unselected.outline.width"
+          ]
+        },
+        {
+          "name": "md.comp.checkbox.selected.error.pressed.outline.width",
+          "successors": [
+            "md.comp.checkbox.selected.outline.width",
+            "md.comp.checkbox.unselected.outline.width"
+          ]
+        },
+        {
+          "name": "md.comp.checkbox.unselected.pressed.icon.color",
+          "successors": [],
+          "reason": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "chips",
+      "source": "https://m3.material.io/components/chips/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.assist-chip.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.filter-chip.container.shadow-color",
+          "successors": [
+            "md.comp.filter-chip.elevated.container.shadow-color"
+          ]
+        },
+        {
+          "name": "md.comp.filter-chip.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.unselected.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.selected.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-trailing-icon.trailing-icon.unselected.color",
+          "successors": [
+            "md.comp.filter-chip.with-trailing-icon.unselected.trailing-icon.color"
+          ]
+        },
+        {
+          "name": "md.comp.filter-chip.with-leading-icon.leading-icon.unselected.color",
+          "successors": [
+            "md.comp.filter-chip.with-leading-icon.selected.leading-icon.color"
+          ]
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.disabled.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.disabled.icon.opacity",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.unselected.focus.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.selected.focus.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.unselected.hover.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.selected.hover.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.unselected.pressed.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.selected.pressed.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.unselected.dragged.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.filter-chip.with-icon.selected.dragged.icon.color",
+          "successors": [],
+          "reason": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
+        },
+        {
+          "name": "md.comp.input-chip.outline.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.outline.width",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.label-text.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-leading-icon.leading-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-leading-icon.selected",
+            "md.comp.input-chip.with-leading-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-trailing-icon.trailing-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-trailing-icon.selected",
+            "md.comp.input-chip.with-trailing-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.disabled.outline.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.disabled.outline.opacity",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.hover.label-text.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.hover.state-layer.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.hover.state-layer.opacity",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-leading-icon.hover.leading-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-leading-icon.selected",
+            "md.comp.input-chip.with-leading-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-trailing-icon.hover.trailing-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-trailing-icon.selected",
+            "md.comp.input-chip.with-trailing-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.focus.outline.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.focus.label-text.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.focus.state-layer.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.focus.state-layer.opacity",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-leading-icon.focus.leading-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-leading-icon.selected",
+            "md.comp.input-chip.with-leading-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-trailing-icon.focus.trailing-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-trailing-icon.selected",
+            "md.comp.input-chip.with-trailing-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.pressed.label-text.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.pressed.state-layer.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.pressed.state-layer.opacity",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-leading-icon.pressed.leading-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-leading-icon.selected",
+            "md.comp.input-chip.with-leading-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-trailing-icon.pressed.trailing-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-trailing-icon.selected",
+            "md.comp.input-chip.with-trailing-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.dragged.label-text.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.dragged.state-layer.color",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.dragged.state-layer.opacity",
+          "successors": [
+            "md.comp.input-chip.selected",
+            "md.comp.input-chip.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-trailing-icon.dragged.trailing-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-trailing-icon.selected",
+            "md.comp.input-chip.with-trailing-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.input-chip.with-leading-icon.dragged.leading-icon.color",
+          "successors": [
+            "md.comp.input-chip.with-leading-icon.selected",
+            "md.comp.input-chip.with-leading-icon.unselected"
+          ]
+        },
+        {
+          "name": "md.comp.suggestion-chip.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "color-static-baseline",
+      "source": "https://m3.material.io/styles/color/static/baseline",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.sys.color.surface-tint",
+          "successors": [],
+          "reason": "This token should no longer be used and its function/usage has been replaced by the tonal surface colors"
+        },
+        {
+          "name": "md.sys.color.surface-tint-color",
+          "successors": [
+            "md.sys.color.surface-tint"
+          ]
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "date-pickers",
+      "source": "https://m3.material.io/components/date-pickers/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.date-picker.docked.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.date-picker.modal.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.date-picker.modal.range-selection.date.in-range.hover.state-layer.opcaity",
+          "successors": [],
+          "reason": "Fixed spelling (was \".opcaity\" should be \".opacity\")"
+        },
+        {
+          "name": "md.comp.date-picker.modal.range-selection.date.in-range.focus.state-layer.opcaity",
+          "successors": [],
+          "reason": "Fixed spelling (was \".opcaity\" should be \".opacity\")"
+        },
+        {
+          "name": "md.comp.date-picker.modal.range-selection.date.in-range.pressed.state-layer.opcaity",
+          "successors": [],
+          "reason": "Fixed spelling (was \".opcaity\" should be \".opacity\")"
+        },
+        {
+          "name": "md.comp.date-input.modal.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "dialogs",
+      "source": "https://m3.material.io/components/dialogs/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.dialog.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.dialog.subhead.font",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.subhead.line-height",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.subhead.size",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.subhead.weight",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.subhead.tracking",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.subhead.type",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.subhead.color",
+          "successors": [
+            "md.comp.dialog.headline"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.with-divider.divider.color",
+          "successors": [
+            "md.comp.divider.color"
+          ]
+        },
+        {
+          "name": "md.comp.dialog.with-divider.divider.height",
+          "successors": [
+            "md.comp.divider.thickness"
+          ]
+        },
+        {
+          "name": "md.comp.full-screen-dialog.header.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.container.height",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.container.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.container.elevation",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.on-scroll.container.elevation",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.font",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.line-height",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.size",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.weight",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.tracking",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.type",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.label-text.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.with-divider.divider.color",
+          "successors": [
+            "md.comp.divider.color"
+          ]
+        },
+        {
+          "name": "md.comp.full-screen-dialog.with-divider.divider.height",
+          "successors": [
+            "md.comp.divider.thickness"
+          ]
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.hover.label-text.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.hover.state-layer.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.focus.label-text.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.focus.state-layer.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.pressed.label-text.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.pressed.state-layer.color",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        },
+        {
+          "name": "md.comp.full-screen-dialog.action-bar.pressed.state-layer.opacity",
+          "successors": [],
+          "reason": "Bug: should not have been created. If needed, copy to your own tokens."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "elevation",
+      "source": "https://m3.material.io/styles/elevation/tokens",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.sys.elevation.surface-tint-color",
+          "successors": [],
+          "reason": "Moved to *.color.*"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "extended-fab",
+      "source": "https://m3.material.io/components/extended-fab/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.extended-fab.primary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.font",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.line-height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.weight",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.tracking",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.type",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.font",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.line-height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.weight",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.tracking",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.type",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.font",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.line-height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.tracking",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.weight",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.type",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "extended-fab-2",
+      "source": "https://m3.material.io/components/extended-fab/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.extended-fab",
+          "tokens": 7,
+          "successors": [
+            "md.comp.extended-fab.small"
+          ],
+          "reason": "For baseline extended FABs. For expressive, use the small extended FAB token set `md.comp.extended-fab.small` instead."
+        }
+      ],
+      "droppedTokens": [
+        {
+          "name": "md.comp.extended-fab.primary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.font",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.line-height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.weight",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.tracking",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.label-text.type",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.primary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.font",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.line-height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.tracking",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.weight",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.label-text.type",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.tertiary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.surface.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.font",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.line-height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.weight",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.tracking",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.label-text.type",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.label-text.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.secondary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.extended-fab.branded.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "floating-action-button",
+      "source": "https://m3.material.io/components/floating-action-button/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.fab.primary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.container.width",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.primary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.container.width",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.secondary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.lowered.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.container.height",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.container.shape",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.container.width",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.icon.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.lowered.hover.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.hover.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.hover.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.lowered.focus.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.state-layer.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.icon.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.indicator.color",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.focus.indicator.outline.offset",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.fab.tertiary.lowered.pressed.container.elevation",
+          "successors": [],
+          "reason": "Token is deprecated."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "floating-action-button-2",
+      "source": "https://m3.material.io/components/floating-action-button/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.fab.surface.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "icon-buttons-2",
+      "source": "https://m3.material.io/components/icon-buttons/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.filled-icon-button",
+          "tokens": 39,
+          "successors": [
+            "md.comp.icon-button",
+            "md.comp.icon-button.filled"
+          ]
+        },
+        {
+          "name": "md.comp.filled-tonal-icon-button",
+          "tokens": 39,
+          "successors": [
+            "md.comp.icon-button",
+            "md.comp.icon-button.tonal"
+          ]
+        },
+        {
+          "name": "md.outlined-icon-button",
+          "tokens": 36,
+          "successors": [
+            "md.comp.icon-button",
+            "md.comp.icon-button.outlined"
+          ]
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "lists",
+      "source": "https://m3.material.io/components/lists/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.list.divider.color",
+          "successors": [
+            "md.comp.divider.color"
+          ]
+        },
+        {
+          "name": "md.comp.list.divider.height",
+          "successors": [
+            "md.comp.divider.thickness"
+          ]
+        },
+        {
+          "name": "md.comp.list.list-item.container.height",
+          "successors": [],
+          "reason": "Removing single height value in favor of distinct height values for 1, 2, or 3 line list items."
+        },
+        {
+          "name": "md.comp.list.md.comp.list.list-item.one-line.container.height",
+          "successors": [
+            "md.comp.list.list-item.one-line.container.height"
+          ]
+        },
+        {
+          "name": "md.comp.list.md.comp.list.list-item.three-line.container.height",
+          "successors": [
+            "md.comp.list.list-item.three-line.container.height"
+          ]
+        },
+        {
+          "name": "md.comp.list.md.comp.list.list-item.two-line.container.height",
+          "successors": [
+            "md.comp.list.md.comp.list.list-item.two-line.container.height"
+          ]
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "lists-2",
+      "source": "https://m3.material.io/components/lists/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.list.divider.color",
+          "successors": [
+            "md.comp.divider.color"
+          ]
+        },
+        {
+          "name": "md.comp.list.divider.height",
+          "successors": [
+            "md.comp.divider.thickness"
+          ]
+        },
+        {
+          "name": "md.comp.list.list-item.container.height",
+          "successors": [],
+          "reason": "Removing single height value in favor of distinct height values for 1, 2, or 3 line list items."
+        },
+        {
+          "name": "md.comp.list.md.comp.list.list-item.one-line.container.height",
+          "successors": [
+            "md.comp.list.list-item.one-line.container.height"
+          ]
+        },
+        {
+          "name": "md.comp.list.md.comp.list.list-item.three-line.container.height",
+          "successors": [
+            "md.comp.list.list-item.three-line.container.height"
+          ]
+        },
+        {
+          "name": "md.comp.list.md.comp.list.list-item.two-line.container.height",
+          "successors": [
+            "md.comp.list.md.comp.list.list-item.two-line.container.height"
+          ]
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "loading-indicator",
+      "source": "https://m3.material.io/components/loading-indicator/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.loading-indicator.container.color",
+          "successors": [],
+          "reason": "Deprecated in favor of a distinct variant which uses a different color mapping with, and without container."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "menus-2",
+      "source": "https://m3.material.io/components/menus/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.menu",
+          "tokens": 49,
+          "successors": [
+            "md.comp.menus"
+          ],
+          "reason": "Tokens for baseline GM3 menus. For expressive menus, use `md.comp.menus` instead."
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "navigation-bar-2",
+      "source": "https://m3.material.io/components/navigation-bar/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.navigation-bar",
+          "tokens": 52,
+          "successors": [
+            "md.comp.nav-bar"
+          ],
+          "reason": "For baseline navigation bar. For expressive, use `md.comp.nav-bar` and corresponding `.item` token sets instead."
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "navigation-drawer",
+      "source": "https://m3.material.io/components/navigation-drawer/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.navigation-drawer",
+          "tokens": 67,
+          "successors": [
+            "md.comp.nav-rail.expanded"
+          ],
+          "reason": "For the baseline navigation drawer. For expressive, use the expanded nav rail instead `md.comp.nav-rail.expanded`."
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "navigation-rail",
+      "source": "https://m3.material.io/components/navigation-rail/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.nav-rail.expanded.between-item-space",
+          "successors": [],
+          "reason": "Token not needed as value is \"0dp\""
+        },
+        {
+          "name": "md.comp.nav-rail.expanded.vertical.trailing-space",
+          "successors": [],
+          "reason": "Token moved to nav rail item horizontal set"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "navigation-rail-2",
+      "source": "https://m3.material.io/components/navigation-rail/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.navigation-rail",
+          "tokens": 71,
+          "successors": [
+            "md.comp.nav-rail"
+          ],
+          "reason": "For baseline navigation rails. For expressive, use all nav rail token sets`md.comp.nav-rail` and corresponding `.collapsed` and `.item` token sets."
+        }
+      ],
+      "droppedTokens": [
+        {
+          "name": "md.comp.nav-rail.expanded.between-item-space",
+          "successors": [],
+          "reason": "Token not needed as value is \"0dp\""
+        },
+        {
+          "name": "md.comp.nav-rail.expanded.vertical.trailing-space",
+          "successors": [],
+          "reason": "Token moved to nav rail item horizontal set"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "progress-indicators",
+      "source": "https://m3.material.io/components/progress-indicators/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.progress-indicator.linear.thick.active-indicator.thickness",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.linear.thick.with-wave.height",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.linear.thick.track.thickness",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.linear.thick.stop-indicator.size",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.linear.thick.track-active-indicator-space",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.linear.thick.stop-indicator.trailing-space",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.linear.thick.height",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.circular.thick.active-indicator.thickness",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.circular.thick.track.thickness",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.circular.thick.track-active-indicator-space",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.circular.thick.size",
+          "successors": [],
+          "reason": "No longer tokenized as a variant, but rather a sample configuration in code"
+        },
+        {
+          "name": "md.comp.progress-indicator.active-indicator.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.progress-indicator.track.thickness",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.progress-indicator.stop-indicator.size",
+          "successors": [],
+          "reason": "Token is deprecated."
+        },
+        {
+          "name": "md.comp.progress-indicator.active-indicator-track-space",
+          "successors": [],
+          "reason": "Token is deprecated."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "progress-indicators-2",
+      "source": "https://m3.material.io/components/progress-indicators/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.circular-progress-indicator",
+          "tokens": 8,
+          "successors": [
+            "md.comp.progress-indicator"
+          ]
+        },
+        {
+          "name": "md.comp.linear-progress-indicator",
+          "tokens": 10,
+          "successors": [
+            "md.comp.progress-indicator"
+          ]
+        }
+      ],
+      "droppedTokens": [],
+      "renamed": {}
+    },
+    {
+      "id": "search",
+      "source": "https://m3.material.io/components/search/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.search-bar.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.search-view.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "side-sheets",
+      "source": "https://m3.material.io/components/side-sheets/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.sheet.side.docked.container.color",
+          "successors": [
+            "md.comp.sheet.side.docked.modal.container.color",
+            "md.comp.sheet.side.docked.standard.container.color"
+          ]
+        },
+        {
+          "name": "md.comp.sheet.side.docked.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "sliders",
+      "source": "https://m3.material.io/components/sliders/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.slider.with-tick-marks.disabled.container.color",
+          "successors": [],
+          "reason": "Deprecated for new token with less confusion"
+        },
+        {
+          "name": "md.comp.slider.disabled.stop-indicator.container.color",
+          "successors": [],
+          "reason": "Replacing with 2 tokens active and inactive stop indicator color"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.disabled.container.opacity",
+          "successors": [],
+          "reason": "Deprecated for new token with less confusion"
+        },
+        {
+          "name": "md.comp.slider.disabled.stop-indicator.container.opacity",
+          "successors": [],
+          "reason": "Replacing with 2 tokens active and inactive stop indicator color"
+        },
+        {
+          "name": "md.comp.slider.disabled.handle.elevation",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.disabled.stop-indicator.color",
+          "successors": [],
+          "reason": "Replacing with: Slider disabled inactive stop indicator container color"
+        },
+        {
+          "name": "md.comp.slider.disabled.stop-indicator.color-selected",
+          "successors": [],
+          "reason": "Replacing with: Slider disabled active stop indicator container color"
+        },
+        {
+          "name": "md.comp.slider.hover.state-layer.color",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.hover.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.hover.handle.color",
+          "successors": [],
+          "reason": "Deprecate per NTC update"
+        },
+        {
+          "name": "md.comp.slider.hover.stop.color",
+          "successors": [],
+          "reason": "Deprecate per NTC update"
+        },
+        {
+          "name": "md.comp.slider.focus.state-layer.color",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.focus.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.focus.handle.color",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.focus.stop.color",
+          "successors": [],
+          "reason": "No longer needed"
+        },
+        {
+          "name": "md.comp.slider.pressed.state-layer.color",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.pressed.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.pressed.stop.color",
+          "successors": [],
+          "reason": "Deprecating per NTC update"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.container.size",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.container.shape",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.active.container.color",
+          "successors": [],
+          "reason": "Deprecated for less confusing token name"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.active.container.opacity",
+          "successors": [],
+          "reason": "Deprecated for less confusing token name"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.inactive.container.color",
+          "successors": [],
+          "reason": "Deprecated for less confusing token name"
+        },
+        {
+          "name": "md.comp.slider.with-tick-marks.inactive.container.opacity",
+          "successors": [],
+          "reason": "Deprecated for less confusing token name"
+        },
+        {
+          "name": "md.comp.slider.label.container.height",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.container.color",
+          "successors": [],
+          "reason": "Deprecate per NTC update"
+        },
+        {
+          "name": "md.comp.slider.label.container.elevation",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.active.container.opacity",
+          "successors": [],
+          "reason": "Deprecate per NTC update"
+        },
+        {
+          "name": "md.comp.slider.inactive.container.opacity",
+          "successors": [],
+          "reason": "Deprecate per NTC update"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.font",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.size",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.line-height",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.weight",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.tracking",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.color",
+          "successors": [],
+          "reason": "No longer needed"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.font-size",
+          "successors": [],
+          "reason": "For consistency, we have standardized on `size` instead of `font-size`. Replace usage with the suggested token."
+        },
+        {
+          "name": "md.comp.slider.track.elevation",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.handle.elevation",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.handle.shadow-color",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.with-overlap.handle.outline.color",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.with-overlap.handle.outline.width",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        },
+        {
+          "name": "md.comp.slider.label.label-text.type",
+          "successors": [],
+          "reason": "Deprecating per b/298282669"
+        },
+        {
+          "name": "md.comp.slider.state-layer.size",
+          "successors": [],
+          "reason": "Deprecating per b/323475024"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "split-button-2",
+      "source": "https://m3.material.io/components/split-button/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.button.elevated.hovered.container.elevation",
+          "successors": [],
+          "reason": "No longer part of the design spec"
+        },
+        {
+          "name": "md.comp.button.filled.hovered.container.elevation",
+          "successors": [],
+          "reason": "No longer part of the design spec"
+        },
+        {
+          "name": "md.comp.button.tonal.hovered.container.elevation",
+          "successors": [],
+          "reason": "No longer part of the design spec"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "switch",
+      "source": "https://m3.material.io/components/switch/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.switch.handle.shadow-color",
+          "successors": [],
+          "reason": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
+        },
+        {
+          "name": "md.comp.switch.handle.elevation",
+          "successors": [],
+          "reason": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
+        },
+        {
+          "name": "md.comp.switch.handle.height",
+          "successors": [],
+          "reason": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
+        },
+        {
+          "name": "md.comp.switch.handle.width",
+          "successors": [],
+          "reason": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
+        },
+        {
+          "name": "md.comp.switch.disabled.handle.opacity",
+          "successors": [],
+          "reason": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
+        },
+        {
+          "name": "md.comp.switch.disabled.handle.elevation",
+          "successors": [],
+          "reason": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "tabs",
+      "source": "https://m3.material.io/components/tabs/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.primary-navigation-tab.divider.color",
+          "successors": [],
+          "reason": "Use standalone divider component instead of nested tokens."
+        },
+        {
+          "name": "md.comp.primary-navigation-tab.divider.height",
+          "successors": [],
+          "reason": "Use standalone divider component instead of nested tokens."
+        },
+        {
+          "name": "md.comp.secondary-navigation-tab.divider.color",
+          "successors": [],
+          "reason": "Please use standalone divider component tokens instead"
+        },
+        {
+          "name": "md.comp.secondary-navigation-tab.divider.height",
+          "successors": [],
+          "reason": "Please use standalone divider component tokens instead"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "text-fields",
+      "source": "https://m3.material.io/components/text-fields/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.filled-text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.outlined-text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.outlined-text-field.focus.indicator.outline.color",
+          "successors": [],
+          "reason": "Deprecating - instead use focus outline tokens"
+        },
+        {
+          "name": "md.comp.outlined-text-field.error.focus.indicator.outline.color",
+          "successors": [],
+          "reason": "Deprecating - instead use focus outline tokens"
+        },
+        {
+          "name": "md.comp.outlined-text-field.focus.indicator.outline.thickness",
+          "successors": [],
+          "reason": "Deprecating - instead use focus outline tokens"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "time-pickers",
+      "source": "https://m3.material.io/components/time-pickers/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.time-picker.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.time-picker.clock-dial.color.ignore",
+          "successors": [
+            "md.comp.time-picker.clock-dial.color"
+          ]
+        },
+        {
+          "name": "md.comp.time-picker.clock-dial.shape.ignore",
+          "successors": [
+            "md.comp.time-picker.clock-dial.shape"
+          ]
+        },
+        {
+          "name": "md.comp.time-input.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "toolbars",
+      "source": "https://m3.material.io/components/toolbars/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.toolbar.docked.container.color",
+          "successors": [],
+          "reason": "Moving this token to the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.container.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.unselected.icon.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.unselected.text.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.selected.icon.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.selected.text.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.selected.container.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.standard.container.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.container.external-padding",
+          "successors": [],
+          "reason": "Deprecating for a vertical and horizontal option"
+        },
+        {
+          "name": "md.comp.toolbar.floating.container.height",
+          "successors": [],
+          "reason": "Deprecating this for a vertical and horizontal variant"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "toolbars-2",
+      "source": "https://m3.material.io/components/toolbars/specs",
+      "droppedSets": [
+        {
+          "name": "md.comp.bottom-app-bar",
+          "tokens": 6,
+          "successors": [
+            "md.comp.toolbar.docked",
+            "md.comp.toolbar.standard"
+          ],
+          "reason": "Baseline bottom app bar container tokens. For expressive, use `md.comp.toolbar.docked` and `md.comp.toolbar.standard` instead."
+        }
+      ],
+      "droppedTokens": [
+        {
+          "name": "md.comp.toolbar.docked.container.color",
+          "successors": [],
+          "reason": "Moving this token to the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.container.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.unselected.icon.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.unselected.text.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.selected.icon.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.selected.text.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.vibrant.button.selected.container.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.standard.container.color",
+          "successors": [],
+          "reason": "Deprecating this token here and putting it into the color token set"
+        },
+        {
+          "name": "md.comp.toolbar.floating.container.external-padding",
+          "successors": [],
+          "reason": "Deprecating for a vertical and horizontal option"
+        },
+        {
+          "name": "md.comp.toolbar.floating.container.height",
+          "successors": [],
+          "reason": "Deprecating this for a vertical and horizontal variant"
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "tooltips",
+      "source": "https://m3.material.io/components/tooltips/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.comp.rich-tooltip.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "typography-type-scale",
+      "source": "https://m3.material.io/styles/typography/type-scale-tokens",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
+          "name": "md.sys.typescale.label-large.weight.prominent",
+          "successors": [],
+          "reason": "No longer in user. Please use emphasized token instead"
+        },
+        {
+          "name": "md.sys.typescale.label-medium.weight.prominent",
+          "successors": [],
+          "reason": "No longer in user. Please use emphasized token instead"
+        },
+        {
+          "name": "md.sys.typescale.label-medium.text-transform",
+          "successors": [],
+          "reason": "Token is deprecated."
+        }
+      ],
+      "renamed": {}
+    }
+  ]
+}

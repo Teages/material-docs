@@ -200,8 +200,10 @@ export interface BuildContext {
   videos: 'link' | 'download' | 'skip'
   warnings: string[]
   brokenLinks: Set<string>
-  /** Normalized token tables referenced by generated Markdown, keyed by table id. */
+  /** Cleaned token tables, keyed by table id. */
   tokenTables?: Map<string, TokenTableData>
+  /** Token tables as published upstream, keyed by table id. */
+  tokenRawTables?: Map<string, TokenTableData>
   /** Markdown pages that embed each token table, keyed by table id. */
   tokenTablePages?: Map<string, Set<string>>
   /** Table ids planned per `tokenTableKey(sourceUrl, chunk)`. */

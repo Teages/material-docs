@@ -16,28 +16,8 @@
         "md.comp.app-bar.medium-flexible",
         "md.comp.app-bar.large-flexible"
       ],
-      "tokens": 34,
+      "tokens": 33,
       "contexts": 1
-    },
-    {
-      "id": "app-bars-3",
-      "title": "App bars",
-      "moduleType": "TOKEN_TABLE",
-      "source": "https://m3.material.io/components/app-bars/specs",
-      "dataKey": "TOKEN_TABLE.3ec622835c7987b5",
-      "pages": [
-        "skills/material-design/references/components/app-bars/specs.md"
-      ],
-      "sets": [
-        "md.comp.app-bar.medium",
-        "md.comp.app-bar.large",
-        "md.comp.top-app-bar.small",
-        "md.comp.top-app-bar.medium",
-        "md.comp.top-app-bar.large",
-        "md.comp.top-app-bar.small.centered"
-      ],
-      "tokens": 80,
-      "contexts": 6
     },
     {
       "id": "badges",
@@ -66,7 +46,7 @@
       "sets": [
         "md.comp.sheet.bottom"
       ],
-      "tokens": 13,
+      "tokens": 11,
       "contexts": 6
     },
     {
@@ -114,26 +94,7 @@
         "md.comp.button.large",
         "md.comp.button.xlarge"
       ],
-      "tokens": 295,
-      "contexts": 6
-    },
-    {
-      "id": "buttons-2",
-      "title": "Buttons",
-      "moduleType": "TOKEN_TABLE",
-      "source": "https://m3.material.io/components/buttons/specs",
-      "dataKey": "TOKEN_TABLE.1c4257f8804f9478",
-      "pages": [
-        "skills/material-design/references/components/buttons/specs.md"
-      ],
-      "sets": [
-        "md.comp.elevated-button",
-        "md.comp.filled-button",
-        "md.comp.filled-tonal-button",
-        "md.comp.outlined-button",
-        "md.comp.text-button"
-      ],
-      "tokens": 192,
+      "tokens": 292,
       "contexts": 6
     },
     {
@@ -150,7 +111,7 @@
         "md.comp.filled-card",
         "md.comp.outlined-card"
       ],
-      "tokens": 81,
+      "tokens": 78,
       "contexts": 6
     },
     {
@@ -165,7 +126,7 @@
       "sets": [
         "md.comp.carousel-item"
       ],
-      "tokens": 27,
+      "tokens": 26,
       "contexts": 6
     },
     {
@@ -180,7 +141,7 @@
       "sets": [
         "md.comp.checkbox"
       ],
-      "tokens": 81,
+      "tokens": 65,
       "contexts": 6
     },
     {
@@ -198,7 +159,7 @@
         "md.comp.input-chip",
         "md.comp.suggestion-chip"
       ],
-      "tokens": 316,
+      "tokens": 270,
       "contexts": 6
     },
     {
@@ -214,7 +175,7 @@
         "md.sys.color",
         "md.ref.palette"
       ],
-      "tokens": 289,
+      "tokens": 287,
       "contexts": 6
     },
     {
@@ -231,7 +192,7 @@
         "md.comp.date-picker.modal",
         "md.comp.date-input.modal"
       ],
-      "tokens": 229,
+      "tokens": 223,
       "contexts": 6
     },
     {
@@ -247,7 +208,7 @@
         "md.comp.dialog",
         "md.comp.full-screen-dialog"
       ],
-      "tokens": 101,
+      "tokens": 68,
       "contexts": 6
     },
     {
@@ -277,7 +238,7 @@
       "sets": [
         "md.sys.elevation"
       ],
-      "tokens": 7,
+      "tokens": 6,
       "contexts": 6
     },
     {
@@ -300,7 +261,7 @@
         "md.comp.extended-fab.secondary",
         "md.comp.extended-fab.tertiary"
       ],
-      "tokens": 219,
+      "tokens": 141,
       "contexts": 6
     },
     {
@@ -320,13 +281,12 @@
         "md.comp.extended-fab.secondary-container",
         "md.comp.extended-fab.tertiary-container",
         "md.comp.extended-fab.small",
-        "md.comp.extended-fab",
         "md.comp.extended-fab.tertiary",
         "md.comp.extended-fab.surface",
         "md.comp.extended-fab.secondary",
         "md.comp.extended-fab.branded"
       ],
-      "tokens": 298,
+      "tokens": 211,
       "contexts": 1
     },
     {
@@ -370,7 +330,7 @@
         "md.comp.fab.secondary",
         "md.comp.fab.tertiary"
       ],
-      "tokens": 165,
+      "tokens": 108,
       "contexts": 6
     },
     {
@@ -385,7 +345,7 @@
       "sets": [
         "md.comp.fab.surface"
       ],
-      "tokens": 29,
+      "tokens": 28,
       "contexts": 6
     },
     {
@@ -412,23 +372,6 @@
       "contexts": 12
     },
     {
-      "id": "icon-buttons-2",
-      "title": "Icon buttons",
-      "moduleType": "TOKEN_TABLE",
-      "source": "https://m3.material.io/components/icon-buttons/specs",
-      "dataKey": "TOKEN_TABLE.0fe2282006ae098b",
-      "pages": [
-        "skills/material-design/references/components/icon-buttons/specs.md"
-      ],
-      "sets": [
-        "md.comp.filled-icon-button",
-        "md.comp.filled-tonal-icon-button",
-        "md.outlined-icon-button"
-      ],
-      "tokens": 114,
-      "contexts": 6
-    },
-    {
       "id": "lists",
       "title": "Lists",
       "moduleType": "TOKEN_TABLE",
@@ -441,7 +384,7 @@
         "md.comp.list",
         "md.comp.list.expand"
       ],
-      "tokens": 179,
+      "tokens": 173,
       "contexts": 6
     },
     {
@@ -456,7 +399,7 @@
       "sets": [
         "md.comp.list"
       ],
-      "tokens": 171,
+      "tokens": 165,
       "contexts": 6
     },
     {
@@ -471,7 +414,7 @@
       "sets": [
         "md.comp.loading-indicator"
       ],
-      "tokens": 8,
+      "tokens": 7,
       "contexts": 6
     },
     {
@@ -504,21 +447,6 @@
         "md.comp.menus.standard"
       ],
       "tokens": 213,
-      "contexts": 6
-    },
-    {
-      "id": "menus-2",
-      "title": "Menus",
-      "moduleType": "TOKEN_TABLE",
-      "source": "https://m3.material.io/components/menus/specs",
-      "dataKey": "TOKEN_TABLE.385a28e5d3bb3dd0",
-      "pages": [
-        "skills/material-design/references/components/menus/specs.md"
-      ],
-      "sets": [
-        "md.comp.menu"
-      ],
-      "tokens": 49,
       "contexts": 6
     },
     {
@@ -578,27 +506,11 @@
         "skills/material-design/references/components/navigation-bar/specs.md"
       ],
       "sets": [
-        "md.comp.navigation-bar",
         "md.comp.nav-bar",
         "md.comp.nav-bar.item.vertical",
         "md.comp.nav-bar.item.horizontal"
       ],
-      "tokens": 85,
-      "contexts": 6
-    },
-    {
-      "id": "navigation-drawer",
-      "title": "Navigation drawer",
-      "moduleType": "TOKEN_TABLE",
-      "source": "https://m3.material.io/components/navigation-drawer/specs",
-      "dataKey": "TOKEN_TABLE.376969f91547be8e",
-      "pages": [
-        "skills/material-design/references/components/navigation-drawer/specs.md"
-      ],
-      "sets": [
-        "md.comp.navigation-drawer"
-      ],
-      "tokens": 67,
+      "tokens": 33,
       "contexts": 6
     },
     {
@@ -618,7 +530,7 @@
         "md.comp.nav-rail.item.vertical",
         "md.comp.nav-rail.item.horizontal"
       ],
-      "tokens": 53,
+      "tokens": 51,
       "contexts": 6
     },
     {
@@ -631,7 +543,6 @@
         "skills/material-design/references/components/navigation-rail/specs.md"
       ],
       "sets": [
-        "md.comp.navigation-rail",
         "md.comp.nav-rail.item.horizontal",
         "md.comp.nav-rail.item",
         "md.comp.nav-rail",
@@ -639,7 +550,7 @@
         "md.comp.nav-rail.expanded",
         "md.comp.nav-rail.item.vertical"
       ],
-      "tokens": 124,
+      "tokens": 51,
       "contexts": 1
     },
     {
@@ -656,23 +567,7 @@
         "md.comp.progress-indicator.circular",
         "md.comp.progress-indicator"
       ],
-      "tokens": 38,
-      "contexts": 6
-    },
-    {
-      "id": "progress-indicators-2",
-      "title": "Progress indicators",
-      "moduleType": "TOKEN_TABLE",
-      "source": "https://m3.material.io/components/progress-indicators/specs",
-      "dataKey": "TOKEN_TABLE.6f51f7ab7775a392",
-      "pages": [
-        "skills/material-design/references/components/progress-indicators/specs.md"
-      ],
-      "sets": [
-        "md.comp.circular-progress-indicator",
-        "md.comp.linear-progress-indicator"
-      ],
-      "tokens": 18,
+      "tokens": 23,
       "contexts": 6
     },
     {
@@ -703,7 +598,7 @@
         "md.comp.search-bar",
         "md.comp.search-view"
       ],
-      "tokens": 85,
+      "tokens": 83,
       "contexts": 6
     },
     {
@@ -719,7 +614,7 @@
         "md.comp.search-bar",
         "md.comp.search-view"
       ],
-      "tokens": 85,
+      "tokens": 83,
       "contexts": 18
     },
     {
@@ -764,7 +659,7 @@
       "sets": [
         "md.comp.sheet.side"
       ],
-      "tokens": 31,
+      "tokens": 29,
       "contexts": 6
     },
     {
@@ -784,7 +679,7 @@
         "md.comp.slider.large",
         "md.comp.slider.xlarge"
       ],
-      "tokens": 127,
+      "tokens": 84,
       "contexts": 6
     },
     {
@@ -836,7 +731,7 @@
         "md.comp.button.tonal",
         "md.comp.button.outlined"
       ],
-      "tokens": 205,
+      "tokens": 202,
       "contexts": 6
     },
     {
@@ -866,7 +761,7 @@
       "sets": [
         "md.comp.switch"
       ],
-      "tokens": 78,
+      "tokens": 72,
       "contexts": 6
     },
     {
@@ -882,7 +777,7 @@
         "md.comp.primary-navigation-tab",
         "md.comp.secondary-navigation-tab"
       ],
-      "tokens": 83,
+      "tokens": 79,
       "contexts": 6
     },
     {
@@ -898,7 +793,7 @@
         "md.comp.filled-text-field",
         "md.comp.outlined-text-field"
       ],
-      "tokens": 173,
+      "tokens": 168,
       "contexts": 6
     },
     {
@@ -914,7 +809,7 @@
         "md.comp.time-picker",
         "md.comp.time-input"
       ],
-      "tokens": 174,
+      "tokens": 170,
       "contexts": 6
     },
     {
@@ -933,7 +828,7 @@
         "md.comp.toolbar.floating",
         "md.comp.toolbar.floating.fab"
       ],
-      "tokens": 106,
+      "tokens": 96,
       "contexts": 6
     },
     {
@@ -946,14 +841,13 @@
         "skills/material-design/references/components/toolbars/specs.md"
       ],
       "sets": [
-        "md.comp.bottom-app-bar",
         "md.comp.toolbar.docked",
         "md.comp.toolbar.floating",
         "md.comp.toolbar.standard",
         "md.comp.toolbar.vibrant",
         "md.comp.toolbar.floating.fab"
       ],
-      "tokens": 112,
+      "tokens": 96,
       "contexts": 1
     },
     {
@@ -969,7 +863,7 @@
         "md.comp.plain-tooltip",
         "md.comp.rich-tooltip"
       ],
-      "tokens": 44,
+      "tokens": 43,
       "contexts": 6
     },
     {
@@ -984,7 +878,7 @@
       "sets": [
         "md.sys.typescale"
       ],
-      "tokens": 228,
+      "tokens": 225,
       "contexts": 1
     },
     {

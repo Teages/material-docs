@@ -1,0 +1,182 @@
+{
+  "schema": 2,
+  "id": "toolbars-2",
+  "title": "Toolbars",
+  "moduleType": "TOKEN_TABLE",
+  "resourceName": "designSystems/20543ce18892f7d9/components/2956a7939bf0879c",
+  "source": "https://m3.material.io/components/toolbars/specs",
+  "dataKey": "TOKEN_TABLE.2956a7939bf0879c",
+  "contextGroups": [{"name":"theme","label":"Theme","selected":"light","options":[{"name":"light","label":"Light"}],"offered":false},{"name":"platform","label":"Platform","selected":"android","options":[{"name":"android","label":"Android"}],"offered":false},{"name":"audience","label":"Audience","selected":"1p.baseline","options":[{"name":"1p.baseline","label":"1P Baseline"}],"offered":false},{"name":"motion.scheme","label":"Motion scheme","selected":"standard","options":[{"name":"standard","label":"Standard"}],"offered":false},{"name":"font","label":"Font","selected":"static","options":[{"name":"static","label":"Static"}],"offered":false},{"name":"contrast","label":"Contrast","selected":"default","options":[{"name":"default","label":"Default"}],"offered":false},{"name":"ios.dark.theme.elevation","label":"iOS dark theme elevation","selected":"none","options":[{"name":"none","label":"None"}],"offered":false},{"name":"ios.weight.setting","label":"iOS weight setting","selected":"default","options":[{"name":"default","label":"Default"}],"offered":false},{"name":"language.height","label":"Language height","selected":"small","options":[{"name":"small","label":"Small"}],"offered":false}],
+  "contexts": [{"key":"","label":"Default","tags":{"theme":"light","platform":"android","audience":"1p.baseline","motion.scheme":"standard","font":"static","contrast":"default","ios.dark.theme.elevation":"none","ios.weight.setting":"default","language.height":"small"}}],
+  "unmatchedSets": [],
+  "unmatchedContexts": [],
+  "stats": {"tokens":112,"unresolved":0},
+  "sets": [
+    {"name":"md.comp.bottom-app-bar","label":"Bottom app bar (baseline)","description":"Baseline bottom app bar container tokens. For expressive, use `md.comp.toolbar.docked` and `md.comp.toolbar.standard` instead.","groups":[
+      {"label":"Enabled › Container","tokens":[
+        {"name":"md.comp.bottom-app-bar.container.color","label":"Bottom app bar container color","type":"COLOR","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]},
+        {"name":"md.comp.bottom-app-bar.container.shape","label":"Bottom app bar container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.none"],"text":"Rounded corners 0dp","resolved":true,"preview":{"kind":"shape","radius":"0px"}}],"byContext":[0]},
+        {"name":"md.comp.bottom-app-bar.container.elevation","label":"Bottom app bar container elevation","type":"ELEVATION","values":[{"refs":["md.sys.elevation.level2"],"text":"3dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.bottom-app-bar.container.surface-tint-layer.color","label":"Bottom app bar container surface tint layer color","type":"COLOR","deprecated":"Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color.","values":[{"refs":["md.sys.color.surface-tint"],"text":"#6991D6","resolved":true,"preview":{"kind":"color","color":"#6991D6"}}],"byContext":[0]},
+        {"name":"md.comp.bottom-app-bar.container.height","label":"Bottom app bar container height","type":"LENGTH","values":[{"refs":[],"text":"80dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.bottom-app-bar.with-fab.container.height","label":"Bottom app bar with FAB container height","type":"LENGTH","deprecated":"Bottom app bar design updated to use a single height for all configurations, with vertically centered content. Please use md.comp.bottom-app-bar.container.height instead","values":[{"refs":[],"text":"72dp","resolved":true}],"byContext":[0]}
+      ]}
+    ]},
+    {"name":"md.comp.toolbar.docked","label":"Toolbar - Docked","description":"For docked toolbars.","groups":[
+      {"label":"Color","tokens":[
+        {"name":"md.comp.toolbar.docked.container.color","label":"Docked toolbar container color","type":"COLOR","deprecated":"Moving this token to the color token set","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]}
+      ]},
+      {"label":"Size","tokens":[
+        {"name":"md.comp.toolbar.docked.container.leading-space","label":"Docked toolbar leading padding","type":"LENGTH","values":[{"refs":["md.sys.measurement.space200"],"text":"16dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.docked.container.trailing-space","label":"Docked toolbar trailing padding","type":"LENGTH","values":[{"refs":["md.sys.measurement.space200"],"text":"16dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.docked.container.max-spacing","label":"Docked toolbar max space between actions","type":"LENGTH","values":[{"refs":[],"text":"32dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.docked.container.min-spacing","label":"Docked toolbar min space between actions","type":"LENGTH","values":[{"refs":[],"text":"4dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.docked.container.height","label":"Docked toolbar container height","type":"LENGTH","values":[{"refs":[],"text":"64dp","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Shape","tokens":[
+        {"name":"md.comp.toolbar.docked.container.shape","label":"Docked toolbar container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.none"],"text":"Rounded corners 0dp","resolved":true,"preview":{"kind":"shape","radius":"0px"}}],"byContext":[0]}
+      ]}
+    ]},
+    {"name":"md.comp.toolbar.floating","label":"Toolbar - Floating","description":"For floating toolbars.","groups":[
+      {"label":"Color","tokens":[
+        {"name":"md.comp.toolbar.floating.vibrant.container.color","label":"Floating toolbar vibrant color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.primary-container","md.ref.palette.primary90"],"text":"#D3E3FD","resolved":true,"preview":{"kind":"color","color":"#D3E3FD"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vibrant.button.unselected.icon.color","label":"Floating toolbar vibrant unselected button icon color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vibrant.button.unselected.text.color","label":"Floating toolbar vibrant unselected button text color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vibrant.button.selected.icon.color","label":"Floating toolbar vibrant selected button icon color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vibrant.button.selected.text.color","label":"Floating toolbar vibrant selected button text color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vibrant.button.selected.container.color","label":"Floating toolbar vibrant selected button container color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.standard.container.color","label":"Floating toolbar standard color","type":"COLOR","deprecated":"Deprecating this token here and putting it into the color token set","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]}
+      ]},
+      {"label":"Size","tokens":[
+        {"name":"md.comp.toolbar.floating.horizontal.container.height","label":"Floating toolbar container height - horizontal","type":"LENGTH","values":[{"refs":[],"text":"64dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vertical.container.width","label":"Floating toolbar container height - vertical","type":"LENGTH","values":[{"refs":[],"text":"64dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.container.leading-space","label":"Floating toolbar leading space","type":"LENGTH","values":[{"refs":["md.sys.measurement.space100"],"text":"8dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.container.trailing-space","label":"Floating toolbar trailing space","type":"LENGTH","values":[{"refs":["md.sys.measurement.space100"],"text":"8dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.container.external-padding","label":"Floating toolbar margin from screen edge","type":"LENGTH","deprecated":"Deprecating for a vertical and horizontal option","values":[{"refs":[],"text":"16dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.horizontal.container.external-space","label":"Floating toolbar margin from screen edge - horizontal","type":"LENGTH","values":[{"refs":["md.sys.measurement.space200"],"text":"16dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.vertical.container.external-space","label":"Floating toolbar margin from screen edge - vertical","type":"LENGTH","values":[{"refs":["md.sys.measurement.space300"],"text":"24dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.container.between-space","label":"Floating toolbar space between actions","type":"LENGTH","values":[{"refs":["md.sys.measurement.space50"],"text":"4dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.container.height","label":"Floating toolbar container height","type":"LENGTH","deprecated":"Deprecating this for a vertical and horizontal variant","values":[{"refs":[],"text":"64dp","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Shape","tokens":[
+        {"name":"md.comp.toolbar.floating.container.shape","label":"Floating toolbar container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.full"],"text":"Circular (fully rounded)","resolved":true,"preview":{"kind":"shape","radius":"50%"}}],"byContext":[0]}
+      ]},
+      {"label":"Elevation","tokens":[
+        {"name":"md.comp.toolbar.floating.container.elevation","label":"Floating toolbar container elevation","type":"ELEVATION","values":[{"refs":["md.sys.elevation.level3"],"text":"6dp","resolved":true}],"byContext":[0]}
+      ]}
+    ]},
+    {"name":"md.comp.toolbar.standard","label":"Toolbar - Color - Standard","description":"For standard docked and floating toolbars.","groups":[
+      {"label":"Enabled","tokens":[
+        {"name":"md.comp.toolbar.standard.button.container.color","label":"Toolbar standard button container color","type":"COLOR","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.button.container.color","label":"Toolbar standard selected button container color","type":"COLOR","values":[{"refs":["md.sys.color.secondary-container","md.ref.palette.secondary90"],"text":"#C2E7FF","resolved":true,"preview":{"kind":"color","color":"#C2E7FF"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.icon.color","label":"Toolbar standard icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.icon.color","label":"Toolbar standard selected icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.label-text.color","label":"Toolbar standard label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.label-text.color","label":"Toolbar standard selected label color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.container.shape","label":"Toolbar standard container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.full"],"text":"Circular (fully rounded)","resolved":true,"preview":{"kind":"shape","radius":"50%"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.container.color","label":"Toolbar standard container color","type":"COLOR","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]}
+      ]},
+      {"label":"Disabled","tokens":[
+        {"name":"md.comp.toolbar.standard.disabled.icon.opacity","label":"Toolbar standard disabled icon opacity","type":"OPACITY","values":[{"refs":[],"text":"0.38","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.disabled.label-text.color","label":"Toolbar standard disabled label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.disabled.label-text.opacity","label":"Toolbar standard disabled label opacity","type":"OPACITY","values":[{"refs":[],"text":"0.38","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.disabled.icon.color","label":"Toolbar standard disabled icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]}
+      ]},
+      {"label":"Hovered","tokens":[
+        {"name":"md.comp.toolbar.standard.selected.hovered.state-layer.color","label":"Toolbar standard selected hovered state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.hovered.state-layer.opacity","label":"Toolbar standard hovered state layer opacity","type":"OPACITY","values":[{"refs":["md.sys.state.hover.state-layer-opacity"],"text":"0.08","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.hovered.icon.color","label":"Toolbar standard hovered icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.hovered.icon.color","label":"Toolbar standard selected hovered icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.hovered.label-text.color","label":"Toolbar standard hovered label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.hovered.label-text.color","label":"Toolbar standard selected hovered label color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.hovered.state-layer.color","label":"Toolbar standard hovered state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]}
+      ]},
+      {"label":"Focused","tokens":[
+        {"name":"md.comp.toolbar.standard.selected.focused.state-layer.color","label":"Toolbar standard selected focused state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.focused.state-layer.opacity","label":"Toolbar standard focused state layer opacity","type":"OPACITY","values":[{"refs":["md.sys.state.focus.state-layer-opacity"],"text":"0.1","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.focused.icon.color","label":"Toolbar standard focused icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.focused.icon.color","label":"Toolbar standard selected focused icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.focused.label-text.color","label":"Toolbar standard focused label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.focused.label-text.color","label":"Toolbar standard selected focused label color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.focused.state-layer.color","label":"Toolbar standard focused state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]}
+      ]},
+      {"label":"Pressed","tokens":[
+        {"name":"md.comp.toolbar.standard.selected.pressed.state-layer.color","label":"Toolbar standard selected pressed state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.pressed.state-layer.opacity","label":"Toolbar standard pressed state layer opacity","type":"OPACITY","values":[{"refs":["md.sys.state.pressed.state-layer-opacity"],"text":"0.1","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.pressed.icon.color","label":"Toolbar standard pressed icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.pressed.icon.color","label":"Toolbar standard selected pressed icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.pressed.label-text.color","label":"Toolbar standard pressed label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.selected.pressed.label-text.color","label":"Toolbar standard selected pressed label color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.standard.pressed.state-layer.color","label":"Toolbar standard pressed state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface-variant","md.ref.palette.neutral-variant30"],"text":"#444746","resolved":true,"preview":{"kind":"color","color":"#444746"}}],"byContext":[0]}
+      ]}
+    ]},
+    {"name":"md.comp.toolbar.vibrant","label":"Toolbar - Color - Vibrant","description":"For vibrant docked and floating toolbars.","groups":[
+      {"label":"Enabled","tokens":[
+        {"name":"md.comp.toolbar.vibrant.button.container.color","label":"Toolbar vibrant button container color","type":"COLOR","values":[{"refs":["md.sys.color.primary-container","md.ref.palette.primary90"],"text":"#D3E3FD","resolved":true,"preview":{"kind":"color","color":"#D3E3FD"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.button.container.color","label":"Toolbar vibrant selected button container color","type":"COLOR","values":[{"refs":["md.sys.color.surface-container"],"text":"#F0F4F9","resolved":true,"preview":{"kind":"color","color":"#F0F4F9"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.icon.color","label":"Toolbar vibrant icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.icon.color","label":"Toolbar vibrant selected icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.label-text.color","label":"Toolbar vibrant label color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.label-text.color","label":"Toolbar vibrant selected label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.container.shape","label":"Toolbar vibrant container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.full"],"text":"Circular (fully rounded)","resolved":true,"preview":{"kind":"shape","radius":"50%"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.container.color","label":"Toolbar standard container color","type":"COLOR","values":[{"refs":["md.sys.color.primary-container","md.ref.palette.primary90"],"text":"#D3E3FD","resolved":true,"preview":{"kind":"color","color":"#D3E3FD"}}],"byContext":[0]}
+      ]},
+      {"label":"Disabled","tokens":[
+        {"name":"md.comp.toolbar.vibrant.disabled.icon.opacity","label":"Toolbar vibrant disabled icon opacity","type":"OPACITY","values":[{"refs":[],"text":"0.38","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.disabled.label-text.color","label":"Toolbar vibrant disabled label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.disabled.label-text.opacity","label":"Toolbar vibrant disabled label opacity","type":"OPACITY","values":[{"refs":[],"text":"0.38","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.disabled.icon.color","label":"Toolbar vibrant disabled icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]}
+      ]},
+      {"label":"Hovered","tokens":[
+        {"name":"md.comp.toolbar.vibrant.selected.hovered.state-layer.color","label":"Toolbar vibrant selected hovered state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.hovered.state-layer.opacity","label":"Toolbar vibrant hovered state layer opacity","type":"OPACITY","values":[{"refs":["md.sys.state.hover.state-layer-opacity"],"text":"0.08","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.hovered.icon.color","label":"Toolbar vibrant hovered icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.hovered.icon.color","label":"Toolbar vibrant selected hovered icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.hovered.label-text.color","label":"Toolbar vibrant hovered label color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.hovered.label-text.color","label":"Toolbar vibrant selected hovered label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.hovered.state-layer.color","label":"Toolbar vibrant hovered state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]}
+      ]},
+      {"label":"Focused","tokens":[
+        {"name":"md.comp.toolbar.vibrant.selected.focused.state-layer.color","label":"Toolbar vibrant selected focused state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.focused.state-layer.opacity","label":"Toolbar vibrant focused state layer opacity","type":"OPACITY","values":[{"refs":["md.sys.state.focus.state-layer-opacity"],"text":"0.1","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.focused.icon.color","label":"Toolbar vibrant focused icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.focused.icon.color","label":"Toolbar vibrant selected focused icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.focused.label-text.color","label":"Toolbar vibrant focused label color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.focused.label-text.color","label":"Toolbar vibrant selected focused label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.focused.state-layer.color","label":"Toolbar vibrant focused state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]}
+      ]},
+      {"label":"Pressed","tokens":[
+        {"name":"md.comp.toolbar.vibrant.selected.pressed.state-layer.color","label":"Toolbar vibrant selected pressed state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.pressed.state-layer.opacity","label":"Toolbar vibrant pressed state layer opacity","type":"OPACITY","values":[{"refs":["md.sys.state.pressed.state-layer-opacity"],"text":"0.1","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.pressed.icon.color","label":"Toolbar vibrant pressed icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.pressed.icon.color","label":"Toolbar vibrant selected pressed icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.pressed.label-text.color","label":"Toolbar vibrant pressed label color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.selected.pressed.label-text.color","label":"Toolbar vibrant selected pressed label color","type":"COLOR","values":[{"refs":["md.sys.color.on-surface","md.ref.palette.neutral10"],"text":"#1F1F1F","resolved":true,"preview":{"kind":"color","color":"#1F1F1F"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.vibrant.pressed.state-layer.color","label":"Toolbar vibrant pressed state layer color","type":"COLOR","values":[{"refs":["md.sys.color.on-primary-container","md.ref.palette.primary30"],"text":"#0842A0","resolved":true,"preview":{"kind":"color","color":"#0842A0"}}],"byContext":[0]}
+      ]}
+    ]},
+    {"name":"md.comp.toolbar.floating.fab","label":"Toolbar - Floating - FAB","description":"For floating toolbars with a FAB in them.","groups":[
+      {"label":"Expanded","tokens":[
+        {"name":"md.comp.toolbar.floating.fab.container.width","label":"Toolbar floating FAB container width","type":"LENGTH","values":[{"refs":[],"text":"56dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.icon.size","label":"Toolbar floating FAB icon size","type":"LENGTH","values":[{"refs":[],"text":"24dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.container.shape","label":"Toolbar floating FAB container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.large"],"text":"Rounded corners 16dp","resolved":true,"preview":{"kind":"shape","radius":"16px"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.container.elevation","label":"Toolbar floating FAB container elevation","type":"ELEVATION","values":[{"refs":["md.sys.elevation.level1"],"text":"1dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.container.height","label":"Toolbar floating FAB container height","type":"LENGTH","values":[{"refs":[],"text":"56dp","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Collapsed","tokens":[
+        {"name":"md.comp.toolbar.floating.fab.medium.container.width","label":"Toolbar floating FAB medium container width","type":"LENGTH","values":[{"refs":[],"text":"80dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.medium.icon.size","label":"Toolbar floating FAB medium icon size","type":"LENGTH","values":[{"refs":[],"text":"28dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.medium.container.shape","label":"Toolbar floating FAB medium container shape","type":"SHAPE","values":[{"refs":["md.sys.shape.corner.large-increased"],"text":"Rounded corners 20dp","resolved":true,"preview":{"kind":"shape","radius":"20px"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.medium.container.elevation","label":"Toolbar floating FAB medium container elevation","type":"ELEVATION","values":[{"refs":["md.sys.elevation.level2"],"text":"3dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.medium.container.height","label":"Toolbar floating FAB medium container height","type":"LENGTH","values":[{"refs":[],"text":"80dp","resolved":true}],"byContext":[0]}
+      ]},
+      {"label":"Other","tokens":[
+        {"name":"md.comp.toolbar.floating.fab.between-space","label":"Toolbar floating FAB space between toolbar and FAB","type":"LENGTH","values":[{"refs":["md.sys.measurement.space100"],"text":"8dp","resolved":true}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.standard.container.color","label":"Toolbar floating FAB standard container color","type":"COLOR","values":[{"refs":["md.sys.color.secondary-container","md.ref.palette.secondary90"],"text":"#C2E7FF","resolved":true,"preview":{"kind":"color","color":"#C2E7FF"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.standard.icon.color","label":"Toolbar floating FAB standard icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-secondary-container","md.ref.palette.secondary30"],"text":"#004A77","resolved":true,"preview":{"kind":"color","color":"#004A77"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.vibrant.container.color","label":"Toolbar floating FAB vibrant container color","type":"COLOR","values":[{"refs":["md.sys.color.tertiary-container","md.ref.palette.tertiary90"],"text":"#C4EED0","resolved":true,"preview":{"kind":"color","color":"#C4EED0"}}],"byContext":[0]},
+        {"name":"md.comp.toolbar.floating.fab.vibrant.icon.color","label":"Toolbar floating FAB vibrant icon color","type":"COLOR","values":[{"refs":["md.sys.color.on-tertiary-container","md.ref.palette.tertiary30"],"text":"#0F5223","resolved":true,"preview":{"kind":"color","color":"#0F5223"}}],"byContext":[0]}
+      ]}
+    ]}
+  ]
+}

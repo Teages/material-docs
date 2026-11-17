@@ -13,7 +13,7 @@ This repository mirrors m3.material.io into committed Markdown, images, and Vite
 
 - `scripts/crawl.ts` — CLI (`sync`, `discover`, `fetch`, `build`)
 - `scripts/crawl/` — discovery, HTTP cache, media, DSDB/token normalization, Markdown conversion
-- `skills/material-design/` — external skill. `SKILL.md` is handwritten. `references/` is the only generated Markdown and the VitePress source. `tokens/` holds the committed normalized token data (`tables/<id>.json`, `index.json`, `README.md`). `assets/` is committed WebP, including animated WebP, beside `references/`
+- `skills/material-design/` — external skill. `SKILL.md` is handwritten. `references/` is the only generated Markdown and the VitePress source. `tokens/` holds the committed token data (`data/<id>.json` cleaned, `raws/<id>.json` as published, `index.json`, `README.md`, `cleanup.json`). `assets/` is committed WebP, including animated WebP, beside `references/`
 - `.vitepress/` — VitePress config, sidebar, and theme. `.vitepress/tokens.ts` serves/publishes `skills/material-design/tokens/`
 - `meta/pages.json` — page/tab/source mapping; `meta/broken-links.json` — link check
 - `cache/` — ignored raw JSON and original media
@@ -53,7 +53,7 @@ pnpm exec tsc --noEmit
 1. Run `pnpm crawl`. If discovery fails, the site bundle structure changed; update `scripts/crawl/discover.ts` and its tests instead of adding fragile regexes.
 2. Inspect `meta/broken-links.json`. It should normally be `[]`.
 3. Run `pnpm docs:build`, then check a component page, a token-table page, and the VitePress sidebar.
-4. If token modules changed, verify `skills/material-design/tokens/tables/`, `tokens/index.json`, and the generated `::: token-table` blocks.
+4. If token modules changed, verify `skills/material-design/tokens/data/`, `tokens/raws/`, `tokens/cleanup.json`, `tokens/index.json`, and the generated `::: token-table` blocks.
 
 ### Change HTML → Markdown conversion
 
@@ -66,7 +66,7 @@ pnpm exec tsc --noEmit
 
 - Data fetch/normalization: `scripts/crawl/dsdb.ts`, `scripts/crawl/tokens.ts`.
 - Markdown representation: `scripts/crawl/markdown/tokens.ts`.
-- VitePress rendering: `.vitepress/markdown/token-table.ts`, `.vitepress/theme/components/TokenTable.vue` (imports `tokens/tables/*.json`), `.vitepress/tokens.ts` (serves/copies the directory).
+- VitePress rendering: `.vitepress/markdown/token-table.ts`, `.vitepress/theme/components/TokenTable.vue` (imports `tokens/raws/*.json`), `.vitepress/tokens.ts` (serves/copies the directory).
 - Run `pnpm crawl build` (full) so all 60 tables/data files are regenerated, then `pnpm docs:build`.
 - Check aliases, contexts, shape/composite motion values, and that every `.md` table remains readable without Vue.
 - Do not edit generated token JSON by hand; change the normalizer and rebuild.

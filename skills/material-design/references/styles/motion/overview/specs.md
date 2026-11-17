@@ -30,7 +30,7 @@ The motion physics system is available on Jetpack Compose and Android Views (MDC
 The **spring composite&#xA0;**&#x74;okens are used in the motion physics system. These composites combine two **spring** tokens (damping and stiffness) into a single token for ease of use. The **easing**, **duration**, and **path** tokens are used by the legacy system, so can be ignored.
 
 ::: token-table motion-overview
-**Motion tokens** · 1 token set · 45 tokens · [live token table](https://m3.material.io/styles/motion/overview/specs) · [full token data](../../../../tokens/tables/motion-overview.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
+**Motion tokens** · 1 token set · 45 tokens · [live token table](https://m3.material.io/styles/motion/overview/specs) · [full token data](../../../../tokens/raws/motion-overview.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: Platform: Android · Motion scheme: Standard
 - Not configurable here (group default used): Theme: Light · Audience: 1P Baseline · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

@@ -20,7 +20,7 @@ Chips help people enter information, make selections, filter content, or trigger
 Select a component variant below to see its elements, attributes, tokens, and values.
 
 ::: token-table chips
-**Chips tokens** · 4 token sets · 316 tokens · [live token table](https://m3.material.io/components/chips/specs) · [full token data](../../../tokens/tables/chips.json) · DSDB `TOKEN_TABLE.484a63be03b01a17`
+**Chips tokens** · 4 token sets · 316 tokens · [live token table](https://m3.material.io/components/chips/specs) · [full token data](../../../tokens/raws/chips.json) · DSDB `TOKEN_TABLE.484a63be03b01a17`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

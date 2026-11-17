@@ -235,6 +235,9 @@ async function resourceMarkdown(chunk: CarbonChunk, tab: OutputTab, currentFile:
   if (result.warning) {
     context.warnings.push(result.warning)
   }
+  if (result.tokenRawTable) {
+    context.tokenRawTables?.set(result.tokenRawTable.id, result.tokenRawTable)
+  }
   if (result.tokenTable) {
     context.tokenTables?.set(result.tokenTable.id, result.tokenTable)
     const pages = context.tokenTablePages?.get(result.tokenTable.id) ?? new Set<string>()

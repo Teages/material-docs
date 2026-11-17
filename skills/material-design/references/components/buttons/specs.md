@@ -51,7 +51,7 @@ Buttons help people take action, such as sending an email, sharing a document, o
 Use the table's menu to select a token set. Button token sets are separated into common tokens, color, and size. [View baseline tokens](#c305d304-a6c0-466a-a48c-8d0718a29ae2)
 
 ::: token-table buttons
-**Buttons tokens** · 10 token sets · 295 tokens · [live token table](https://m3.material.io/components/buttons/specs) · [full token data](../../../tokens/tables/buttons.json) · DSDB `TOKEN_TABLE.1c4257f8804f9478`
+**Buttons tokens** · 10 token sets · 295 tokens · [live token table](https://m3.material.io/components/buttons/specs) · [full token data](../../../tokens/raws/buttons.json) · DSDB `TOKEN_TABLE.1c4257f8804f9478`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -652,7 +652,7 @@ A. Extra small  B. Small
 Use the table's menu to switch token sets. The baseline button token sets are organized by color.
 
 ::: token-table buttons-2
-**Buttons tokens** · 5 token sets · 192 tokens · [live token table](https://m3.material.io/components/buttons/specs) · [full token data](../../../tokens/tables/buttons-2.json) · DSDB `TOKEN_TABLE.1c4257f8804f9478`
+**Buttons tokens** · 5 token sets · 192 tokens · [live token table](https://m3.material.io/components/buttons/specs) · [full token data](../../../tokens/raws/buttons-2.json) · DSDB `TOKEN_TABLE.1c4257f8804f9478`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

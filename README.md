@@ -13,4 +13,4 @@ An unofficial offline mirror of [m3.material.io](https://m3.material.io).
 
 The production build also emits an LLM-friendly copy of every page: append `.md` to a page URL (for example `/components/buttons/overview.md`), or start from `llms.txt` (an index) and `llms-full.txt` (the whole mirror in one file). `pnpm docs:dev` serves the same Markdown straight from `skills/material-design/references/`.
 
-Design-token tables are also published as JSON under `/tokens/`: `tokens/index.json` indexes the tables, and `tokens/tables/<id>.json` holds the full context matrix, one token per line. The source files live in [`skills/material-design/tokens/`](skills/material-design/tokens/README.md).
+Design-token tables are also published as JSON under `/tokens/`: `tokens/index.json` indexes the tables, `tokens/data/<id>.json` holds the cleaned full context matrix (deprecated keys removed, upstream typos fixed), and `tokens/raws/<id>.json` keeps the table as published upstream. Both are one token per line. The source files live in [`skills/material-design/tokens/`](skills/material-design/tokens/README.md).

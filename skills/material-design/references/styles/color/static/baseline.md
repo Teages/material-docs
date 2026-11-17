@@ -46,7 +46,7 @@ Baseline scheme colors in dark theme
 ## Baseline color tokens
 
 ::: token-table color-static-baseline
-**Color tokens** · 2 token sets · 289 tokens · [live token table](https://m3.material.io/styles/color/static/baseline) · [full token data](../../../../tokens/tables/color-static-baseline.json) · DSDB `COLOR.20543ce18892f7d9`
+**Color tokens** · 2 token sets · 289 tokens · [live token table](https://m3.material.io/styles/color/static/baseline) · [full token data](../../../../tokens/raws/color-static-baseline.json) · DSDB `COLOR.20543ce18892f7d9`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

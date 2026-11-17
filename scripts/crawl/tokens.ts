@@ -1,7 +1,8 @@
 import { normalizeText } from './text.ts'
 
-export const TOKEN_TABLE_SCHEMA = 1
+export const TOKEN_TABLE_SCHEMA = 2
 export const TOKEN_INDEX_SCHEMA = 1
+export const TOKEN_CLEANUP_SCHEMA = 1
 
 export interface DsdbTokenSet {
   name: string
@@ -155,6 +156,37 @@ export interface TokenTableData {
   unmatchedSets: string[]
   unmatchedContexts: string[]
   stats: { tokens: number, unresolved: number }
+  /** Keys dropped or renamed while cleaning, see {@link cleanTokenSets}. */
+  cleanup?: TokenCleanupRecord
+}
+
+/** A key removed by the cleanup pass, with whatever successors upstream named. */
+export interface TokenDropRecord {
+  name: string
+  /** Token count, for dropped sets. */
+  tokens?: number
+  /** Names upstream pointed at, if any. */
+  successors: string[]
+  /** Upstream deprecation text, when no successor was named. */
+  reason?: string
+}
+
+export interface TokenCleanupRecord {
+  droppedSets: TokenDropRecord[]
+  droppedTokens: TokenDropRecord[]
+  renamed: Record<string, string>
+}
+
+/**
+ * Baseline sets are the pre-expressive generation. Upstream keeps them next to
+ * the expressive sets and points at the replacement in the set description, so
+ * the cleanup drops them; `tokens/legacy-map.json` records the per-token mapping.
+ */
+function baselineSuccessors(set: TokenSetData): string[] {
+  if (!set.label.toLowerCase().includes('baseline')) {
+    return []
+  }
+  return successorNames(set.description ?? '')
 }
 
 export interface TokenIndexEntry {
@@ -277,8 +309,6 @@ export function normalizeTokenTable(system: DsdbSystem, options: TokenTableOptio
   const tokensBySet = groupTokensBySet(system.tokens ?? [], sets.sets)
   const displayGroups = new Map((system.displayGroups ?? []).map(group => [group.name, group]))
 
-  let tokenCount = 0
-  let unresolved = 0
   const setData: TokenSetData[] = sets.sets.map((set) => {
     const tokens = tokensBySet.get(set.name) ?? []
     const grouped = groupTokens(tokens, displayGroups)
@@ -294,12 +324,7 @@ export function normalizeTokenTable(system: DsdbSystem, options: TokenTableOptio
         label: group.label,
         tokens: group.tokens.map((token) => {
           const entries = trees[token.name]?.contextualReferenceTree ?? []
-          const data = resolveToken(token, entries, contexts, groups.groups, specificity)
-          tokenCount++
-          if (!data.values[data.byContext[0]!]?.resolved) {
-            unresolved++
-          }
-          return data
+          return resolveToken(token, entries, contexts, groups.groups, specificity)
         }),
       })),
     }
@@ -318,13 +343,162 @@ export function normalizeTokenTable(system: DsdbSystem, options: TokenTableOptio
     sets: setData,
     unmatchedSets: sets.unmatched,
     unmatchedContexts: groups.unmatched,
-    stats: { tokens: tokenCount, unresolved },
+    stats: tableStats(setData),
   }
+}
+
+/** Applies {@link cleanTokenSets} to a normalized table, keeping the raw one intact. */
+export function cleanTokenTable(data: TokenTableData): TokenTableData {
+  const cleaned = cleanTokenSets(data.sets)
+  return {
+    ...data,
+    sets: cleaned.sets,
+    stats: tableStats(cleaned.sets),
+    cleanup: cleaned.cleanup,
+  }
+}
+
+function tableStats(sets: TokenSetData[]): { tokens: number, unresolved: number } {
+  const tokens = sets.flatMap(set => set.groups.flatMap(group => group.tokens))
+  return {
+    tokens: tokens.length,
+    unresolved: tokens.filter(token => !token.values[token.byContext[0]!]?.resolved).length,
+  }
+}
+
+/**
+ * Key names upstream publishes with the wrong prefix. Upstream deprecates the
+ * affected tokens, so this mostly keeps successor references readable.
+ */
+const KEY_RENAMES: [string, string][] = [
+  ['md.outlined-icon-button.', 'md.comp.icon-button.outlined.'],
+]
+
+function renameKey(name: string): string {
+  for (const [from, to] of KEY_RENAMES) {
+    if (name.startsWith(from)) {
+      return `${to}${name.slice(from.length)}`
+    }
+  }
+  return name
+}
+
+/** Names upstream mentions in a deprecation message, with its typos fixed. */
+export function successorNames(message: string): string[] {
+  const names = new Set<string>()
+  for (const match of message.matchAll(/md\.[a-z0-9.-]+/g)) {
+    const name = renameKey(match[0].replace(/\.$/, ''))
+    names.add(name.replace(/md\.com\./g, 'md.comp.'))
+  }
+  return [...names].toSorted()
+}
+
+/**
+ * Drops deprecated tokens and the sets they leave empty, renames upstream typos,
+ * and reports what was removed so `tokens/cleanup.json` can record the decisions.
+ */
+export function cleanTokenSets(sets: TokenSetData[]): { sets: TokenSetData[], cleanup: TokenCleanupRecord, droppedTokens: string[] } {
+  const cleanup: TokenCleanupRecord = { droppedSets: [], droppedTokens: [], renamed: {} }
+  const droppedTokens: string[] = []
+  const keptSets: TokenSetData[] = []
+  const seen = new Set<string>()
+  for (const set of sets) {
+    const all = set.groups.flatMap(group => group.tokens)
+    const baseline = baselineSuccessors(set)
+    if (baseline.length > 0) {
+      cleanup.droppedSets.push({
+        name: set.name,
+        tokens: all.length,
+        successors: baseline,
+        reason: set.description,
+      })
+      droppedTokens.push(...all.map(token => token.name))
+      continue
+    }
+    const live = all.filter(token => !token.deprecated)
+    if (live.length === 0) {
+      const successors = successorsOf(all.map(token => token.deprecated ?? ''))
+      cleanup.droppedSets.push({
+        name: set.name,
+        tokens: all.length,
+        successors,
+        ...(successors.length
+          ? {}
+          : { reason: all.find(token => token.deprecated)?.deprecated }),
+      })
+      droppedTokens.push(...all.map(token => token.name))
+      continue
+    }
+    const groups: TokenGroupData[] = []
+    for (const group of set.groups) {
+      const tokens: TokenData[] = []
+      for (const token of group.tokens) {
+        if (token.deprecated) {
+          const successors = successorNames(token.deprecated)
+          cleanup.droppedTokens.push({
+            name: token.name,
+            successors,
+            ...(successors.length
+              ? {}
+              : { reason: token.deprecated }),
+          })
+          droppedTokens.push(token.name)
+          continue
+        }
+        const name = renameKey(token.name)
+        if (seen.has(name)) {
+          cleanup.droppedTokens.push({
+            name: token.name,
+            successors: [name],
+          })
+          droppedTokens.push(token.name)
+          continue
+        }
+        if (name !== token.name) {
+          cleanup.renamed[token.name] = name
+        }
+        seen.add(name)
+        tokens.push(name === token.name
+          ? token
+          : { ...token, name })
+      }
+      if (tokens.length) {
+        groups.push({ ...group, tokens })
+      }
+    }
+    keptSets.push({
+      ...set,
+      name: renameKey(set.name),
+      groups,
+    })
+  }
+  return { sets: keptSets, cleanup, droppedTokens }
+}
+
+function successorsOf(messages: string[]): string[] {
+  return [
+    ...new Set(messages.flatMap(message => successorNames(message))),
+  ].toSorted()
+}
+
+/** Merges cleanup records for `tokens/cleanup.json`, dropping tables with nothing to report. */
+export function serializeTokenCleanup(records: { id: string, source: string, cleanup: TokenCleanupRecord }[]): string {
+  const tables = records
+    .filter(record => record.cleanup.droppedSets.length || record.cleanup.droppedTokens.length || Object.keys(record.cleanup.renamed).length)
+    .toSorted((a, b) => a.id.localeCompare(b.id))
+    .map(record => ({
+      id: record.id,
+      source: record.source,
+      droppedSets: record.cleanup.droppedSets,
+      droppedTokens: record.cleanup.droppedTokens,
+      renamed: record.cleanup.renamed,
+    }))
+  return `${JSON.stringify({ schema: TOKEN_CLEANUP_SCHEMA, tables }, null, 2)}\n`
 }
 
 /** Stable JSON with one token per line, so regenerated tables produce readable diffs. */
 export function serializeTokenTable(data: TokenTableData): string {
-  const { sets, ...head } = data
+  const { cleanup, sets, ...head } = data
   const lines = ['{']
   for (const [key, value] of Object.entries(head)) {
     lines.push(`  ${JSON.stringify(key)}: ${JSON.stringify(value)},`)

@@ -42,7 +42,7 @@ Split buttons combine a primary action with a secondary action in a single compo
 Use the table's menu to select a token set. Split button token sets are organized by size. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table split-button
-**Split buttons tokens** · 5 token sets · 61 tokens · [live token table](https://m3.material.io/components/split-button/specs) · [full token data](../../../tokens/tables/split-button.json) · DSDB `TOKEN_TABLE.624e8f2da4007fc8`
+**Split buttons tokens** · 5 token sets · 61 tokens · [live token table](https://m3.material.io/components/split-button/specs) · [full token data](../../../tokens/raws/split-button.json) · DSDB `TOKEN_TABLE.624e8f2da4007fc8`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -181,7 +181,7 @@ A: Unselected, B: Selected trailing icon<br>
 4. Outlined
 
 ::: token-table split-button-2
-**Split buttons tokens** · 4 token sets · 205 tokens · [live token table](https://m3.material.io/components/split-button/specs) · [full token data](../../../tokens/tables/split-button-2.json) · DSDB `TOKEN_TABLE.624e8f2da4007fc8`
+**Split buttons tokens** · 4 token sets · 205 tokens · [live token table](https://m3.material.io/components/split-button/specs) · [full token data](../../../tokens/raws/split-button-2.json) · DSDB `TOKEN_TABLE.624e8f2da4007fc8`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

@@ -104,7 +104,7 @@ A list item can be **swiped** to reveal more actions
 Use the table's menu to select a token set. The **common** set combines baseline tokens with new expressive shapes and sizes. The **expand** set has tokens for the expand interaction. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table lists
-**Lists tokens** · 2 token sets · 179 tokens · [live token table](https://m3.material.io/components/lists/specs) · [full token data](../../../tokens/tables/lists.json) · DSDB `TOKEN_TABLE.6c818a16475113bd`
+**Lists tokens** · 2 token sets · 179 tokens · [live token table](https://m3.material.io/components/lists/specs) · [full token data](../../../tokens/raws/lists.json) · DSDB `TOKEN_TABLE.6c818a16475113bd`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small
@@ -469,7 +469,7 @@ The [baseline](https://m3.material.io/blog/building-with-m3-expressive "Baseline
 Baseline list [tokens](../../foundations/design-tokens/overview.md "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code.") are in the **common** token set. Note: This set also includes several expressive tokens.
 
 ::: token-table lists-2
-**Lists tokens** · 1 token set · 171 tokens · [live token table](https://m3.material.io/components/lists/specs) · [full token data](../../../tokens/tables/lists-2.json) · DSDB `TOKEN_TABLE.6c818a16475113bd`
+**Lists tokens** · 1 token set · 171 tokens · [live token table](https://m3.material.io/components/lists/specs) · [full token data](../../../tokens/raws/lists-2.json) · DSDB `TOKEN_TABLE.6c818a16475113bd`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

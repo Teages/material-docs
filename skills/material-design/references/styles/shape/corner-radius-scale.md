@@ -28,7 +28,7 @@ M3 defines corner radii using a shape scale. This can be used to create both uni
 Material has shape corner tokens to define all corners, and corner-value tokens for individual corners. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table shape-corner-radius-scale
-**Shape tokens** · 1 token set · 24 tokens · [live token table](https://m3.material.io/styles/shape/corner-radius-scale) · [full token data](../../../tokens/tables/shape-corner-radius-scale.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
+**Shape tokens** · 1 token set · 24 tokens · [live token table](https://m3.material.io/styles/shape/corner-radius-scale) · [full token data](../../../tokens/raws/shape-corner-radius-scale.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

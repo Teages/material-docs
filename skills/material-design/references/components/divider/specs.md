@@ -24,7 +24,7 @@ A divider is a thin line that groups content in lists and containers.
 Browse the component elements, attributes, tokens, and their values.
 
 ::: token-table divider
-**Divider tokens** · 1 token set · 2 tokens · [live token table](https://m3.material.io/components/divider/specs) · [full token data](../../../tokens/tables/divider.json) · DSDB `TOKEN_TABLE.77f7657eb270e53d`
+**Divider tokens** · 1 token set · 2 tokens · [live token table](https://m3.material.io/components/divider/specs) · [full token data](../../../tokens/raws/divider.json) · DSDB `TOKEN_TABLE.77f7657eb270e53d`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

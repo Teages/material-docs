@@ -20,7 +20,7 @@ Side sheets are surfaces containing supplementary content or actions to support 
 Browse the component elements, attributes, tokens, and their values. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table side-sheets
-**Side sheets tokens** · 1 token set · 31 tokens · [live token table](https://m3.material.io/components/side-sheets/specs) · [full token data](../../../tokens/tables/side-sheets.json) · DSDB `TOKEN_TABLE.06c2c925cf96adca`
+**Side sheets tokens** · 1 token set · 31 tokens · [live token table](https://m3.material.io/components/side-sheets/specs) · [full token data](../../../tokens/raws/side-sheets.json) · DSDB `TOKEN_TABLE.06c2c925cf96adca`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

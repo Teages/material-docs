@@ -20,7 +20,7 @@ Checkboxes allow users to select one or more items from a set. Checkboxes can tu
 Browse the component elements, attributes, tokens, and their values.
 
 ::: token-table checkbox
-**Checkbox tokens** · 1 token set · 81 tokens · [live token table](https://m3.material.io/components/checkbox/specs) · [full token data](../../../tokens/tables/checkbox.json) · DSDB `TOKEN_TABLE.31f16b44fe03b0c0`
+**Checkbox tokens** · 1 token set · 81 tokens · [live token table](https://m3.material.io/components/checkbox/specs) · [full token data](../../../tokens/raws/checkbox.json) · DSDB `TOKEN_TABLE.31f16b44fe03b0c0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

@@ -18,7 +18,7 @@ import { parse as parseYaml, stringify as stringifyYaml } from 'yaml'
 
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---[ \t]*\r?\n?/
 const ASSET_LINK_RE = /(?:\.{1,2}\/)+assets\/images\/([^)\s"'<>]+)/g
-const TOKEN_LINK_RE = /(?:\.{1,2}\/)+tokens\/tables\/([\w.-]+\.json)/g
+const TOKEN_LINK_RE = /(?:\.{1,2}\/)+tokens\/raws\/([\w.-]+\.json)/g
 const HASHED_ASSET_RE = /^(?<stem>.+)\.(?<hash>[A-Za-z0-9_-]{8})\.(?<extension>[a-z0-9]+)$/
 const IMAGE_EXTENSIONS = new Set(['avif', 'gif', 'jpeg', 'jpg', 'png', 'svg', 'webp'])
 
@@ -72,11 +72,11 @@ export function rewriteAssetLinks(
 }
 
 /**
- * The token JSON is published under `/tokens/tables/`, so make page-relative
+ * The token JSON is published under `/tokens/raws/`, so make page-relative
  * links absolute for `llms-full.txt`, which lives at the site root.
  */
 export function rewriteTokenLinks(markdown: string, base = '/'): string {
-  return markdown.replace(TOKEN_LINK_RE, (_match, file: string) => sitePath(base, `tokens/tables/${file}`))
+  return markdown.replace(TOKEN_LINK_RE, (_match, file: string) => sitePath(base, `tokens/raws/${file}`))
 }
 
 /**

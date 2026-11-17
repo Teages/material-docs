@@ -20,7 +20,7 @@ Cards display content and actions about a single subject.
 Select a component variant below to see its elements, attributes, tokens, and their values.
 
 ::: token-table cards
-**Cards tokens** · 3 token sets · 81 tokens · [live token table](https://m3.material.io/components/cards/specs) · [full token data](../../../tokens/tables/cards.json) · DSDB `TOKEN_TABLE.100ebfb4332adab1`
+**Cards tokens** · 3 token sets · 81 tokens · [live token table](https://m3.material.io/components/cards/specs) · [full token data](../../../tokens/raws/cards.json) · DSDB `TOKEN_TABLE.100ebfb4332adab1`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

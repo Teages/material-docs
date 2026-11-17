@@ -34,7 +34,7 @@ cache/                    raw JSON, HTML snapshots, original images (not committ
 ## Notes
 
 - `get-started`, `search.html`, and the blog are not mirrored yet; links point to the live site.
-- Token-table Markdown includes the default context, alias chains, and single-dimension context differences; the full matrix is in `skills/material-design/tokens/tables/<id>.json`, indexed by `tokens/index.json` and `tokens/README.md`.
+- Token-table Markdown includes the default context, alias chains, and single-dimension context differences; the full matrix is in `skills/material-design/tokens/data/<id>.json` (cleaned) and `tokens/raws/<id>.json` (as published, used by the docs), indexed by `tokens/index.json` and `tokens/README.md`; `tokens/cleanup.json` records the dropped and renamed keys, and `tokens/legacy-map.json` maps baseline (pre-expressive) tokens to their expressive replacements.
 - Front-end changes to the site may break route-manifest extraction; `discover` will fail with a clear error.
 - Every built page also ships as raw Markdown (`/components/buttons/overview.md`), next to `llms.txt` and `llms-full.txt`. `vitepress-plugin-llms` generates them; `.vitepress/llms.ts` serves the source files in dev and rewrites image and token links to their build URLs.
 - `tokens/` is outside VitePress's `srcDir`; `.vitepress/tokens.ts` serves it at `/tokens/*` in dev and copies it into `dist/` at build time.

@@ -75,7 +75,7 @@ Docked layout in the divided style
 Use the table's menu to select a token set. The **search bar** set only contains tokens for the unfocused search bar. The **search view** set contains all other tokens when interacting with search, including all styles and layouts. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table search
-**Search tokens** · 2 token sets · 85 tokens · [live token table](https://m3.material.io/components/search/specs) · [full token data](../../../tokens/tables/search.json) · DSDB `TOKEN_TABLE.07341534518f78d0`
+**Search tokens** · 2 token sets · 85 tokens · [live token table](https://m3.material.io/components/search/specs) · [full token data](../../../tokens/raws/search.json) · DSDB `TOKEN_TABLE.07341534518f78d0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

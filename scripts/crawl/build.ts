@@ -1,4 +1,4 @@
-import type { TokenIndex, TokenIndexEntry, TokenTableData } from './tokens.ts'
+import type { TokenCleanupRecord, TokenIndex, TokenIndexEntry, TokenTableData } from './tokens.ts'
 import type {
   BuildContext,
   CarbonManifest,
@@ -18,6 +18,7 @@ import { collectMedia, fetchPage, pageDescription, pageSourceUrl, pageTitle, vis
 import { discover, routeTabs } from './discover.ts'
 import { isTokenTableChunk, tokenTableKey } from './dsdb.ts'
 import { fileExists, mapLimit, writeIfChanged } from './http.ts'
+import { buildLegacyMap, legacyMapSummary, serializeLegacyMap } from './legacy.ts'
 import { createHtmlProcessor } from './markdown/html.ts'
 import { buildLinkMap, buildSiteUrlMap, createHrefRewriter } from './markdown/links.ts'
 import { pageToMarkdown, pageToRawHtml } from './markdown/page.ts'
@@ -25,7 +26,14 @@ import { escapeLinkText, escapeMarkdownText, markdownLink } from './markdown/uti
 import { downloadMedia, mediaInventory, mediaSummary } from './media.ts'
 import { findEscapingLinks } from './skill-links.ts'
 import { normalizeText } from './text.ts'
-import { serializeTokenTable, TOKEN_INDEX_SCHEMA, tokenIndexEntry, tokenTableId, tokenTableSlug } from './tokens.ts'
+import {
+  serializeTokenCleanup,
+  serializeTokenTable,
+  TOKEN_INDEX_SCHEMA,
+  tokenIndexEntry,
+  tokenTableId,
+  tokenTableSlug,
+} from './tokens.ts'
 
 export interface RunOptions {
   only: string[]
@@ -243,18 +251,35 @@ export async function build(options: BuildOptions): Promise<OutputManifest> {
   }
 
   const tokenTables = context.tokenTables ?? new Map()
+  const tokenRawTables = context.tokenRawTables ?? new Map()
   if (!options.dryRun) {
     let tokenChanged = 0
-    for (const [id, data] of tokenTables) {
+    const cleanedTables = [...tokenTables].filter(([, data]) => data.sets.length > 0)
+    for (const [id, data] of cleanedTables) {
       if (await writeIfChanged(path.join(PATHS.tokenData, `${id}.json`), serializeTokenTable(data))) {
         tokenChanged++
       }
     }
-    options.onLog?.(`token tables: ${tokenTables.size} (${tokenChanged} changed)`)
+    for (const [id, data] of tokenRawTables) {
+      if (await writeIfChanged(path.join(PATHS.tokenRaw, `${id}.json`), serializeTokenTable(data))) {
+        tokenChanged++
+      }
+    }
+    const emptyTables = tokenTables.size - cleanedTables.length
+    await writeIfChanged(PATHS.tokenCleanup, await collectTokenCleanup(tokenTables))
+    const legacyMap = buildLegacyMap([
+      ...tokenRawTables.values(),
+    ])
+    await writeIfChanged(PATHS.tokenLegacyMap, serializeLegacyMap(legacyMap))
+    options.onLog?.(`legacy map: ${legacyMapSummary(legacyMap)}`)
+    options.onLog?.(`token tables: ${cleanedTables.length} cleaned, ${tokenRawTables.size} raw${emptyTables > 0
+      ? ` (${emptyTables} empty, not written)`
+      : ''} (${tokenChanged} changed)`)
     if (fullRun && options.prune) {
-      await removeUnknown(PATHS.tokenData, new Set([
-        ...tokenTables.keys(),
-      ].map(id => path.join(PATHS.tokenData, `${id}.json`))))
+      await removeUnknown(PATHS.tokenData, new Set(cleanedTables.map(([id]) => path.join(PATHS.tokenData, `${id}.json`))))
+      await removeUnknown(PATHS.tokenRaw, new Set([
+        ...tokenRawTables.keys(),
+      ].map(id => path.join(PATHS.tokenRaw, `${id}.json`))))
     }
     const tokenIndex = await collectTokenIndex(context.tokenTablePages ?? new Map())
     if (await writeIfChanged(PATHS.tokenIndex, `${JSON.stringify(tokenIndex, null, 2)}\n`)) {
@@ -311,6 +336,11 @@ export async function build(options: BuildOptions): Promise<OutputManifest> {
     dataModuleVersion: manifest.dataModuleVersion,
     pages: outputPages,
   }
+}
+
+interface TokenCleanupEntry extends TokenCleanupRecord {
+  id: string
+  source: string
 }
 
 interface CreateContextOptions {
@@ -384,6 +414,7 @@ function createBuildContext(options: CreateContextOptions): BuildContext {
     warnings,
     brokenLinks,
     tokenTables: new Map(),
+    tokenRawTables: new Map(),
     tokenTablePages: new Map(),
     tokenTableIds: options.tokenTableIds,
     rewriteHref: (href, currentFile) => rewriter(currentFile)(href),
@@ -756,6 +787,34 @@ async function collectTokenIndex(pagesById: Map<string, Set<string>>): Promise<T
   return { schema: TOKEN_INDEX_SCHEMA, tables }
 }
 
+/**
+ * Records the keys the cleanup pass dropped or renamed, keeping entries from
+ * previous (including `--only`) builds.
+ */
+async function collectTokenCleanup(tables: Map<string, TokenTableData>): Promise<string> {
+  const previous = await readJsonFile<{ tables?: TokenCleanupEntry[] }>(PATHS.tokenCleanup)
+  const records = new Map<string, { id: string, source: string, cleanup: TokenCleanupRecord }>()
+  for (const entry of previous?.tables ?? []) {
+    records.set(entry.id, {
+      id: entry.id,
+      source: entry.source,
+      cleanup: {
+        droppedSets: entry.droppedSets ?? [],
+        droppedTokens: entry.droppedTokens ?? [],
+        renamed: entry.renamed ?? {},
+      },
+    })
+  }
+  for (const data of tables.values()) {
+    if (data.cleanup) {
+      records.set(data.id, { id: data.id, source: data.source, cleanup: data.cleanup })
+    }
+  }
+  return serializeTokenCleanup([
+    ...records.values(),
+  ])
+}
+
 function renderTokenReadme(index: TokenIndex): string {
   const totalTokens = index.tables.reduce((sum, table) => sum + table.tokens, 0)
   const lines: string[] = [
@@ -763,8 +822,13 @@ function renderTokenReadme(index: TokenIndex): string {
     '',
     'Normalized design-token tables from m3.material.io, one JSON file per table.',
     '',
-    '- `tables/<id>.json` — full context matrix. One token per line, so `rg` works.',
+    '- `data/<id>.json` — cleaned table: deprecated keys removed, upstream typos fixed. One token per line, so `rg` works.',
+    '- `raws/<id>.json` — the same table as published upstream, including deprecated keys. The docs render these.',
+    '- `cleanup.json` — keys dropped or renamed by the cleanup pass, with the successors upstream named.',
+    '- `legacy-map.json` — baseline (pre-expressive) tokens mapped to their expressive replacements.',
     '- `index.json` — machine-readable index of tables, pages, and token counts.',
+    '',
+    'Tables whose sets are all deprecated or baseline are omitted from `data/` (they stay in `raws/`), so this index only lists tables with tokens.',
     '',
     'The Markdown tables in `../references/` show the default context plus values that change when a single context differs. Use these files for the full matrix.',
     '',
@@ -778,7 +842,7 @@ function renderTokenReadme(index: TokenIndex): string {
       ? relativeFromTokens(table.pages[0])
       : ''
     const title = table.title.replaceAll('|', '\\|')
-    lines.push(`| ${markdownLink(title, `tables/${table.id}.json`)} | ${table.tokens} | ${table.contexts} | ${page
+    lines.push(`| ${markdownLink(title, `data/${table.id}.json`)} | ${table.tokens} | ${table.contexts} | ${page
       ? markdownLink('page', page)
       : '—'} | ${markdownLink('source', table.source)} |`)
   }

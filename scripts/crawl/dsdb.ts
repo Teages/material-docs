@@ -6,19 +6,22 @@ import { fetchJsonCached, readIfExists } from './http.ts'
 import { tokenTableMarkdown } from './markdown/tokens.ts'
 import { escapeLinkText, escapeMarkdownText, escapeTableCell } from './markdown/util.ts'
 import { normalizeText } from './text.ts'
-import { normalizeTokenTable, tokenTableOptions, tokenTableSlug, typeLabel } from './tokens.ts'
+import { cleanTokenTable, normalizeTokenTable, tokenTableOptions, tokenTableSlug, typeLabel } from './tokens.ts'
 
 export interface ResourceResult {
   markdown: string
   html: string
   warning?: string
+  /** Cleaned table, written to `tokens/data/`. */
   tokenTable?: TokenTableData
+  /** Table as published upstream, written to `tokens/raws/` and used for the docs. */
+  tokenRawTable?: TokenTableData
 }
 
 /** Raw token modules are 5–20 MB each; keep only the most recently used ones parsed. */
 const SYSTEM_CACHE_SIZE = 2
 const systemCache = new Map<string, Promise<DsdbSystem>>()
-const tokenTableCache = new Map<string, TokenTableData>()
+const tokenTableCache = new Map<string, { raw: TokenTableData, cleaned: TokenTableData }>()
 
 export function resourceKey(chunk: CarbonChunk): string | null {
   const name = chunk.resourceName?.trim()
@@ -109,12 +112,16 @@ async function renderTokenTable(
     dataKey: key,
     source: context.sourceUrl,
   })
-  let data = tokenTableCache.get(id)
-  if (!data) {
+  let entry = tokenTableCache.get(id)
+  if (!entry) {
     try {
       const system = await loadTokenSystem(key, context)
-      data = normalizeTokenTable(system, options)
-      tokenTableCache.set(id, data)
+      const raw = normalizeTokenTable(system, options)
+      entry = {
+        raw,
+        cleaned: cleanTokenTable(raw),
+      }
+      tokenTableCache.set(id, entry)
     }
     catch (error) {
       const placeholder = tokenPlaceholder(chunk, context.sourceUrl, type === 'TOKEN_TABLE'
@@ -126,22 +133,23 @@ async function renderTokenTable(
       }
     }
   }
-  const markdown = tokenTableMarkdown(data, {
-    dataLink: tokenDataLink(data, context.currentFile),
+  const markdown = tokenTableMarkdown(entry.raw, {
+    dataLink: tokenDataLink(entry.raw, context.currentFile),
   })
   return {
     markdown,
-    html: tokenTableHtml(data),
-    tokenTable: data,
+    html: tokenTableHtml(entry.raw),
+    tokenTable: entry.cleaned,
+    tokenRawTable: entry.raw,
   }
 }
 
-/** Relative link from the page to `tokens/tables/<id>.json`. */
+/** Relative link from the page to `tokens/raws/<id>.json`, the table the docs render. */
 function tokenDataLink(data: TokenTableData, currentFile?: string): string | undefined {
   if (!currentFile) {
     return undefined
   }
-  const target = path.join(PATHS.tokenData, `${data.id}.json`)
+  const target = path.join(PATHS.tokenRaw, `${data.id}.json`)
   return path.relative(path.dirname(currentFile), target).split(path.sep).join('/')
 }
 

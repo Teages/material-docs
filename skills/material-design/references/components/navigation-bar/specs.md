@@ -53,7 +53,7 @@ In compact windows, navigation bars use vertical items. In medium windows, navig
 Use the table's menu to switch between token sets for the navigation bar and the nav items. [](#3425f33a-0b11-492a-ae5a-40d63f939384)[Learn about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table navigation-bar
-**Navigation bar tokens** · 3 token sets · 33 tokens · [live token table](https://m3.material.io/components/navigation-bar/specs) · [full token data](../../../tokens/tables/navigation-bar.json) · DSDB `TOKEN_TABLE.52865380210a9b69`
+**Navigation bar tokens** · 3 token sets · 33 tokens · [live token table](https://m3.material.io/components/navigation-bar/specs) · [full token data](../../../tokens/raws/navigation-bar.json) · DSDB `TOKEN_TABLE.52865380210a9b69`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
@@ -198,7 +198,7 @@ Navigation bar width and margins for compact and medium windows.<br>
 These tokens are for the baseline navigation bar.
 
 ::: token-table navigation-bar-2
-**Navigation bar tokens** · 4 token sets · 85 tokens · [live token table](https://m3.material.io/components/navigation-bar/specs) · [full token data](../../../tokens/tables/navigation-bar-2.json) · DSDB `TOKEN_TABLE.52865380210a9b69`
+**Navigation bar tokens** · 4 token sets · 85 tokens · [live token table](https://m3.material.io/components/navigation-bar/specs) · [full token data](../../../tokens/raws/navigation-bar-2.json) · DSDB `TOKEN_TABLE.52865380210a9b69`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

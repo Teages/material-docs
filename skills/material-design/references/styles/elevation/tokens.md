@@ -20,7 +20,7 @@ Elevation is the distance between two surfaces on the z-axis
 Elevation levels can be implemented with tokens. Surface tint color is deprecated. Use elevation level tokens (0–5) instead. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table elevation
-**Elevation tokens** · 1 token set · 7 tokens · [live token table](https://m3.material.io/styles/elevation/tokens) · [full token data](../../../tokens/tables/elevation.json) · DSDB `ELEVATION.20543ce18892f7d9`
+**Elevation tokens** · 1 token set · 7 tokens · [live token table](https://m3.material.io/styles/elevation/tokens) · [full token data](../../../tokens/raws/elevation.json) · DSDB `ELEVATION.20543ce18892f7d9`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small

@@ -52,7 +52,7 @@ Configurations for both variants of button groups:
 Standard and connected button group tokens are organized by size. Select the variant and size from the token set menu. Go to the [button](../buttons/specs.md) and [icon button](../icon-buttons/specs.md) pages to view their tokens. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table button-groups
-**Button groups tokens** · 10 token sets · 55 tokens · [live token table](https://m3.material.io/components/button-groups/specs) · [full token data](../../../tokens/tables/button-groups.json) · DSDB `TOKEN_TABLE.082d7fd6e058b011`
+**Button groups tokens** · 10 token sets · 55 tokens · [live token table](https://m3.material.io/components/button-groups/specs) · [full token data](../../../tokens/raws/button-groups.json) · DSDB `TOKEN_TABLE.082d7fd6e058b011`
 
 - Default context: none
 - Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small

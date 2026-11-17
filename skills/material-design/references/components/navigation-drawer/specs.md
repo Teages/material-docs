@@ -36,7 +36,7 @@ The navigation drawer has one token set. [Learn about design tokens](../../found
 <a id="6207b00f-a259-41d2-8146-b6efc6380976"></a>
 
 ::: token-table navigation-drawer
-**Navigation drawer tokens** · 1 token set · 67 tokens · [live token table](https://m3.material.io/components/navigation-drawer/specs) · [full token data](../../../tokens/tables/navigation-drawer.json) · DSDB `TOKEN_TABLE.376969f91547be8e`
+**Navigation drawer tokens** · 1 token set · 67 tokens · [live token table](https://m3.material.io/components/navigation-drawer/specs) · [full token data](../../../tokens/raws/navigation-drawer.json) · DSDB `TOKEN_TABLE.376969f91547be8e`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

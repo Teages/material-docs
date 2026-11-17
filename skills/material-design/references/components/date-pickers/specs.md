@@ -20,7 +20,7 @@ Date pickers let people select a date, or a range of dates. Date pickers can dis
 Select a component variant below to see its elements, attributes, [tokens](../../foundations/design-tokens/overview.md "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code."), and their values.
 
 ::: token-table date-pickers
-**Date pickers tokens** · 3 token sets · 229 tokens · [live token table](https://m3.material.io/components/date-pickers/specs) · [full token data](../../../tokens/tables/date-pickers.json) · DSDB `TOKEN_TABLE.01c5310367774eb8`
+**Date pickers tokens** · 3 token sets · 229 tokens · [live token table](https://m3.material.io/components/date-pickers/specs) · [full token data](../../../tokens/raws/date-pickers.json) · DSDB `TOKEN_TABLE.01c5310367774eb8`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

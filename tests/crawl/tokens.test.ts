@@ -1,11 +1,15 @@
-import type { DsdbSystem, TokenData, TokenTableData, TokenTableOptions } from '../../scripts/crawl/tokens.ts'
+import type { DsdbSystem, TokenData, TokenSetData, TokenTableData, TokenTableOptions } from '../../scripts/crawl/tokens.ts'
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
+import { buildLegacyMap } from '../../scripts/crawl/legacy.ts'
 import {
+  cleanTokenSets,
+  cleanTokenTable,
   formatResolvedValue,
   normalizeTokenTable,
   referenceChain,
   serializeTokenTable,
+  successorNames,
   tokenTableId,
   tokenTableOptions,
   tokenTableSlug,
@@ -346,6 +350,215 @@ describe('resolved value formatting', () => {
   })
 })
 
+function tableToken(name: string, deprecated?: string): TokenData {
+  return {
+    name,
+    label: name,
+    type: 'COLOR',
+    ...(deprecated
+      ? { deprecated }
+      : {}),
+    values: [
+      { refs: [], text: '#000000', resolved: true },
+    ],
+    byContext: [0],
+  }
+}
+
+describe('legacy map', () => {
+  const table = (sets: TokenSetData[]): TokenTableData => ({
+    schema: 2,
+    id: 'navigation-bar-2',
+    title: 'Navigation bar',
+    moduleType: 'TOKEN_TABLE',
+    resourceName: 'designSystems/x/components/y',
+    source: 'https://m3.material.io/components/navigation-bar/specs',
+    dataKey: 'TOKEN_TABLE.y',
+    contextGroups: [],
+    contexts: [
+      { key: '', label: 'Default', tags: {} },
+    ],
+    sets,
+    unmatchedSets: [],
+    unmatchedContexts: [],
+    stats: { tokens: 0, unresolved: 0 },
+  })
+
+  it('pairs baseline tokens with the expressive sets named in the description', () => {
+    const map = buildLegacyMap([
+      table([
+        {
+          name: 'md.comp.navigation-bar',
+          label: 'Navigation bar (baseline)',
+          description: 'For baseline navigation bar. For expressive, use `md.comp.nav-bar` instead.',
+          groups: [
+            {
+              label: 'Enabled',
+              tokens: [
+                tableToken('md.comp.navigation-bar.container.color'),
+                tableToken('md.comp.navigation-bar.active.hover.state-layer.color'),
+                tableToken('md.comp.navigation-bar.focus.indicator.color'),
+              ],
+            },
+          ],
+        },
+        {
+          name: 'md.comp.nav-bar',
+          label: 'Nav bar - Common',
+          groups: [
+            {
+              label: 'Enabled',
+              tokens: [
+                tableToken('md.comp.nav-bar.container.color'),
+                tableToken('md.comp.nav-bar.item.active.hovered.state-layer.color'),
+              ],
+            },
+          ],
+        },
+      ]),
+    ])
+    expect(map.pairs).toHaveLength(1)
+    expect(map.pairs[0]!.successors).toEqual(['md.comp.nav-bar'])
+    expect(map.pairs[0]!.tokens.map(token => [
+      token.name.split('.').slice(3).join('.'),
+      token.status,
+      token.successor,
+    ])).toEqual([
+      ['container.color', 'same-value', 'md.comp.nav-bar.container.color'],
+      ['active.hover.state-layer.color', 'same-value', 'md.comp.nav-bar.item.active.hovered.state-layer.color'],
+      ['focus.indicator.color', 'no-counterpart', null],
+    ])
+  })
+
+  it('drops baseline sets during cleanup and keeps the expressive ones', () => {
+    const { sets, cleanup } = cleanTokenSets([
+      {
+        name: 'md.comp.navigation-bar',
+        label: 'Navigation bar (baseline)',
+        description: 'For baseline navigation bar. For expressive, use `md.comp.nav-bar` instead.',
+        groups: [
+          {
+            label: 'Enabled',
+            tokens: [
+              tableToken('md.comp.navigation-bar.container.color'),
+            ],
+          },
+        ],
+      },
+      {
+        name: 'md.comp.nav-bar',
+        label: 'Nav bar - Common',
+        groups: [
+          {
+            label: 'Enabled',
+            tokens: [
+              tableToken('md.comp.nav-bar.container.color'),
+            ],
+          },
+        ],
+      },
+    ])
+    expect(sets.map(set => set.name)).toEqual(['md.comp.nav-bar'])
+    expect(cleanup.droppedSets).toEqual([
+      {
+        name: 'md.comp.navigation-bar',
+        tokens: 1,
+        successors: ['md.comp.nav-bar'],
+        reason: 'For baseline navigation bar. For expressive, use `md.comp.nav-bar` instead.',
+      },
+    ])
+  })
+})
+
+describe('key cleanup', () => {
+  it('drops deprecated tokens and the groups they leave empty', () => {
+    const { sets, cleanup } = cleanTokenSets([
+      {
+        name: 'md.comp.button',
+        label: 'Button',
+        groups: [
+          {
+            label: 'Enabled',
+            tokens: [
+              tableToken('md.comp.button.container.color'),
+              tableToken('md.comp.button.container.size', 'Use width and height tokens'),
+            ],
+          },
+          {
+            label: 'Only deprecated',
+            tokens: [
+              tableToken('md.comp.button.old.one', 'Token is deprecated.'),
+            ],
+          },
+        ],
+      },
+    ])
+    expect(sets[0]!.groups).toHaveLength(1)
+    expect(sets[0]!.groups[0]!.tokens.map(entry => entry.name)).toEqual(['md.comp.button.container.color'])
+    expect(cleanup.droppedTokens).toEqual([
+      { name: 'md.comp.button.container.size', successors: [], reason: 'Use width and height tokens' },
+      { name: 'md.comp.button.old.one', successors: [], reason: 'Token is deprecated.' },
+    ])
+  })
+
+  it('drops fully deprecated sets and records their successors', () => {
+    const { sets, cleanup } = cleanTokenSets([
+      {
+        name: 'md.comp.elevated-button',
+        label: '[Deprecated] Button - Elevated',
+        groups: [
+          {
+            label: 'Enabled',
+            tokens: [
+              tableToken('md.comp.elevated-button.container.color', 'This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead.'),
+            ],
+          },
+        ],
+      },
+    ])
+    expect(sets).toEqual([])
+    expect(cleanup.droppedSets).toEqual([
+      {
+        name: 'md.comp.elevated-button',
+        tokens: 1,
+        successors: ['md.comp.button', 'md.comp.button.elevated'],
+      },
+    ])
+  })
+
+  it('merges keys renamed onto an existing name and reports the loser', () => {
+    const { sets, cleanup } = cleanTokenSets([
+      {
+        name: 'md.comp.icon-button.outlined',
+        label: 'Icon button - Outlined',
+        groups: [
+          {
+            label: 'Enabled',
+            tokens: [
+              tableToken('md.comp.icon-button.outlined.icon.color'),
+              tableToken('md.outlined-icon-button.icon.color'),
+            ],
+          },
+        ],
+      },
+    ])
+    expect(sets[0]!.groups[0]!.tokens.map(entry => entry.name)).toEqual(['md.comp.icon-button.outlined.icon.color'])
+    expect(cleanup.droppedTokens).toEqual([
+      {
+        name: 'md.outlined-icon-button.icon.color',
+        successors: ['md.comp.icon-button.outlined.icon.color'],
+      },
+    ])
+  })
+
+  it('fixes upstream typos in deprecation messages', () => {
+    expect(successorNames('Use the corresponding token from the md.com.progress-indicator set instead.'))
+      .toEqual(['md.comp.progress-indicator'])
+    expect(successorNames('Use the \'md.comp.app-bar\' and \'md.comp.app-bar.small\' tokens instead.'))
+      .toEqual(['md.comp.app-bar', 'md.comp.app-bar.small'])
+  })
+})
+
 describe('token table ids', () => {
   it('builds readable ids from the page url and the table position', () => {
     const slug = tokenTableSlug('https://m3.material.io/components/navigation-bar/specs')
@@ -374,6 +587,15 @@ describe('token table ids', () => {
       ...options,
       contextTags: ['Dark'],
     }).id).toBe('buttons')
+  })
+
+  it('cleans a normalized table without touching the raw one', () => {
+    const raw = buttons()
+    const cleaned = cleanTokenTable(raw)
+    expect(raw.cleanup).toBeUndefined()
+    expect(cleaned.cleanup).toEqual({ droppedSets: [], droppedTokens: [], renamed: {} })
+    expect(cleaned.sets).toEqual(raw.sets)
+    expect(cleaned.stats).toEqual(raw.stats)
   })
 
   it('serializes one token per line and round-trips', () => {

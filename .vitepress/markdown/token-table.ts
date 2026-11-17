@@ -11,7 +11,7 @@ const ID_PATTERN = /^[\w-]+$/
  *
  * The body stays plain Markdown (summary list + GFM relationship tables) so the
  * `.md` source is readable on its own; the container wraps it in `<TokenTable>`,
- * which renders the interactive viewer from `skills/material-design/tokens/tables/<id>.json` and
+ * which renders the interactive viewer from `skills/material-design/tokens/raws/<id>.json` and
  * keeps the Markdown body as the no-JS / machine-readable fallback.
  */
 export function tokenTablePlugin(md: MarkdownIt): void {

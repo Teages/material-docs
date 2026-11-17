@@ -61,7 +61,7 @@ Sliders let users make selections from a range of values. There are four configu
 Slider tokens are organized into a common token set, and token sets for each size. Switch token sets from the table’s menu. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table sliders
-**Sliders tokens** · 6 token sets · 127 tokens · [live token table](https://m3.material.io/components/sliders/specs) · [full token data](../../../tokens/tables/sliders.json) · DSDB `TOKEN_TABLE.0045edb815f2325e`
+**Sliders tokens** · 6 token sets · 127 tokens · [live token table](https://m3.material.io/components/sliders/specs) · [full token data](../../../tokens/raws/sliders.json) · DSDB `TOKEN_TABLE.0045edb815f2325e`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

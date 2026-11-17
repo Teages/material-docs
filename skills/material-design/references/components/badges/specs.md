@@ -42,7 +42,7 @@ Navigation rail
 Browse the component elements, attributes, tokens, and their values.
 
 ::: token-table badges
-**Badges tokens** · 1 token set · 13 tokens · [live token table](https://m3.material.io/components/badges/specs) · [full token data](../../../tokens/tables/badges.json) · DSDB `TOKEN_TABLE.59a1b3a9a90ca8b3`
+**Badges tokens** · 1 token set · 13 tokens · [live token table](https://m3.material.io/components/badges/specs) · [full token data](../../../tokens/raws/badges.json) · DSDB `TOKEN_TABLE.59a1b3a9a90ca8b3`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

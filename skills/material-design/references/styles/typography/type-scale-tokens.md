@@ -38,7 +38,7 @@ Each of the 30 styles has a single [token](../../foundations/design-tokens/overv
 ### Baseline type style tokens
 
 ::: token-table typography-type-scale
-**Typography tokens** · 1 token set · 228 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/tables/typography-type-scale.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
+**Typography tokens** · 1 token set · 228 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
 - Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
@@ -289,7 +289,7 @@ The M3 type scale has 15 emphasized type styles. Use both baseline and emphasize
 ### Emphasized type style tokens
 
 ::: token-table typography-type-scale-2
-**Typography tokens** · 1 token set · 225 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/tables/typography-type-scale-2.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
+**Typography tokens** · 1 token set · 225 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale-2.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
 - Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
@@ -579,7 +579,7 @@ Roboto can be replaced with another font, like Roboto Flex
 ### Brand and plain typeface tokens
 
 ::: token-table typography-type-scale-3
-**Typography tokens** · 1 token set · 28 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/tables/typography-type-scale-3.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
+**Typography tokens** · 1 token set · 28 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale-3.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
 - Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
@@ -652,7 +652,7 @@ To view the language height tokens:
 - Change the language height context at the top of the token module
 
 ::: token-table typography-type-scale-4
-**Typography tokens** · 1 token set · 28 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/tables/typography-type-scale-4.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
+**Typography tokens** · 1 token set · 28 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale-4.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS weight setting: Default · Language height: Small
 - Not configurable here (group default used): Theme: Light · Motion scheme: Standard · iOS dark theme elevation: None

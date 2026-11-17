@@ -27,7 +27,7 @@ Snackbars provide brief messages about app processes at the bottom of the screen
 Browse the component elements, attributes, tokens, and their values. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table snackbar
-**Snackbar tokens** · 1 token set · 40 tokens · [live token table](https://m3.material.io/components/snackbar/specs) · [full token data](../../../tokens/tables/snackbar.json) · DSDB `TOKEN_TABLE.346ae12a744b45dd`
+**Snackbar tokens** · 1 token set · 40 tokens · [live token table](https://m3.material.io/components/snackbar/specs) · [full token data](../../../tokens/raws/snackbar.json) · DSDB `TOKEN_TABLE.346ae12a744b45dd`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

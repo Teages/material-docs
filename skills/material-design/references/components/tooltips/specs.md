@@ -20,7 +20,7 @@ Tooltips display brief labels or messages. Tooltips are informative, specific, a
 Select a component variant below to see its attributes, tokens, and values.
 
 ::: token-table tooltips
-**Tooltips tokens** · 2 token sets · 44 tokens · [live token table](https://m3.material.io/components/tooltips/specs) · [full token data](../../../tokens/tables/tooltips.json) · DSDB `TOKEN_TABLE.37697297db0555a6`
+**Tooltips tokens** · 2 token sets · 44 tokens · [live token table](https://m3.material.io/components/tooltips/specs) · [full token data](../../../tokens/raws/tooltips.json) · DSDB `TOKEN_TABLE.37697297db0555a6`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
 - Not configurable here (group default used): Motion scheme: Standard · Language height: Small

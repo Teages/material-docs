@@ -21,6 +21,7 @@ const data = normalizeTokenTable(system, tokenTableOptions({
     'Light',
   ],
 }, {
+  id: 'buttons',
   moduleType: 'TOKEN_TABLE',
   resourceName: 'designSystems/20543ce18892f7d9/components/1c4257f8804f9478',
   dataKey: 'TOKEN_TABLE.1c4257f8804f9478',
@@ -71,8 +72,8 @@ describe('token table markdown', () => {
   })
 
   it('links to the full token JSON when a path is provided', () => {
-    const output = tokenTableMarkdown(data, { dataLink: '../../../tokens/tables/example.json' })
-    expect(output).toContain('[full token data](../../../tokens/tables/example.json)')
+    const output = tokenTableMarkdown(data, { dataLink: '../../../tokens/raws/example.json' })
+    expect(output).toContain('[full token data](../../../tokens/raws/example.json)')
   })
 
   it('states the default context and the compared contexts', () => {
@@ -97,6 +98,7 @@ describe('token table markdown', () => {
       tokenSets: ['Button - Color - Filled'],
       contextTags: ['iOS', '3P', 'Light'],
     }, {
+      id: data.id,
       moduleType: 'TOKEN_TABLE',
       resourceName: data.resourceName,
       dataKey: data.dataKey,

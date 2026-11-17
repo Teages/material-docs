@@ -24,7 +24,7 @@ In the expressive update, components and motion now use the [motion physics syst
 Motion easing and duration can be implemented using easing and duration tokens. [Learn more about design tokens](../../../foundations/design-tokens/overview.md)
 
 ::: token-table motion-easing-and-duration-tokens-specs
-**Motion tokens** · 1 token set · 45 tokens · [live token table](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs) · [full token data](../../../../tokens/tables/motion-easing-and-duration-tokens-specs.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
+**Motion tokens** · 1 token set · 45 tokens · [live token table](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs) · [full token data](../../../../tokens/raws/motion-easing-and-duration-tokens-specs.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: Platform: Android · Motion scheme: Standard
 - Not configurable here (group default used): Theme: Light · Audience: 1P Baseline · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
