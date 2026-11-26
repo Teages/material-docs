@@ -1,6 +1,6 @@
 ---
 name: material-implementation
-description: Pinned reference implementation source for Material 3 and M3 Expressive — the AndroidX Material3 Compose library and androidx.graphics.shapes, vendored as readable Kotlin. Use when you need the code behind a Material component or token: exact values of a component token, how enabled/hovered/focused/pressed/disabled states compose, shape construction, elevation and motion schemes, or a concrete reference while implementing Material in another framework.
+description: Pinned reference implementation source for Material 3 and M3 Expressive — the AndroidX Material3 Compose library and androidx.graphics.shapes, vendored as readable Kotlin. Use when you need the code behind a Material component or token, the exact value of a component token, how enabled/hovered/focused/pressed/disabled states compose, shape construction, elevation and motion schemes, or a concrete reference while implementing Material in another framework.
 license: Apache-2.0
 ---
 
