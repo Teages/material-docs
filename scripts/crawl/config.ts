@@ -12,7 +12,7 @@ const IMPLEMENTATION = path.join(ROOT, 'skills', 'material-implementation')
 /**
  * The AndroidX snapshot the `material-implementation` skill vendors. Bump `ref`
  * by running `pnpm crawl source --ref=<sha>` and committing the result: the
- * generated Markdown, `meta/source.json`, and the vendored tree move together.
+ * generated Markdown, `snapshot.json`, and the vendored tree move together.
  */
 export const UPSTREAM_SOURCE = {
   repository: 'androidx/androidx',
@@ -59,7 +59,7 @@ export const PATHS = {
   sourceTree: path.join(IMPLEMENTATION, 'source'),
   sourceIndex: path.join(IMPLEMENTATION, 'INDEX.md'),
   sourceCache: path.join(ROOT, 'cache', 'source'),
-  sourceManifest: path.join(ROOT, 'meta', 'source.json'),
+  sourceManifest: path.join(IMPLEMENTATION, 'snapshot.json'),
   pageManifest: path.join(ROOT, 'meta', 'pages.json'),
 }
 

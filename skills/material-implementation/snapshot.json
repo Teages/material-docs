@@ -3,6 +3,7 @@
     "repository": "androidx/androidx",
     "url": "https://github.com/androidx/androidx",
     "ref": "fee45fa42fcd938da8c54fc9252e6a5af6709746",
+    "commitUrl": "https://github.com/androidx/androidx/commit/fee45fa42fcd938da8c54fc9252e6a5af6709746",
     "commitDate": "2026-10-28T04:35:00Z",
     "license": "Apache-2.0",
     "licenses": [
@@ -16,12 +17,14 @@
       {
         "dest": "androidx-material3",
         "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3",
+        "url": "https://github.com/androidx/androidx/tree/fee45fa42fcd938da8c54fc9252e6a5af6709746/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3",
         "files": 249,
         "bytes": 4676737
       },
       {
         "dest": "androidx-graphics-shapes",
         "path": "graphics/graphics-shapes/src/commonMain/kotlin/androidx/graphics/shapes",
+        "url": "https://github.com/androidx/androidx/tree/fee45fa42fcd938da8c54fc9252e6a5af6709746/graphics/graphics-shapes/src/commonMain/kotlin/androidx/graphics/shapes",
         "files": 16,
         "bytes": 182850
       }

@@ -14,7 +14,7 @@ let manifest: SourceManifest
 let files: string[]
 
 beforeAll(async () => {
-  manifest = JSON.parse(await readFile(path.join(root, 'meta', 'source.json'), 'utf8')) as SourceManifest
+  manifest = JSON.parse(await readFile(path.join(root, 'skills', 'material-implementation', 'snapshot.json'), 'utf8')) as SourceManifest
   files = manifest.files.map(file => file.path)
 })
 
@@ -38,6 +38,10 @@ describe('material-implementation snapshot', () => {
     expect(manifest.upstream.repository).toBe('androidx/androidx')
     expect(manifest.upstream.ref).toMatch(/^[0-9a-f]{40}$/)
     expect(manifest.upstream.commitDate).toMatch(/^\d{4}-\d{2}-\d{2}T/)
+    expect(manifest.upstream.commitUrl).toBe(`https://github.com/androidx/androidx/commit/${manifest.upstream.ref}`)
+    for (const tree of manifest.upstream.trees) {
+      expect(tree.url).toBe(`https://github.com/androidx/androidx/tree/${manifest.upstream.ref}/${tree.path}`)
+    }
     expect(manifest.upstream.licenses.map(entry => entry.path)).toContain('LICENSE.txt')
     expect(manifest.upstream.trees.length).toBeGreaterThan(0)
   })
@@ -67,6 +71,15 @@ describe('material-implementation snapshot', () => {
     }
   })
 
+  it('states the pinned commit in the skill itself, so an installed copy can be traced', async () => {
+    const index = await readFile(path.join(root, 'skills', 'material-implementation', 'INDEX.md'), 'utf8')
+    expect(index).toContain(manifest.upstream.commitUrl)
+    expect(index).toContain('snapshot.json')
+    const skill = await readFile(path.join(root, 'skills', 'material-implementation', 'SKILL.md'), 'utf8')
+    expect(skill).toContain('snapshot.json')
+    expect(skill).not.toContain('meta/source.json')
+  })
+
   it('indexes every mapped page', async () => {
     const pages = JSON.parse(await readFile(path.join(root, 'meta', 'pages.json'), 'utf8')) as { pages: Array<{ slug: string, title: string }> }
     const markdown = await readFile(path.join(root, 'skills', 'material-implementation', 'INDEX.md'), 'utf8')
@@ -83,6 +96,7 @@ describe('renderIndex', () => {
       repository: 'androidx/androidx',
       url: 'https://github.com/androidx/androidx',
       ref: 'f'.repeat(40),
+      commitUrl: `https://github.com/androidx/androidx/commit/${'f'.repeat(40)}`,
       commitDate: '2026-01-02T03:04:05Z',
       license: 'Apache-2.0',
       licenses: [],
@@ -90,6 +104,7 @@ describe('renderIndex', () => {
         {
           dest: 'androidx-material3',
           path: 'compose/material3',
+          url: 'https://example.test/tree',
           files: 3,
           bytes: 10,
         },

@@ -26,7 +26,7 @@ tokens are implementation details, not an API to port verbatim.
 | `source/androidx-material3/internal/` | Shared helpers the components are built from (`TextFieldImpl`, `MenuPosition`, `BasicTooltip`, `AnimatedShape`, …) |
 | `source/androidx-graphics-shapes/` | `androidx.graphics.shapes` — `RoundedPolygon`, `Cubic`, `Morph`, `Features`, the shape language `MaterialShapes.kt` builds M3 Expressive shapes from |
 | `source/LICENSE.txt` | Upstream Apache License 2.0; every file above carries the same terms |
-| `../../meta/source.json` | Snapshot record: upstream commit, commit date, per-file sha256 |
+| `snapshot.json` | The record that travels with this skill: `upstream.ref` is the commit this copy was taken from, `upstream.commitUrl` links to it, `upstream.commitDate` says how old it is, `upstream.trees[]` links each subtree, and `files[]` carries a sha256 per file. The same commit is printed at the top of `INDEX.md` |
 
 ## Find the code for a question
 
@@ -45,7 +45,7 @@ Every `tokens/*Tokens.kt` file is generated (`GENERATED CODE - DO NOT MODIFY`)
 and `internal`, and its header carries the upstream token-version tag
 (`// VERSION: v0_11_0`). Two consequences:
 
-- Values are authoritative for the commit in `meta/source.json`, and they move
+- Values are authoritative for the commit in `snapshot.json`, and they move
   between versions. If a value contradicts a design page, the page wins; if the
   page is silent, this file is the concrete answer.
 - Read the accessor, not the keyword: `inline val ContainerColor: ColorToken
@@ -88,7 +88,16 @@ belongs to when you cite it.
 Base a compliance claim on the two references above and state the platform
 adaptation explicitly. When this snapshot and a design page differ, follow the
 page and note the divergence, because the page and this commit have different
-dates (see `meta/source.json`).
+dates (see `snapshot.json`).
+
+## Tracking the pinned commit
+
+Everything here is one upstream commit, named in `snapshot.json` (machine) and at
+the top of `INDEX.md` (human). Those two files travel with the skill, so an
+installed copy always states where it came from without reading the repository
+that generates it. To see whether a refresh is due, open
+`upstream.commitUrl` and compare it with the tip of
+`androidx-main`, or diff the tree link `snapshot.json` keeps per subtree.
 
 ## Updating the snapshot
 
@@ -102,6 +111,6 @@ pnpm crawl source --dry-run          # report the diff without writing
 
 After bumping, update `UPSTREAM_SOURCE.ref` in `scripts/crawl/config.ts`, run
 `pnpm crawl source` again, and commit `source/`, `INDEX.md`, and
-`meta/source.json` together. A file or token property that moved upstream breaks
+`snapshot.json` together. A file or token property that moved upstream breaks
 `pnpm crawl source` through `scripts/crawl/source-map.ts`; fix the mapping rather
 than deleting the entry.

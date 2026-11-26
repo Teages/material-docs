@@ -14,7 +14,7 @@ This repository mirrors m3.material.io into committed Markdown, images, and Vite
 - `scripts/crawl.ts` — CLI (`sync`, `discover`, `fetch`, `build`)
 - `scripts/crawl/` — discovery, HTTP cache, media, DSDB/token normalization, Markdown conversion
 - `skills/material-design/` — external skill. `SKILL.md` is handwritten. `references/` is the only generated Markdown and the VitePress source. `tokens/` holds the committed token data (`data/<id>.json` cleaned, `raws/<id>.json` as published, `index.json`, `README.md`, `cleanup.json`). `assets/` is committed WebP, including animated WebP, beside `references/`
-- `skills/material-implementation/` — external skill. `SKILL.md` and `ATTRIBUTION.md` are handwritten; `source/` is the vendored AndroidX Material3 + `androidx.graphics.shapes` Kotlin tree, `INDEX.md` and `meta/source.json` are generated, and `scripts/crawl/source-map.ts` is the hand-written page → file mapping
+- `skills/material-implementation/` — external skill. `SKILL.md` and `ATTRIBUTION.md` are handwritten; `source/` is the vendored AndroidX Material3 + `androidx.graphics.shapes` Kotlin tree, `INDEX.md` and `snapshot.json` are generated, and `scripts/crawl/source-map.ts` is the hand-written page → file mapping
 - `.vitepress/` — VitePress config, sidebar, and theme. `.vitepress/tokens.ts` serves/publishes `skills/material-design/tokens/`
 - `meta/pages.json` — page/tab/source mapping; `meta/broken-links.json` — link check
 - `cache/` — ignored raw JSON and original media
@@ -91,7 +91,7 @@ pnpm exec tsc --noEmit
 ### Human-in-the-loop files
 
 - Handwritten, never generated: `skills/material-design/SKILL.md`, `skills/material-implementation/SKILL.md`, `skills/material-implementation/ATTRIBUTION.md`, `scripts/crawl/source-map.ts`.
-- `meta/source.json`, `skills/material-implementation/INDEX.md`, and every file under `skills/material-implementation/source/` come from `pnpm crawl source`.
+- `skills/material-implementation/snapshot.json`, `skills/material-implementation/INDEX.md`, and every file under `skills/material-implementation/source/` come from `pnpm crawl source`.
 
 ### Refresh the vendored implementation source
 
@@ -99,7 +99,7 @@ pnpm exec tsc --noEmit
 2. `pnpm crawl source --ref=<sha> --dry-run` to see the tree sizes, then `pnpm crawl source --ref=<sha>`.
 3. Update `UPSTREAM_SOURCE.ref` in `scripts/crawl/config.ts` so the snapshot stays reproducible, and rerun `pnpm crawl source`.
 4. Review the diff: a renamed component or token breaks `renderIndex` through `SOURCE_FILES`; fix the mapping instead of deleting the entry.
-5. `pnpm test`, then commit `source/`, `INDEX.md`, and `meta/source.json` together.
+5. `pnpm test`, then commit `source/`, `INDEX.md`, and `snapshot.json` together.
 
 ## Validation checklist
 
