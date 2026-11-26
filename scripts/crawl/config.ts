@@ -7,6 +7,29 @@ export const USER_AGENT = 'material-docs-crawler/0.1 (offline reference mirror; 
 export const ROOT = path.resolve(fileURLToPath(new URL('../..', import.meta.url)))
 
 const SKILL = path.join(ROOT, 'skills', 'material-design')
+const IMPLEMENTATION = path.join(ROOT, 'skills', 'material-implementation')
+
+/**
+ * The AndroidX snapshot the `material-implementation` skill vendors. Bump `ref`
+ * by running `pnpm crawl source --ref=<sha>` and committing the result: the
+ * generated Markdown, `meta/source.json`, and the vendored tree move together.
+ */
+export const UPSTREAM_SOURCE = {
+  repository: 'androidx/androidx',
+  ref: 'fee45fa42fcd938da8c54fc9252e6a5af6709746',
+  license: 'Apache-2.0',
+  licenses: ['LICENSE.txt'],
+  trees: [
+    {
+      dest: 'androidx-material3',
+      path: 'compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3',
+    },
+    {
+      dest: 'androidx-graphics-shapes',
+      path: 'graphics/graphics-shapes/src/commonMain/kotlin/androidx/graphics/shapes',
+    },
+  ],
+} as const
 
 export const PATHS = {
   root: ROOT,
@@ -32,6 +55,12 @@ export const PATHS = {
   meta: path.join(ROOT, 'meta'),
   outputManifest: path.join(ROOT, 'meta', 'pages.json'),
   assetManifest: path.join(SKILL, 'assets', 'manifest.json'),
+  implementation: IMPLEMENTATION,
+  sourceTree: path.join(IMPLEMENTATION, 'source'),
+  sourceIndex: path.join(IMPLEMENTATION, 'INDEX.md'),
+  sourceCache: path.join(ROOT, 'cache', 'source'),
+  sourceManifest: path.join(ROOT, 'meta', 'source.json'),
+  pageManifest: path.join(ROOT, 'meta', 'pages.json'),
 }
 
 /** `assets/images/...` is relative to the skill directory, which is the copy unit. */

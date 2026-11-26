@@ -14,6 +14,7 @@ This repository mirrors m3.material.io into committed Markdown, images, and Vite
 - `scripts/crawl.ts` — CLI (`sync`, `discover`, `fetch`, `build`)
 - `scripts/crawl/` — discovery, HTTP cache, media, DSDB/token normalization, Markdown conversion
 - `skills/material-design/` — external skill. `SKILL.md` is handwritten. `references/` is the only generated Markdown and the VitePress source. `tokens/` holds the committed token data (`data/<id>.json` cleaned, `raws/<id>.json` as published, `index.json`, `README.md`, `cleanup.json`). `assets/` is committed WebP, including animated WebP, beside `references/`
+- `skills/material-implementation/` — external skill. `SKILL.md` and `ATTRIBUTION.md` are handwritten; `source/` is the vendored AndroidX Material3 + `androidx.graphics.shapes` Kotlin tree, `INDEX.md` and `meta/source.json` are generated, and `scripts/crawl/source-map.ts` is the hand-written page → file mapping
 - `.vitepress/` — VitePress config, sidebar, and theme. `.vitepress/tokens.ts` serves/publishes `skills/material-design/tokens/`
 - `meta/pages.json` — page/tab/source mapping; `meta/broken-links.json` — link check
 - `cache/` — ignored raw JSON and original media
@@ -27,6 +28,7 @@ pnpm crawl build           # rebuild skill references from cache only
 pnpm crawl --only=components/buttons
 pnpm crawl --no-media       # keep remote image URLs
 pnpm crawl --prune          # remove unreferenced references and assets on full runs
+pnpm crawl source           # vendor/refresh the pinned AndroidX source (cache-first)
 pnpm docs:dev               # VitePress dev preview
 pnpm docs:build             # production build
 pnpm docs:preview           # preview built site
@@ -44,6 +46,7 @@ pnpm exec tsc --noEmit
 - Use `pnpm` and the existing `.ts` import style. VitePress is pinned to `2.0.0-alpha.21`.
 - Preserve the dual license: `Apache-2.0 OR CC-BY-4.0`. New third-party assets need compatible terms; see `LICENSE` and `skills/material-design/references/ATTRIBUTION.md`.
 - Generated Markdown stays inside `skills/material-design/`. Page bodies use file-relative links. Site routes stay in the VitePress sidebar and in `references/index.md`.
+- **Never hand-edit `skills/material-implementation/source/`.** It mirrors one upstream commit; change the pin in `scripts/crawl/config.ts` and rerun `pnpm crawl source`. A mapping entry that no longer resolves is an upstream rename: fix `scripts/crawl/source-map.ts`.
 - Do not commit or push unless the user asks.
 
 ## Workflows
@@ -84,6 +87,19 @@ pnpm exec tsc --noEmit
 2. Normalize it into a deterministic structure in `scripts/crawl/tokens.ts`.
 3. Emit a Markdown fallback before the visual component; never make Vue/JSON the only representation.
 4. Add tests for missing/undefined values and add the new data to the committed VitePress data if needed.
+
+### Human-in-the-loop files
+
+- Handwritten, never generated: `skills/material-design/SKILL.md`, `skills/material-implementation/SKILL.md`, `skills/material-implementation/ATTRIBUTION.md`, `scripts/crawl/source-map.ts`.
+- `meta/source.json`, `skills/material-implementation/INDEX.md`, and every file under `skills/material-implementation/source/` come from `pnpm crawl source`.
+
+### Refresh the vendored implementation source
+
+1. Pick the commit (`git log` on the upstream repository, or a release tag).
+2. `pnpm crawl source --ref=<sha> --dry-run` to see the tree sizes, then `pnpm crawl source --ref=<sha>`.
+3. Update `UPSTREAM_SOURCE.ref` in `scripts/crawl/config.ts` so the snapshot stays reproducible, and rerun `pnpm crawl source`.
+4. Review the diff: a renamed component or token breaks `renderIndex` through `SOURCE_FILES`; fix the mapping instead of deleting the entry.
+5. `pnpm test`, then commit `source/`, `INDEX.md`, and `meta/source.json` together.
 
 ## Validation checklist
 

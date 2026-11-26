@@ -3,6 +3,7 @@ import process from 'node:process'
 import { parseArgs } from 'node:util'
 import { fetchPages, loadManifest, rebuild, selectRoutes, sync } from './crawl/build.ts'
 import { discover } from './crawl/discover.ts'
+import { vendorSource } from './crawl/source.ts'
 
 const HELP = `material-docs crawler
 
@@ -11,12 +12,14 @@ Usage:
   pnpm crawl discover
   pnpm crawl fetch [options]
   pnpm crawl build [options]
+  pnpm crawl source [options]
 
 Commands:
   sync       Discover the site, fetch content/media, then build markdown (default)
   discover   Fetch the Angular manifest and sitemap into cache/manifest.json
   fetch      Fetch page JSON into cache/ (status tables are fetched during build)
   build      Rebuild markdown from the local cache (no discovery)
+  source     Vendor the pinned AndroidX source into skills/material-implementation/
 
 Options:
   --only=<slugs>       Comma-separated route slugs, prefixes, or glob patterns
@@ -26,6 +29,7 @@ Options:
   --force              Re-download content/media even when cached
   --prune              Remove generated docs/assets that are no longer referenced
   --dry-run            Convert without writing files
+  --ref=<sha>          Source snapshot commit (default: the pin in scripts/crawl/config.ts)
   -h, --help           Show this help
 `
 
@@ -38,6 +42,7 @@ interface CliOptions {
   force: boolean
   prune: boolean
   dryRun: boolean
+  ref: string | undefined
 }
 
 async function main(): Promise<void> {
@@ -53,6 +58,7 @@ async function main(): Promise<void> {
       'force': { type: 'boolean', default: false },
       'prune': { type: 'boolean', default: false },
       'dry-run': { type: 'boolean', default: false },
+      'ref': { type: 'string' },
       'help': { type: 'boolean', short: 'h', default: false },
     },
   })
@@ -77,6 +83,7 @@ async function main(): Promise<void> {
     force: values.force === true,
     prune: values.prune === true,
     dryRun: values['dry-run'] === true,
+    ref: values.ref,
   }
   const runOptions: RunOptions = {
     only: options.only,
@@ -114,6 +121,15 @@ async function main(): Promise<void> {
     case 'build': {
       await loadManifest()
       await rebuild(runOptions)
+      break
+    }
+    case 'source': {
+      await vendorSource({
+        ref: options.ref,
+        force: options.force,
+        dryRun: options.dryRun,
+        onLog: message => console.log(message),
+      })
       break
     }
     default:

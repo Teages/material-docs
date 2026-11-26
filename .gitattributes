@@ -1,0 +1,2 @@
+# Vendored AndroidX sources: keep them out of the repository language stats.
+skills/material-implementation/source/** linguist-vendored

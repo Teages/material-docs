@@ -26,6 +26,7 @@
     "crawl:discover": "node scripts/crawl.ts discover",
     "crawl:fetch": "node scripts/crawl.ts fetch",
     "crawl:build": "node scripts/crawl.ts build",
+    "crawl:source": "node scripts/crawl.ts source",
     "docs:dev": "vitepress dev .",
     "docs:build": "vitepress build .",
     "docs:preview": "vitepress preview ."

@@ -7,6 +7,7 @@ An unofficial offline mirror of [m3.material.io](https://m3.material.io).
 - Repository: **Apache-2.0 OR CC-BY-4.0**, see [LICENSE](LICENSE)
 - Mirrored content and images: © Google; see [skills/material-design/references/ATTRIBUTION.md](skills/material-design/references/ATTRIBUTION.md) for source, attribution, and change notes
 - Offline pages, token data, and images ship as the [Material Design skill](skills/material-design/SKILL.md). The website is built from `skills/material-design/references/`
+- The reference implementation ships as the [Material implementation skill](skills/material-implementation/SKILL.md): AndroidX Material3 Compose and `androidx.graphics.shapes` sources at a pinned commit, with `INDEX.md` mapping each design page to the files behind it. That subtree is Apache-2.0, see [its attribution](skills/material-implementation/ATTRIBUTION.md)
 - Material Design, Material Symbols, and Google are trademarks of Google LLC. This project is not affiliated with Google.
 
 ## Machine-readable output

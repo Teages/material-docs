@@ -38,6 +38,10 @@ Each `::: token-table <id>` block in a page links to `tokens/raws/<id>.json`, th
 
 Videos stay at their remote URL unless this copy was built with videos downloaded.
 
+## Implementation
+
+This skill says what the design is. When you need the code behind it — the concrete value of a component token, how hover/focus/pressed/disabled compose, shape construction, elevation and motion schemes — read the `material-implementation` skill (`../material-implementation/`): `INDEX.md` maps each design page to the AndroidX Material3 and `androidx.graphics.shapes` files that implement it.
+
 ## Cite
 
 Quote the `source` URL from the page frontmatter.

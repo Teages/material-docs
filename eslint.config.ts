@@ -7,6 +7,7 @@ export default antfu({
     'skills/material-design/references/**',
     'skills/material-design/tokens/**',
     'skills/material-design/assets/**',
+    'skills/material-implementation/source/**',
     'meta/**',
     'cache/**',
   ],
