@@ -22,7 +22,7 @@ tokens are implementation details, not an API to port verbatim.
 |------|----------|
 | `INDEX.md` | Generated map: design page → the source files behind it. Start here. |
 | `source/androidx-material3/` | `compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3` — component renderers, `tokens/`, `internal/`, `carousel/`, `pulltorefresh/` |
-| `source/androidx-material3/tokens/` | 120 generated token objects: color roles, type scale, shape, elevation, motion, and one `*Tokens.kt` per component |
+| `source/androidx-material3/tokens/` | Generated token objects: color roles, type scale, shape, elevation, motion, and one `*Tokens.kt` per component |
 | `source/androidx-material3/internal/` | Shared helpers the components are built from (`TextFieldImpl`, `MenuPosition`, `BasicTooltip`, `AnimatedShape`, …) |
 | `source/androidx-graphics-shapes/` | `androidx.graphics.shapes` — `RoundedPolygon`, `Cubic`, `Morph`, `Features`, the shape language `MaterialShapes.kt` builds M3 Expressive shapes from |
 | `source/LICENSE.txt` | Upstream Apache License 2.0; every file above carries the same terms |
@@ -54,7 +54,7 @@ and `internal`, and its header carries the upstream token-version tag
 
 State-dependent values are separate properties with a state prefix
 (`HoveredLabelTextColor`, `FocusedContainerElevation`, `DisabledContainerOpacity`)
-or plain constants in `tokens/StateTokens.kt` (pressed 0.10, hovered 0.08,
+or plain constants in `tokens/StateLayerTokens.kt` (pressed 0.10, hovered 0.08,
 focused 0.10, dragged 0.16). This is where the state-layer numbers in the design
 pages come from, and it is the quickest way to check a state the page does not
 tabulate.

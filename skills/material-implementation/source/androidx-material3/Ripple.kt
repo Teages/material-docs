@@ -22,11 +22,10 @@ import androidx.compose.foundation.interaction.Interaction
 import androidx.compose.foundation.interaction.InteractionSource
 import androidx.compose.foundation.interaction.PressInteraction
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.ripple.RippleAlpha
 import androidx.compose.material3.RippleThemeConfiguration.Focus
 import androidx.compose.material3.ripple.RippleNodeConfiguration
 import androidx.compose.material3.ripple.createRippleModifierNode
-import androidx.compose.material3.tokens.StateTokens
+import androidx.compose.material3.tokens.StateLayerTokens
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ProvidableCompositionLocal
 import androidx.compose.runtime.Stable
@@ -325,18 +324,19 @@ public fun ripple(
 /** Default values used by [ripple]. */
 public object RippleDefaults {
     /**
-     * Represents the default [RippleAlpha] that will be used for a ripple to indicate different
-     * states.
+     * Represents the default [androidx.compose.material.ripple.RippleAlpha] that will be used for a
+     * ripple to indicate different states.
      */
+    @Suppress("DEPRECATION")
     @Deprecated(
         "Use other configuration options in RippleThemeConfiguration and RippleConfiguration"
     )
-    public val RippleAlpha: RippleAlpha =
-        RippleAlpha(
-            pressedAlpha = StateTokens.PressedStateLayerOpacity,
-            focusedAlpha = StateTokens.FocusStateLayerOpacity,
-            draggedAlpha = StateTokens.DraggedStateLayerOpacity,
-            hoveredAlpha = StateTokens.HoverStateLayerOpacity,
+    public val RippleAlpha: androidx.compose.material.ripple.RippleAlpha =
+        androidx.compose.material.ripple.RippleAlpha(
+            pressedAlpha = StateLayerTokens.PressedOpacity,
+            focusedAlpha = StateLayerTokens.FocusOpacity,
+            draggedAlpha = StateLayerTokens.DraggedOpacity,
+            hoveredAlpha = StateLayerTokens.HoverOpacity,
         )
 
     /** A [RippleThemeConfiguration] that corresponds to an opacity based indication style. */
@@ -405,12 +405,16 @@ public class RippleThemeConfiguration(public val focus: Focus) {
          * An inset ring focus indication. This is drawn using two strokes, an outer stroke and an
          * inner stroke. The inner stroke is drawn first, followed by the outer stroke.
          *
+         * Negative inset values are not supported and are treated as `0.dp` (no inset).
+         *
          * As this describes the overall ripple theme, and the inset ring colors are use-site
          * specific, the colors are configured in [RippleConfiguration.Focus.InsetRing] instead.
          *
-         * @param outerStrokeInset the amount the outer stroke is inset
+         * @param outerStrokeInset the amount the outer stroke is inset. Must not be negative;
+         *   negative values are treated as `0.dp`
          * @param outerStrokeWidth the width of the outer stroke
-         * @param innerStrokeInset the amount the inner stroke is inset
+         * @param innerStrokeInset the amount the inner stroke is inset. Must not be negative;
+         *   negative values are treated as `0.dp`
          * @param innerStrokeWidth the width of the inner stroke
          */
         public class InsetRing(
@@ -502,16 +506,20 @@ public class RippleConfiguration
 internal constructor(
     public val color: Color,
     public val focus: Focus?,
-    rippleAlpha: RippleAlpha?,
+    @Suppress("DEPRECATION") rippleAlpha: androidx.compose.material.ripple.RippleAlpha?,
 ) {
-    /** The [RippleAlpha] used to configure the opacity levels of the per-ripple configuration. */
+    /**
+     * The [androidx.compose.material.ripple.RippleAlpha] used to configure the opacity levels of
+     * the per-ripple configuration.
+     */
+    @Suppress("DEPRECATION")
     @Deprecated(
         "Use other configuration options in RippleThemeConfiguration, RippleConfiguration and ripple. " +
             "Changing whether focus is displayed by opacity or inset focus rings is changed by providing " +
             "different values with LocalRippleThemeConfiguration. Disabling individual types of interactions " +
             "are displayed by a specific ripple can be done with the boolean parameters on ripple."
     )
-    public val rippleAlpha: RippleAlpha? = rippleAlpha
+    public val rippleAlpha: androidx.compose.material.ripple.RippleAlpha? = rippleAlpha
 
     /**
      * Local per-ripple configuration for [ripple] appearance, provided using
@@ -555,9 +563,10 @@ internal constructor(
      * @param color the color override for the ripple. If [Color.Unspecified], then the default
      *   color from the theme will be used instead. Note that if the ripple has a color explicitly
      *   set with the parameter on [ripple], that will always be used instead of this value.
-     * @param rippleAlpha the [RippleAlpha] override for this ripple. If null, then the default
-     *   alpha will be used instead.
+     * @param rippleAlpha the [androidx.compose.material.ripple.RippleAlpha] override for this
+     *   ripple. If null, then the default alpha will be used instead.
      */
+    @Suppress("DEPRECATION")
     @Deprecated(
         "Use other configuration options in RippleThemeConfiguration, RippleConfiguration and ripple. " +
             "Changing whether focus is displayed by opacity or inset focus rings is changed by providing " +
@@ -566,7 +575,7 @@ internal constructor(
     )
     public constructor(
         color: Color = Color.Unspecified,
-        rippleAlpha: RippleAlpha? = null,
+        rippleAlpha: androidx.compose.material.ripple.RippleAlpha? = null,
     ) : this(color = color, focus = null, rippleAlpha = rippleAlpha)
 
     /** The configuration options for the focus indication for [RippleConfiguration]. */
@@ -828,7 +837,7 @@ private class DelegatingThemeAwareRippleNode(
                 if (enablePressIndication) {
                     RippleNodeConfiguration.PressConfiguration.Opacity(
                         @Suppress("DEPRECATION") rippleConfiguration?.rippleAlpha?.pressedAlpha
-                            ?: StateTokens.PressedStateLayerOpacity
+                            ?: StateLayerTokens.PressedOpacity
                     )
                 } else {
                     RippleNodeConfiguration.PressConfiguration.None
@@ -841,7 +850,7 @@ private class DelegatingThemeAwareRippleNode(
                             @Suppress("DEPRECATION")
                             val focusedAlpha =
                                 rippleConfiguration?.rippleAlpha?.focusedAlpha
-                                    ?: StateTokens.FocusStateLayerOpacity
+                                    ?: StateLayerTokens.FocusOpacity
                             RippleNodeConfiguration.FocusConfiguration.Opacity(focusedAlpha)
                         }
                         is RippleThemeConfiguration.Focus.InsetRing -> {
@@ -874,7 +883,7 @@ private class DelegatingThemeAwareRippleNode(
                 if (enableHoverIndication) {
                     RippleNodeConfiguration.HoverConfiguration.Opacity(
                         @Suppress("DEPRECATION") rippleConfiguration?.rippleAlpha?.hoveredAlpha
-                            ?: StateTokens.HoverStateLayerOpacity
+                            ?: StateLayerTokens.HoverOpacity
                     )
                 } else {
                     RippleNodeConfiguration.HoverConfiguration.None
@@ -884,7 +893,7 @@ private class DelegatingThemeAwareRippleNode(
                 if (enableDragIndication) {
                     RippleNodeConfiguration.DragConfiguration.Opacity(
                         @Suppress("DEPRECATION") rippleConfiguration?.rippleAlpha?.draggedAlpha
-                            ?: StateTokens.DraggedStateLayerOpacity
+                            ?: StateLayerTokens.DraggedOpacity
                     )
                 } else {
                     RippleNodeConfiguration.DragConfiguration.None

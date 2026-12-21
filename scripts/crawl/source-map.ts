@@ -22,11 +22,10 @@ export const SOURCE_FILES: Record<string, string[]> = {
     'androidx-material3/tokens/FilledTonalButtonTokens.kt',
     'androidx-material3/tokens/OutlinedButtonTokens.kt',
     'androidx-material3/tokens/TextButtonTokens.kt',
-    'androidx-material3/tokens/TonalButtonTokens.kt',
   ],
   'components/button-groups': [
     'androidx-material3/ButtonGroup.kt',
-    'androidx-material3/tokens/ButtonGroupSmallTokens.kt',
+    'androidx-material3/tokens/StandardButtonGroupSmallTokens.kt',
     'androidx-material3/tokens/ConnectedButtonGroupSmallTokens.kt',
   ],
   'components/floating-action-button': [
@@ -39,12 +38,12 @@ export const SOURCE_FILES: Record<string, string[]> = {
   ],
   'components/fab-menu': [
     'androidx-material3/FloatingActionButtonMenu.kt',
-    'androidx-material3/tokens/FabMenuBaselineTokens.kt',
+    'androidx-material3/tokens/FabMenu*Tokens.kt',
   ],
   'components/icon-buttons': [
     'androidx-material3/IconButton.kt',
     'androidx-material3/IconButtonDefaults.kt',
-    'androidx-material3/tokens/*IconButtonTokens.kt',
+    'androidx-material3/tokens/*IconButton*Tokens.kt',
   ],
   'components/segmented-buttons': [
     'androidx-material3/SegmentedButton.kt',
@@ -58,8 +57,7 @@ export const SOURCE_FILES: Record<string, string[]> = {
   ],
   'components/toolbars': [
     'androidx-material3/FloatingToolbar.kt',
-    'androidx-material3/tokens/DockedToolbarTokens.kt',
-    'androidx-material3/tokens/FloatingToolbarTokens.kt',
+    'androidx-material3/tokens/*Toolbar*Tokens.kt',
   ],
   'components/bottom-sheets': [
     'androidx-material3/BottomSheet.kt',
@@ -106,6 +104,7 @@ export const SOURCE_FILES: Record<string, string[]> = {
     'androidx-material3/NavigationBar.kt',
     'androidx-material3/NavigationItem.kt',
     'androidx-material3/ShortNavigationBar.kt',
+    'androidx-material3/FloatingNavigationBar.kt',
     'androidx-material3/tokens/NavigationBar*Tokens.kt',
   ],
   'components/navigation-drawer': [
@@ -136,6 +135,9 @@ export const SOURCE_FILES: Record<string, string[]> = {
     'androidx-material3/RadioButton.kt',
     'androidx-material3/tokens/RadioButtonTokens.kt',
   ],
+  'components/scroll-fields': [
+    'androidx-material3/ScrollField.kt',
+  ],
   'components/search': [
     'androidx-material3/SearchBar.kt',
     'androidx-material3/tokens/SearchBarTokens.kt',
@@ -159,7 +161,6 @@ export const SOURCE_FILES: Record<string, string[]> = {
     'androidx-material3/OutlinedTextField.kt',
     'androidx-material3/TextFieldDefaults.kt',
     'androidx-material3/SecureTextField.kt',
-    'androidx-material3/ScrollField.kt',
     'androidx-material3/internal/TextFieldImpl.kt',
     'androidx-material3/tokens/*TextFieldTokens.kt',
   ],
@@ -225,8 +226,12 @@ export const SOURCE_FILES: Record<string, string[]> = {
   'foundations/customization': [
     'androidx-material3/MaterialTheme.kt',
     'androidx-material3/ColorScheme.kt',
-    'androidx-material3/ComponentStyles.kt',
-    'androidx-material3/ComponentProperties.kt',
+    'androidx-material3/style/*.kt',
+  ],
+  'foundations/desktop': [
+    'androidx-material3/PrecisionPointer.kt',
+    'androidx-material3/Scrollbar.kt',
+    'androidx-material3/InteractiveScrollbar.kt',
   ],
   'foundations/design-tokens': [
     'androidx-material3/tokens/ColorLightTokens.kt',
@@ -242,13 +247,14 @@ export const SOURCE_FILES: Record<string, string[]> = {
     'androidx-material3/tokens/ElevationTokens.kt',
     'androidx-material3/tokens/MotionTokens.kt',
     'androidx-material3/tokens/MotionSchemeKeyTokens.kt',
-    'androidx-material3/tokens/StateTokens.kt',
+    'androidx-material3/tokens/StateLayerTokens.kt',
+    'androidx-material3/tokens/MeasurementTokens.kt',
   ],
   'foundations/interaction/states': [
     'androidx-material3/Ripple.kt',
     'androidx-material3/InteractiveComponentSize.kt',
     'androidx-material3/internal/MappedInteractionSource.kt',
-    'androidx-material3/tokens/StateTokens.kt',
+    'androidx-material3/tokens/StateLayerTokens.kt',
   ],
   'foundations/layout/scaffold': [
     'androidx-material3/Scaffold.kt',
@@ -260,7 +266,6 @@ export const SOURCE_FILES: Record<string, string[]> = {
   'styles/color/system': [
     'androidx-material3/ColorScheme.kt',
     'androidx-material3/MaterialTheme.kt',
-    'androidx-material3/TonalPalette.kt',
     'androidx-material3/ContentColor.kt',
     'androidx-material3/internal/ProvideContentColorTextStyle.kt',
     'androidx-material3/tokens/ColorLightTokens.kt',
@@ -293,6 +298,7 @@ export const SOURCE_FILES: Record<string, string[]> = {
   ],
   'styles/spacing': [
     'androidx-material3/internal/LayoutUtil.kt',
+    'androidx-material3/tokens/MeasurementTokens.kt',
   ],
   'styles/typography': [
     'androidx-material3/Typography.kt',
@@ -321,7 +327,7 @@ export const SOURCE_FILES: Record<string, string[]> = {
     'androidx-material3/tokens/ExpressiveMotionTokens.kt',
   ],
   'styles/motion/transitions': [
-    'androidx-material3/MaterialTransitions.kt',
+    'androidx-material3/NavigationTransitions.kt',
     'androidx-material3/MotionScheme.kt',
   ],
 

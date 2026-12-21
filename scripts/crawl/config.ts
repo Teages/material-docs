@@ -16,7 +16,7 @@ const IMPLEMENTATION = path.join(ROOT, 'skills', 'material-implementation')
  */
 export const UPSTREAM_SOURCE = {
   repository: 'androidx/androidx',
-  ref: 'fee45fa42fcd938da8c54fc9252e6a5af6709746',
+  ref: 'f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13',
   license: 'Apache-2.0',
   licenses: ['LICENSE.txt'],
   trees: [

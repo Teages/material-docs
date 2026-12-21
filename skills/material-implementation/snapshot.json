@@ -2,9 +2,9 @@
   "upstream": {
     "repository": "androidx/androidx",
     "url": "https://github.com/androidx/androidx",
-    "ref": "fee45fa42fcd938da8c54fc9252e6a5af6709746",
-    "commitUrl": "https://github.com/androidx/androidx/commit/fee45fa42fcd938da8c54fc9252e6a5af6709746",
-    "commitDate": "2026-10-28T04:35:00Z",
+    "ref": "f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13",
+    "commitUrl": "https://github.com/androidx/androidx/commit/f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13",
+    "commitDate": "2026-12-21T06:17:10Z",
     "license": "Apache-2.0",
     "licenses": [
       {
@@ -17,16 +17,16 @@
       {
         "dest": "androidx-material3",
         "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3",
-        "url": "https://github.com/androidx/androidx/tree/fee45fa42fcd938da8c54fc9252e6a5af6709746/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3",
-        "files": 249,
-        "bytes": 4676737
+        "url": "https://github.com/androidx/androidx/tree/f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3",
+        "files": 265,
+        "bytes": 4791078
       },
       {
         "dest": "androidx-graphics-shapes",
         "path": "graphics/graphics-shapes/src/commonMain/kotlin/androidx/graphics/shapes",
-        "url": "https://github.com/androidx/androidx/tree/fee45fa42fcd938da8c54fc9252e6a5af6709746/graphics/graphics-shapes/src/commonMain/kotlin/androidx/graphics/shapes",
+        "url": "https://github.com/androidx/androidx/tree/f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13/graphics/graphics-shapes/src/commonMain/kotlin/androidx/graphics/shapes",
         "files": 16,
-        "bytes": 182850
+        "bytes": 182870
       }
     ]
   },
@@ -58,8 +58,8 @@
     },
     {
       "path": "androidx-graphics-shapes/FeatureSerializer.kt",
-      "bytes": 13990,
-      "sha256": "007bb82f8328c45034bf6acb67f48d770788cdfe85de0802e8ac5fe211892898"
+      "bytes": 13998,
+      "sha256": "5e480b28febfb08fefe4f9e01765068a0158ba4ddd0ca0f1559c3cb10d881687"
     },
     {
       "path": "androidx-graphics-shapes/FloatMapping.kt",
@@ -103,8 +103,8 @@
     },
     {
       "path": "androidx-graphics-shapes/SvgPathParser.kt",
-      "bytes": 19120,
-      "sha256": "bf11329eb15b58928d175e7ad5fad00d07f4a8f310f81ae2bf3783bff72d6a9f"
+      "bytes": 19132,
+      "sha256": "e4935f364231797251a7d3b7ca5cbe9312967ac762d8044a661dc0f1dd6c77db"
     },
     {
       "path": "androidx-graphics-shapes/Utils.kt",
@@ -118,8 +118,8 @@
     },
     {
       "path": "androidx-material3/AppBar.kt",
-      "bytes": 170569,
-      "sha256": "3261fd559fd0f9abff24c75f46deae40bbb76de2cc8899243fe139a18b046270"
+      "bytes": 171052,
+      "sha256": "58d3fd218546b3ac5f0366d56e71489ecf9a993ce37905ed4f319e9dce904978"
     },
     {
       "path": "androidx-material3/AppBarColumn.kt",
@@ -133,18 +133,18 @@
     },
     {
       "path": "androidx-material3/AppBarRow.kt",
-      "bytes": 4971,
-      "sha256": "a5b0456017bcb571df95d586f3a54fbc47c947a13eab85e72a21dad954da5380"
+      "bytes": 4998,
+      "sha256": "ef03fbc2bae63fd19937b4d87a17aca23d9f0262df41642f1c55df4a164d50a3"
     },
     {
       "path": "androidx-material3/Badge.kt",
-      "bytes": 9169,
-      "sha256": "f908017c646601b1cf2d967aab1afecae8461bd8dfbc78340c10922ed4b23865"
+      "bytes": 11615,
+      "sha256": "9600f71349377fc9994f47a8c310c9a7912aea8c774bde27215c5210d9844639"
     },
     {
       "path": "androidx-material3/BottomSheet.kt",
-      "bytes": 22151,
-      "sha256": "984987eae98afe261ac71123833e07ae856c7b560e30986d60a3851dabf228fc"
+      "bytes": 22237,
+      "sha256": "adff6c9d10e0587dd1bd6ce903cc3699259d74d49ea00e5293daaa385e3ed885"
     },
     {
       "path": "androidx-material3/BottomSheetScaffold.kt",
@@ -153,13 +153,13 @@
     },
     {
       "path": "androidx-material3/Button.kt",
-      "bytes": 89599,
-      "sha256": "4d18a20b7cbe4f670ba83dcc460e9be8415dda3ab509af93dcff97a80f99882e"
+      "bytes": 90049,
+      "sha256": "444998108689d0f858e2bb34a8788d9fcc5dc9b74729711c51b7c26d2517d0ab"
     },
     {
       "path": "androidx-material3/ButtonGroup.kt",
-      "bytes": 59047,
-      "sha256": "4495eeecf9cc2efeea09d62bbc40bfe4287b4b17bce6f5c098b45f303234b799"
+      "bytes": 59433,
+      "sha256": "26d802604a5ee77b3f5d9b8502208765ebba8ecee23c5b83edd00948edcce780"
     },
     {
       "path": "androidx-material3/CalendarLocale.kt",
@@ -168,8 +168,8 @@
     },
     {
       "path": "androidx-material3/Card.kt",
-      "bytes": 40888,
-      "sha256": "28e9321b2a97ba11ef2b4d2e6e99623da91a61140d6a0afef1ad087d5d65f26c"
+      "bytes": 37613,
+      "sha256": "72d8880c1845a85c38df4e38f5b0596db16758f9e8b9a806a3da31613b12f0bf"
     },
     {
       "path": "androidx-material3/carousel/Arrangement.kt",
@@ -188,8 +188,8 @@
     },
     {
       "path": "androidx-material3/carousel/CarouselParallaxScrollEffect.kt",
-      "bytes": 19173,
-      "sha256": "2c32adcf1cd11d93002b59981c3e20924784c62ec70cf0c44fb8fa9fea2f9ad4"
+      "bytes": 21815,
+      "sha256": "e82c7cde15d18a0a09d0bc16fe5a2a7c7a76f6f57031e5c50c5fd5fa8065bd64"
     },
     {
       "path": "androidx-material3/carousel/CarouselState.kt",
@@ -214,12 +214,12 @@
     {
       "path": "androidx-material3/carousel/Strategy.kt",
       "bytes": 27585,
-      "sha256": "0a58694f0095071b90196c0ee40f0bd3942fe71ab6271b638c6de388cc22b3c2"
+      "sha256": "eeb793c87e9d2f2a07bbbe6dd7fe9a74ed0f2da24c0ddf06b1250add2eeaefc7"
     },
     {
       "path": "androidx-material3/Checkbox.kt",
-      "bytes": 47968,
-      "sha256": "13b16c178c8886411ce53cdc290abd858fd559610130d401ba48f8e82db109ee"
+      "bytes": 45559,
+      "sha256": "33f7be60e118a3f5133057708a51285ba67da25344258f538e9261ee0ba70738"
     },
     {
       "path": "androidx-material3/Chip.kt",
@@ -228,18 +228,8 @@
     },
     {
       "path": "androidx-material3/ColorScheme.kt",
-      "bytes": 73310,
-      "sha256": "2cae5584a44f5b6ffd15203f75b67138d386642589359a047bccdc31b046fd91"
-    },
-    {
-      "path": "androidx-material3/ComponentProperties.kt",
-      "bytes": 4436,
-      "sha256": "c7a9120f036073e3d91b94034999b8b5ca72666d67399fdae40d72fc1467fa6a"
-    },
-    {
-      "path": "androidx-material3/ComponentStyles.kt",
-      "bytes": 48670,
-      "sha256": "23e3a03808b6a20cde678d60568843bed03ba398be958430ff20f19a69e4a4ab"
+      "bytes": 73496,
+      "sha256": "ffd16969c118dbced1030d75f05d7a2eadb6d016e7ea92ffaaeff426f7c170a4"
     },
     {
       "path": "androidx-material3/compose-material-3-documentation.md",
@@ -248,8 +238,8 @@
     },
     {
       "path": "androidx-material3/ComposeMaterial3Flags.kt",
-      "bytes": 6497,
-      "sha256": "d141fb4029c7d4fc9525124ecef13af38438ca7e859e65609547caaf0ff79732"
+      "bytes": 3404,
+      "sha256": "3310ad187006bbdd432f08eb81f68c6324638ddae5738da7d510dd909a882472"
     },
     {
       "path": "androidx-material3/ContentColor.kt",
@@ -263,8 +253,8 @@
     },
     {
       "path": "androidx-material3/DatePicker.kt",
-      "bytes": 118880,
-      "sha256": "a4e89e4d79154c55ed1ff33fec7bacfbf6380859ff060fad3c16fe8fb04cf25a"
+      "bytes": 118857,
+      "sha256": "556cde78c42f135a27980bcffec182dc240125e4cae28151cb7885109b13119e"
     },
     {
       "path": "androidx-material3/DatePickerDialog.kt",
@@ -303,23 +293,28 @@
     },
     {
       "path": "androidx-material3/ExposedDropdownMenu.kt",
-      "bytes": 54055,
-      "sha256": "a4e8d897e848757df5241875d6aefd86c2f718fcaef12258daa4fb732d0ebcd0"
+      "bytes": 53288,
+      "sha256": "b88a9a079cbcd12e543e04f83b71d6ff8a7fefda1803f9125a2612143f64514e"
     },
     {
       "path": "androidx-material3/FloatingActionButton.kt",
-      "bytes": 66671,
-      "sha256": "59d5708d5dd390dd25734c6ef2c2ebdcb1a149d82e9fe9038a75e670c1f7c9bd"
+      "bytes": 66479,
+      "sha256": "68824b8dd3615b84f2917a43f57a566e42223c27d7878c4f16c9e35b8156571a"
     },
     {
       "path": "androidx-material3/FloatingActionButtonMenu.kt",
-      "bytes": 32091,
-      "sha256": "526e4a6fcc7c2cdbfef60999737720b05350d7c1d59ebb3ccab4ebe42c3a040b"
+      "bytes": 36227,
+      "sha256": "bebb426e7795aa68506626e73b71eb18563cc640453c4f299ca3945194174446"
+    },
+    {
+      "path": "androidx-material3/FloatingNavigationBar.kt",
+      "bytes": 9966,
+      "sha256": "1dbf16fffb0a647dada786dec3ff1fe767699922f8245bcc99344c65e0feedf6"
     },
     {
       "path": "androidx-material3/FloatingToolbar.kt",
-      "bytes": 95461,
-      "sha256": "7c014d29baef68f505a624b26e4c264bce2e7f72726d29dfcc09869c81142598"
+      "bytes": 95504,
+      "sha256": "8ef09cffdb904051bc085533402828593000fb2a12f0e43a10e51b1734cf632f"
     },
     {
       "path": "androidx-material3/HorizontalCenterOptically.kt",
@@ -329,22 +324,27 @@
     {
       "path": "androidx-material3/Icon.kt",
       "bytes": 9871,
-      "sha256": "6cd5f934957681e845282976b07fc418453ed20e50ee09dd7e0b19b7d09d40fb"
+      "sha256": "42caff0586a2947ec1f2afe5cef9a24123c6693c8bd0966384411595eb690b3b"
     },
     {
       "path": "androidx-material3/IconButton.kt",
-      "bytes": 72552,
-      "sha256": "173bcb2f6097767b641b9dbcc447406c38f144d0ea649372ad395ca690f1292a"
+      "bytes": 72497,
+      "sha256": "160950dc3f21921107ee5a6340d6802b1485965482b610922de8a5a8e6f8fbba"
     },
     {
       "path": "androidx-material3/IconButtonDefaults.kt",
-      "bytes": 56412,
-      "sha256": "20c97c9a25ddb071d30e5d1d877c4b14c3896fcc9c7e56d7a48b22a668babc30"
+      "bytes": 56331,
+      "sha256": "a5ed4acbcaa2e67c799f40dc86ff3fb97f6af654e229d52bc515bf82e0a9156e"
     },
     {
       "path": "androidx-material3/InteractiveComponentSize.kt",
       "bytes": 11901,
       "sha256": "fb19262a174f765f71ac43a7a44c3398d40b8b550043c034bcd0700b5799245a"
+    },
+    {
+      "path": "androidx-material3/InteractiveScrollbar.kt",
+      "bytes": 51357,
+      "sha256": "8c8ef4650aaafceb9794348f866c7bba2b54221fbe5948c1b3e7265a1eb2533d"
     },
     {
       "path": "androidx-material3/internal/AccessibilityServiceStateProvider.kt",
@@ -373,8 +373,8 @@
     },
     {
       "path": "androidx-material3/internal/BasicTooltip.kt",
-      "bytes": 19795,
-      "sha256": "898dad495ed119453d974c320abd939f350cb996f3efcbe0201135f38bc296cf"
+      "bytes": 20229,
+      "sha256": "867b495c5ab116acfe40cc3290ac337801d1e32ee50a47a4fa58c34ba8b9ce11"
     },
     {
       "path": "androidx-material3/internal/CalendarModel.kt",
@@ -388,8 +388,8 @@
     },
     {
       "path": "androidx-material3/internal/CircularWavyProgressModifiers.kt",
-      "bytes": 57530,
-      "sha256": "2c92c9765d35b2b8f0498da7ec51a8e9c7cc15da479d9c0ad2af1a691a2da88e"
+      "bytes": 48146,
+      "sha256": "25acd83962bf32928089e3fa72277300493417b2d7ba2776d040b30e013ef02b"
     },
     {
       "path": "androidx-material3/internal/DefaultPlatformTextStyle.kt",
@@ -398,8 +398,8 @@
     },
     {
       "path": "androidx-material3/internal/DraggableAnchors.kt",
-      "bytes": 9697,
-      "sha256": "af36df0eaee3a21e3c79c54672c22a40cbc14b918ba8a360678ffc44e33cd8c2"
+      "bytes": 8813,
+      "sha256": "ad0607f46488d115bd542d6dd7b9b37ad2bc3e844646a0bcb1cf8e96ad271af9"
     },
     {
       "path": "androidx-material3/internal/DragGestureDetectorCopy.kt",
@@ -422,6 +422,11 @@
       "sha256": "005fe56967bc7dc722cd824a5fd3c3092ae2d72bc06a1b3fde52c371f55b5aaf"
     },
     {
+      "path": "androidx-material3/internal/InteractionTracker.kt",
+      "bytes": 5304,
+      "sha256": "90313f1b1798382f6fd8822d4575f1407c18032599fd29d4f7cbad95d05d2d20"
+    },
+    {
       "path": "androidx-material3/internal/InternalMutatorMutex.kt",
       "bytes": 7095,
       "sha256": "155f594b0e69d059a5d6fe7fcccfff47dd25efe793a13a1077824af84b9466bd"
@@ -438,8 +443,8 @@
     },
     {
       "path": "androidx-material3/internal/LinearWavyProgressModifiers.kt",
-      "bytes": 45827,
-      "sha256": "219d396a3e923ab305cf99d61cf7c6d4870244bc0e10139224088dbc079e8121"
+      "bytes": 44976,
+      "sha256": "db7945b7a9787b1debb4aa5aaec151be1076becff740d5494b95608e30129462"
     },
     {
       "path": "androidx-material3/internal/MappedInteractionSource.kt",
@@ -457,14 +462,19 @@
       "sha256": "0df722caa3146d19043f7078be618caa3626d8ea80c7fa1eb3527bbd5ef03044"
     },
     {
+      "path": "androidx-material3/internal/NodeTransition.kt",
+      "bytes": 5624,
+      "sha256": "2d4a02c89989161be53ba74af9c2f7fd3bcdcc5f88cdcecee5789ea8accc8ba5"
+    },
+    {
       "path": "androidx-material3/internal/PlatformOptimizedCancellationException.kt",
       "bytes": 982,
       "sha256": "1a7d13395b43a38356116f49b30ca4606e5f85eba47b1e211e3bea50b676f1df"
     },
     {
       "path": "androidx-material3/internal/ProvideContentColorTextStyle.kt",
-      "bytes": 2421,
-      "sha256": "91a4ff3db287cb6aba4b8479b177c2cf2e9ee62a33a1aed346e49d030d45d00b"
+      "bytes": 3322,
+      "sha256": "e2fa297aaa48e9bb2abe7e9c69fd064138f594be72f6dfbd2e5eb75bc30dbead"
     },
     {
       "path": "androidx-material3/internal/ShapeUtil.kt",
@@ -488,8 +498,8 @@
     },
     {
       "path": "androidx-material3/internal/TextFieldImpl.kt",
-      "bytes": 89192,
-      "sha256": "6490160723b2e07790cbcae86db014b494aa45b4f5f13402ebfc5597d94b2253"
+      "bytes": 93461,
+      "sha256": "64e9d60fab475bc7e160600d19dd8ab563f147467710f40eb221897e298a5800"
     },
     {
       "path": "androidx-material3/Label.kt",
@@ -498,18 +508,18 @@
     },
     {
       "path": "androidx-material3/ListItem.kt",
-      "bytes": 84776,
-      "sha256": "a3efd1f692ba8dd96acf1f4b749b273414079a8ae1b3cb09b99b5c09f6c68f99"
+      "bytes": 90967,
+      "sha256": "1275ae7e73393bfbf73aa2bbefd26a334f7f34a49031fd28cedb89f00c0cf4c8"
     },
     {
       "path": "androidx-material3/ListItemDefaults.kt",
-      "bytes": 58735,
-      "sha256": "7148da3f6d803a9b59a7706970205705c333877a624b6e15948786a5b1e32edb"
+      "bytes": 59097,
+      "sha256": "29dad962af51fa4d38a5deee50b4a29b975e24ba90cc2433ca3db683f02ae44a"
     },
     {
       "path": "androidx-material3/LoadingIndicator.kt",
       "bytes": 30875,
-      "sha256": "7e1a8365a4e9c0309d4ca974130eb4721b49fb33b26dd8d27b6bde3e26c8d016"
+      "sha256": "8de4b04cf7ac499802cf3004be794bb6ec72ebcc1a9cd697035e0c5334576a56"
     },
     {
       "path": "androidx-material3/MaterialShapes.kt",
@@ -518,18 +528,13 @@
     },
     {
       "path": "androidx-material3/MaterialTheme.kt",
-      "bytes": 12385,
-      "sha256": "9dcf759d23217000822595f76021235c236a08ce4c8a71c3be38b69e3db628bb"
-    },
-    {
-      "path": "androidx-material3/MaterialTransitions.kt",
-      "bytes": 13244,
-      "sha256": "2787e583180711ff518e6ebe49c62f494f18e6c26841b6a89a0e19800e9f16fb"
+      "bytes": 12190,
+      "sha256": "28b6be777a43356920873fb94c603a375a410c68109864c83b2bb5dcc1498482"
     },
     {
       "path": "androidx-material3/Menu.kt",
-      "bytes": 103876,
-      "sha256": "872e32157d99f077a48e3dc85552341e7721f4945b3339c1ba5f72f74b444825"
+      "bytes": 105573,
+      "sha256": "909ae2bf611f875f3463a88f656ba0a5dff692c0cdb88f52db3f21ebe64dc311"
     },
     {
       "path": "androidx-material3/MenuDefaults.kt",
@@ -538,8 +543,8 @@
     },
     {
       "path": "androidx-material3/ModalBottomSheet.kt",
-      "bytes": 14108,
-      "sha256": "6b5f472e9cef3109f488562f396c8d6351406ad36424d03f877d5bc01b44741f"
+      "bytes": 14144,
+      "sha256": "93bddf0ef4e99200193ab77a622a1abf2b59d676d7e029f4c75b787a61140cf9"
     },
     {
       "path": "androidx-material3/MotionScheme.kt",
@@ -548,8 +553,8 @@
     },
     {
       "path": "androidx-material3/NavigationBar.kt",
-      "bytes": 33085,
-      "sha256": "25504d905f94172c3c3e553aa20b285b5166145c49ff448bada1d929962814d4"
+      "bytes": 33065,
+      "sha256": "39fc5bb5f4acd4fedad3fc4b6721e848c6245c9a79f93f69683b0ee2bcebfd67"
     },
     {
       "path": "androidx-material3/NavigationDrawer.kt",
@@ -558,8 +563,8 @@
     },
     {
       "path": "androidx-material3/NavigationItem.kt",
-      "bytes": 57729,
-      "sha256": "7140bb55e02490b16019d47b749385f85122917afd85d4795fc0912679c2fd64"
+      "bytes": 76976,
+      "sha256": "f655ec556cb82275f78391f832d8023af81d603d06c9c55199ecd5f25abf921b"
     },
     {
       "path": "androidx-material3/NavigationRail.kt",
@@ -567,9 +572,14 @@
       "sha256": "a9964532f667caa1dcfdd7bdc960411c4987ba3225a03b4d2909ef333ff77d1d"
     },
     {
+      "path": "androidx-material3/NavigationTransitions.kt",
+      "bytes": 12400,
+      "sha256": "74ab81384f9bf618755522952a3f940c0117a738a94c899ea1dbfc69c04456d2"
+    },
+    {
       "path": "androidx-material3/OutlinedTextField.kt",
-      "bytes": 34754,
-      "sha256": "0533b8112c3c89702c95b4f9f505978de8626fb98c22017d22a98725b817fd6e"
+      "bytes": 35314,
+      "sha256": "72411e95af2469890437a4b5e573eb487d7f6ded06fbab6d8644aebdc2ef22a8"
     },
     {
       "path": "androidx-material3/PrecisionPointer.kt",
@@ -578,23 +588,23 @@
     },
     {
       "path": "androidx-material3/ProgressIndicator.kt",
-      "bytes": 44734,
-      "sha256": "d8fc0fb57f963f651809736201002d322cf7c49c3fd4b401613a76513696263f"
+      "bytes": 44975,
+      "sha256": "63a3dd311d943b7bebc1c4170ea52b7b83670ac6f14264fb00839bd2bb307e9d"
     },
     {
       "path": "androidx-material3/pulltorefresh/PullToRefresh.kt",
-      "bytes": 37703,
-      "sha256": "871fc8e3c82feb5403b0735ee13e807f50c199cff29ca0498cf27afee7c58690"
+      "bytes": 37598,
+      "sha256": "a9158333e12e8a7b6e9b8b0ae05577c67b762f987ecd028b16df591dae790d89"
     },
     {
       "path": "androidx-material3/RadioButton.kt",
-      "bytes": 13190,
-      "sha256": "6a1eb283c6a56bcb2cd479207b1713292283a372d87f99f1e4f1af8b4bfeea9e"
+      "bytes": 12078,
+      "sha256": "496200d3990e8bc27ce7f8747e51da593ba20db26d5142380f12db7bad69e010"
     },
     {
       "path": "androidx-material3/Ripple.kt",
-      "bytes": 46651,
-      "sha256": "4b53b7ffb01ff48014cdc2f6af216c97f6463d5e25343d9db699ea4abb90bc00"
+      "bytes": 47207,
+      "sha256": "9e495df979dc16cefd21a72347929a0739ff4ca18a93bab72aece665f813815f"
     },
     {
       "path": "androidx-material3/Scaffold.kt",
@@ -608,18 +618,18 @@
     },
     {
       "path": "androidx-material3/Scrollbar.kt",
-      "bytes": 23913,
-      "sha256": "e86b1a9c5b1ce0f1ff3b8337b3780bcbe08bf33aa1470199d481fb53328f4651"
+      "bytes": 25323,
+      "sha256": "03048a8b095db6dd2cabf1023191a8c051f9fd8370565587e8e571232fa7642b"
     },
     {
       "path": "androidx-material3/ScrollField.kt",
-      "bytes": 22274,
-      "sha256": "871ffdfeea8af18b06f426335383779f625c6815fd7d248b8c7fe6a6c570ca5b"
+      "bytes": 29106,
+      "sha256": "01e0b1583155c8002384273b86de4922b5a9032d250a98b10e8a6b51be37904a"
     },
     {
       "path": "androidx-material3/SearchBar.kt",
-      "bytes": 191763,
-      "sha256": "421e325e5b94c59f1a90284eba912128f6e43dc1d211938b89bb37580da527f7"
+      "bytes": 198699,
+      "sha256": "7579e289ade435d3cdc559461f25fc4b6708f9a6a927bdea1199383e7593ef4c"
     },
     {
       "path": "androidx-material3/SecureTextField.kt",
@@ -628,33 +638,33 @@
     },
     {
       "path": "androidx-material3/SegmentedButton.kt",
-      "bytes": 38621,
-      "sha256": "583d4885ff0b474dc7a306fade295fcd1001ff2f4ef948780b9c607406b23002"
+      "bytes": 38597,
+      "sha256": "bc7603e5783e7fa8f221acef13c44b2207b9835b465493f26574bf40e984a1f5"
     },
     {
       "path": "androidx-material3/Shapes.kt",
-      "bytes": 18418,
-      "sha256": "a2e3730b1b09ffc682be9016f1770c414b517e9e0997359cc5098caedfd88753"
+      "bytes": 20508,
+      "sha256": "8168f9188a799e5d4c5c5246c65d5f06eda0317232343184f5a72801d68df7a9"
     },
     {
       "path": "androidx-material3/SheetDefaults.kt",
-      "bytes": 35145,
-      "sha256": "7efd37d50da1e404620ab8e3dac1bfb1dc15422aff896e6deaaa5382d688ef8b"
+      "bytes": 36146,
+      "sha256": "398ac117c26c479a3c69f685cd9afd528a44fe02a01497d2300fa3ba6d688fb1"
     },
     {
       "path": "androidx-material3/ShortNavigationBar.kt",
-      "bytes": 28683,
-      "sha256": "fcc43254a7045a68068fd7bd4a5bb2b1132471c38a4f029803dc307669380af9"
+      "bytes": 24630,
+      "sha256": "0d862a404e7d3c8230f47d2bb1b01ae1e7c32f26f4ba1f2d6e3a479215feddd0"
     },
     {
       "path": "androidx-material3/Slider.kt",
-      "bytes": 170630,
-      "sha256": "f49d4d5809ae32aab5e602c011a694bdd2357a7271bd71da67c5977c6b436619"
+      "bytes": 171138,
+      "sha256": "1934457d055b3fbf647a8377d958160005ff08f08591ce40859ed7a7da979be4"
     },
     {
       "path": "androidx-material3/Snackbar.kt",
-      "bytes": 25807,
-      "sha256": "8215a0e95333e392edc17d082ff6be259470dd4b5d9b36eae4056dd2d5ec0947"
+      "bytes": 25784,
+      "sha256": "af667ea38f6dfbd5103e12bb4f72b8d3af9abe31cdba96b14bc8daa984cb1a96"
     },
     {
       "path": "androidx-material3/SnackbarHost.kt",
@@ -664,7 +674,22 @@
     {
       "path": "androidx-material3/SplitButton.kt",
       "bytes": 67193,
-      "sha256": "30df4269cd5dbff9490dd44257648ea7b56447c28fdf71f8a66d463ea96990ca"
+      "sha256": "b41f95dfc8b9931287fcaef0c23b388da5f85a17736523b1834a525a157072da"
+    },
+    {
+      "path": "androidx-material3/style/ComponentLayoutStyle.kt",
+      "bytes": 16311,
+      "sha256": "759bde63c9a7a5fd479a89cfe6a9876c34c1a2216b9b1bf673df20c6881bbd34"
+    },
+    {
+      "path": "androidx-material3/style/ComponentStyle.kt",
+      "bytes": 1063,
+      "sha256": "c7b20dca55d6a54bd31b8ceb34b88ae64cca86da9925c833deb482b4ad06cdb6"
+    },
+    {
+      "path": "androidx-material3/style/StylePropertyFactories.kt",
+      "bytes": 3108,
+      "sha256": "7039bc3f26546d6fb11e96454127126bad63caf92fb4c6394cdd5d482e136de8"
     },
     {
       "path": "androidx-material3/Surface.kt",
@@ -678,18 +703,18 @@
     },
     {
       "path": "androidx-material3/Switch.kt",
-      "bytes": 31424,
-      "sha256": "fe82a452ef737ed9fbcfa1f56e5f636cb562aaa077994d3248974fba65796ab8"
+      "bytes": 37266,
+      "sha256": "f564069fb5daa3c0536bf14218068fe22e3522a951f44023c807dffecb5a0c6d"
     },
     {
       "path": "androidx-material3/Tab.kt",
-      "bytes": 17799,
-      "sha256": "29d1a0799bd5b87e19dc684c9ccd07f0be42339a55fb460f7d0847339db9974c"
+      "bytes": 20862,
+      "sha256": "c547ebec4ed144c785e73a62317291b508716c27ad26bf0c8906f69de4822f4e"
     },
     {
       "path": "androidx-material3/TabRow.kt",
-      "bytes": 65518,
-      "sha256": "2337bdcb87a1148721305c74fb5f45fd9c28b32df309f9a063592b3f36155f39"
+      "bytes": 65688,
+      "sha256": "180f458e1ff8184919354fa41b186dc600503b3b9c2baf23e3a3fdf647af6a25"
     },
     {
       "path": "androidx-material3/Text.kt",
@@ -698,13 +723,13 @@
     },
     {
       "path": "androidx-material3/TextField.kt",
-      "bytes": 43026,
-      "sha256": "a570e09df428774c82fc1f337bf80a636a9a3d6f4bf0949bc9ab937203ad9bd3"
+      "bytes": 39570,
+      "sha256": "72afe80a3013c5d4b76859f2ddd35dfc7788429b45dfc8b932261cf2e895a445"
     },
     {
       "path": "androidx-material3/TextFieldDefaults.kt",
-      "bytes": 129989,
-      "sha256": "eb9053185ce1ccf0e5199ced2b25e5ef950f64185e06626ceb10684038ae22e5"
+      "bytes": 128928,
+      "sha256": "b3a84a1dadef60db78f00e4d1432fb19e6f2fa56312f4877eb8758cc14704ee8"
     },
     {
       "path": "androidx-material3/TimeFormat.kt",
@@ -713,8 +738,8 @@
     },
     {
       "path": "androidx-material3/TimePicker.kt",
-      "bytes": 173173,
-      "sha256": "fcbe5eaa779d751b7c01f4ae51c1842a823e4c7d1da8f8576b14e3613d02eff9"
+      "bytes": 165696,
+      "sha256": "7a22bdc4e8e449bd89f7862f4b8e29ee378cad16042b78710f3f64c626715a71"
     },
     {
       "path": "androidx-material3/TimePickerDialog.kt",
@@ -723,53 +748,53 @@
     },
     {
       "path": "androidx-material3/ToggleButton.kt",
-      "bytes": 78867,
-      "sha256": "b43d58cf4d2e69098bc462dfbe444648f5fab1e414ffd1924116da505595f055"
+      "bytes": 78970,
+      "sha256": "e35153f1e95cdba2565dc4bbddacf1117b070866664b0a1f60a6f58896fc1f87"
     },
     {
       "path": "androidx-material3/tokens/AppBarLargeFlexibleTokens.kt",
-      "bytes": 1166,
-      "sha256": "cd6781646bc6c04e3641cb1974556fa7576996e756711479c8b01640c39e49fc"
+      "bytes": 1198,
+      "sha256": "2d09a7ac785c56c1bdfc92f9ffff907746157b1e2688d45ac9586c760a55fe61"
     },
     {
       "path": "androidx-material3/tokens/AppBarLargeTokens.kt",
-      "bytes": 975,
-      "sha256": "31a2e150d3d53250b757811df133cfcaf15d20fc3bb820cc4746871c405fc783"
+      "bytes": 1007,
+      "sha256": "bc97676c93f5d010fe6df452bc249972a860a8146b6a6f20026e1830123098cb"
     },
     {
       "path": "androidx-material3/tokens/AppBarMediumFlexibleTokens.kt",
-      "bytes": 1168,
-      "sha256": "9219f27235d7f49c5cd777acff0d7c8ee51ae1a70445b5873d0848c1c9bb8fc9"
+      "bytes": 1200,
+      "sha256": "6cf67004e606a01c769683e8b92bdf4e26891bdd4c15c433f01c92cd8267bd31"
     },
     {
       "path": "androidx-material3/tokens/AppBarMediumTokens.kt",
-      "bytes": 975,
-      "sha256": "a502dc5c7f392b40527017a0d9ec7e14b92971ee840ec239ca3888539625f745"
+      "bytes": 1007,
+      "sha256": "614b472a0b92c18c4ac78b2f388ca2c535c15011f4724041f11d9fdd43f34610"
     },
     {
       "path": "androidx-material3/tokens/AppBarSmallTokens.kt",
-      "bytes": 1064,
-      "sha256": "c27b71c51b688338bd800c10a49ee08bf5942a23fd9dbf04827ff6c6d51846a7"
+      "bytes": 1377,
+      "sha256": "02241da7a7350d2b47014525d129f1e48f7e582be66fea368a4aa7e73dea2e2f"
     },
     {
       "path": "androidx-material3/tokens/AppBarTokens.kt",
-      "bytes": 2061,
-      "sha256": "b184f78af0f4dd250b0ae2b12039971ecd16a9f25a36cddd9bb68b12099439cb"
+      "bytes": 2684,
+      "sha256": "78d16074eff1020c6c2c0bd1f3ab13767fd5936d79d7e4278b6c505e611bef03"
     },
     {
       "path": "androidx-material3/tokens/AssistChipTokens.kt",
-      "bytes": 3917,
-      "sha256": "8ea69b2b3996905eb6b447347746d143877ca588887077af80d84c2c77381fa5"
+      "bytes": 3979,
+      "sha256": "e770948222c814326134a0db87ec02f5efc399506db236408ce81969a67b9152"
     },
     {
       "path": "androidx-material3/tokens/BadgeTokens.kt",
-      "bytes": 1448,
-      "sha256": "b52b9f293c49b587c940ae2c618409b70d0886ee3760707a9e714cd633afb410"
+      "bytes": 1481,
+      "sha256": "f312744cf929ca0b2f5b2b55666090113e4c37cfa4481706d406e7ac84bdfe1a"
     },
     {
       "path": "androidx-material3/tokens/BaselineButtonTokens.kt",
-      "bytes": 5383,
-      "sha256": "d05d10a4ccde921fbec2f151c5e333d1ceb947a626dc3021ac1c302873fb447f"
+      "bytes": 5555,
+      "sha256": "02c73fd947c68aeb8826031515697a12306b37e29e8e14c0c85ad6f5d0a1bf73"
     },
     {
       "path": "androidx-material3/tokens/BottomAppBarTokens.kt",
@@ -777,49 +802,44 @@
       "sha256": "b95023384cbda19d40a6fde99eeeb279db240876e2cfdd8d0a200f0a4ff68125"
     },
     {
-      "path": "androidx-material3/tokens/ButtonGroupSmallTokens.kt",
-      "bytes": 967,
-      "sha256": "4b05b7ad848f0013b6d1610bb88f9ab2b64320ae548f53bbfd22d5f64a63690e"
-    },
-    {
       "path": "androidx-material3/tokens/ButtonLargeTokens.kt",
-      "bytes": 1779,
-      "sha256": "2f7a093a4d05c0156f85319ea3cb1d3937b467fad2f542c9f03819bbdd9a7226"
+      "bytes": 1961,
+      "sha256": "74a2a73912a83d933b91aa347dba949a9c29ba64bef069f3c8458cd5b6177215"
     },
     {
       "path": "androidx-material3/tokens/ButtonMediumTokens.kt",
-      "bytes": 1770,
-      "sha256": "1d16feacb9799c8aba53d58a8f4f6f2f5559223ac019aeb0c321dfcd62150f5d"
+      "bytes": 1951,
+      "sha256": "d52514e456fd09a9e40cf392c72f3781d93a5592f9321244ccc81adec57b0015"
     },
     {
       "path": "androidx-material3/tokens/ButtonSmallTokens.kt",
-      "bytes": 1770,
-      "sha256": "b69bac18f0d6cb6682e8b84f551105cd0d2d485170ff7b47334c78440977976a"
+      "bytes": 1950,
+      "sha256": "49e235394fff38bea83077659fd949f5e0ceecc794125e72380df133688d3518"
     },
     {
       "path": "androidx-material3/tokens/ButtonXLargeTokens.kt",
-      "bytes": 1781,
-      "sha256": "2cfbb3ec68847070815bc7614c3d6e6d9bccf38805625718da9a1c50a22090a9"
+      "bytes": 1963,
+      "sha256": "85da61c995c06e2ee056b678e268493e26d2efdd2780735918021e29edcb6842"
     },
     {
       "path": "androidx-material3/tokens/ButtonXSmallTokens.kt",
-      "bytes": 1771,
-      "sha256": "52faa424719f9a840a250ff3da189aaf5c1b8f3907f3bcf068752246e1bd685c"
+      "bytes": 1912,
+      "sha256": "2b2bcfa7919a8a87bf20544d8ce0ec396cc3e3e6db9f21ef3624d898a2bed84d"
     },
     {
       "path": "androidx-material3/tokens/CheckboxTokens.kt",
-      "bytes": 5145,
-      "sha256": "0ef211982f2719e7efa43f2c859141c6eb55261b82f142cd2fd740b60209dc50"
+      "bytes": 5191,
+      "sha256": "5f270102303db6b3ec7cf0358c80d1d502b99b930ced46e282485ef610159e23"
     },
     {
       "path": "androidx-material3/tokens/ChipsTokens.kt",
-      "bytes": 3521,
-      "sha256": "2b2a4dedec98b42017ac89cea5a1e6a505fdc9ce27560abf83ca6219bbdd9dec"
+      "bytes": 4742,
+      "sha256": "04305c5196bcb6761f60742265500fe731950b36c03c311a31a687099813c5d2"
     },
     {
       "path": "androidx-material3/tokens/CircularProgressIndicatorTokens.kt",
-      "bytes": 1390,
-      "sha256": "19fa92975b296b5bc0a3f22ab533619c67e9747cd665e239eb4f88fcb98c013c"
+      "bytes": 1425,
+      "sha256": "401d9a5bf9dc5f39049474b1e999cfe8201f87d9d7a18616619f0eed9fb1e899"
     },
     {
       "path": "androidx-material3/tokens/ColorDarkTokens.kt",
@@ -833,13 +853,13 @@
     },
     {
       "path": "androidx-material3/tokens/ColorSchemeKeyTokens.kt",
-      "bytes": 2760,
-      "sha256": "3b28b50df102ebd8382c7e6b55e43ac5ee2ab29b3958fc7e73561763a7fd71f4"
+      "bytes": 2761,
+      "sha256": "5c88c862366df4bd057f9166c726e75bf042fa124969bfed4366b642b0729593"
     },
     {
       "path": "androidx-material3/tokens/ConnectedButtonGroupSmallTokens.kt",
-      "bytes": 1254,
-      "sha256": "f3d275b1d47624356f8794a6cb3fbb1dc8574e5237d5295f3403475f88281281"
+      "bytes": 1305,
+      "sha256": "c4bb3002246ac8410d5178a78cad830f021e908dbfe4309781043d0045cd756f"
     },
     {
       "path": "androidx-material3/tokens/DateInputModalTokens.kt",
@@ -848,218 +868,283 @@
     },
     {
       "path": "androidx-material3/tokens/DatePickerModalTokens.kt",
-      "bytes": 5375,
-      "sha256": "f3f7d43cafd3769803283fcf77f01da2106b25acfbc0a9debfe46ad2dcfb14d5"
+      "bytes": 5426,
+      "sha256": "f1640c217e49724b3e4bb5afb3df7d1edfd60bae907d403dfa70554e78077de1"
     },
     {
       "path": "androidx-material3/tokens/DialogTokens.kt",
-      "bytes": 2126,
-      "sha256": "40a1599a7d774d801c8e244eb665382f43e3204fc07a4dc3faf4e2c6044ee30b"
+      "bytes": 2159,
+      "sha256": "9820c36b9d988f8587527e09e58509e9ecfe9ed2d42c0871b6e643976762a2c6"
     },
     {
       "path": "androidx-material3/tokens/DividerTokens.kt",
-      "bytes": 954,
-      "sha256": "3e4729399cfdc37d2f44ea9ffc2336ac7c80e8479ed012f5f9e52d1f9c7f7826"
+      "bytes": 987,
+      "sha256": "51d29fa6c8e7c843903e77050d94af1a35b46812c6702977f79b1f5119320458"
     },
     {
       "path": "androidx-material3/tokens/DockedToolbarTokens.kt",
-      "bytes": 1424,
-      "sha256": "bf7437f75df1d62bf1da8910eb55e66a94290cc86bebca7eef5eea150cb98444"
+      "bytes": 1397,
+      "sha256": "74b5de0f894f38872348de169c52ed312f39d48f8ea399cb15fd41a282f6cd02"
     },
     {
       "path": "androidx-material3/tokens/DragHandleTokens.kt",
-      "bytes": 2102,
-      "sha256": "db2e9fe7d860ce7650978a2d5a95b628bc877045dedd2d457f9f19542744fb6a"
+      "bytes": 2187,
+      "sha256": "417652aaf65a7f2dce9c8594804292fcb82265704b0f95f002a4a53b83b878df"
     },
     {
       "path": "androidx-material3/tokens/ElevatedButtonTokens.kt",
-      "bytes": 4390,
-      "sha256": "4cff9fca4f66e2627d8845873b74b2bcf14eadc50d50fae918869cdbb7db6545"
+      "bytes": 4528,
+      "sha256": "e0fc2b8d4bd2d846af40f7f38654f61e43f58791c6251cf814c70b1a4723050d"
     },
     {
       "path": "androidx-material3/tokens/ElevatedCardTokens.kt",
-      "bytes": 2031,
-      "sha256": "d5640de0fc99b0c9bd883c3282c30a15cac66af5b6d3877ef7ee2dc3a8289e3d"
+      "bytes": 2071,
+      "sha256": "6e21006748d18ad1f73e91cda3a41bef5602f01564690750101155bf987f383d"
     },
     {
       "path": "androidx-material3/tokens/ElevationTokens.kt",
-      "bytes": 1243,
-      "sha256": "b0613cc2c1e30fb62da126f82f5870f7231e3cf4117f36132e466e1827de0a3c"
+      "bytes": 1244,
+      "sha256": "a0ea0ba43cb8d895e2bbf49c9ab35e768a71884d0c20770822692f3c73197bb2"
     },
     {
       "path": "androidx-material3/tokens/ExpandedListTokens.kt",
-      "bytes": 1595,
-      "sha256": "af92ceb8db96cad935d62a00369c1ac0b67a418bd60d6d942750561ea1455dab"
+      "bytes": 1614,
+      "sha256": "e46bb475a8111a24bec1d51ce849f6c6aa3b3992c8dca89fec9e2f9e8dd5709e"
     },
     {
       "path": "androidx-material3/tokens/ExpressiveMotionTokens.kt",
       "bytes": 1355,
-      "sha256": "deefcefc93405c69445071b40e4d9894458bb20cff18b805192c90aea5ba6c73"
+      "sha256": "08f24c1c36e45903e1037ba999474c50488ec57a9b14db2516a2c3197fd15be2"
     },
     {
       "path": "androidx-material3/tokens/ExtendedFabLargeTokens.kt",
-      "bytes": 1303,
-      "sha256": "b8c61d7bbe0e63dd72ea0c9ad327d57d2ac6f125cabfd612be2cc6726ac1e013"
+      "bytes": 1447,
+      "sha256": "b3c5a651f0193f4244d15c60b5383d48c180f120572aff4517424f78404ea20f"
     },
     {
       "path": "androidx-material3/tokens/ExtendedFabMediumTokens.kt",
-      "bytes": 1354,
-      "sha256": "828e00f3899a21855b4963647e85a497237bdc7ba75394561eb94566f778c1ed"
+      "bytes": 1449,
+      "sha256": "2a608d2908e3d8edcfb7c518e4fc0e4410bb40f65be61d47872cafb5847e827c"
+    },
+    {
+      "path": "androidx-material3/tokens/ExtendedFabPrimaryContainerTokens.kt",
+      "bytes": 2151,
+      "sha256": "82883f1eb64be6bddeca30d74792d1f65737dbf1ca406ea2b6ce2e54bfef7f69"
     },
     {
       "path": "androidx-material3/tokens/ExtendedFabPrimaryTokens.kt",
-      "bytes": 2933,
-      "sha256": "2d6890ee1ac67b2b661e463f80435c65b50588a1f6a14cac12fae3339714fc14"
+      "bytes": 2061,
+      "sha256": "a9a98102c293fd73d8e897e58d3fbd1b7889710ca8c21ef498e1fc72c003d7a8"
+    },
+    {
+      "path": "androidx-material3/tokens/ExtendedFabSecondaryContainerTokens.kt",
+      "bytes": 2171,
+      "sha256": "72ec779e55109415b2cbe85547677b688e3415c7ea2bbbc689914ba0b5b51a16"
     },
     {
       "path": "androidx-material3/tokens/ExtendedFabSmallTokens.kt",
-      "bytes": 1297,
-      "sha256": "6cc5069d5496922afbb6a8108069d7c95c0d41885a07a221fbfb630f3faf4f3f"
+      "bytes": 1571,
+      "sha256": "a727b44901e1d78cefe94473c574ba0f8c04a19becc54fd27a5a68a943122279"
     },
     {
       "path": "androidx-material3/tokens/FabBaselineTokens.kt",
-      "bytes": 1128,
-      "sha256": "481552f1e35f77b27cb81bfd78fa8c6552a9efb29d4fa603f75d67132e0a2414"
+      "bytes": 1160,
+      "sha256": "c4d4884b32409bf495f846130a526f8bf2f05b0bf9c48e4a45068dcdae62731f"
     },
     {
       "path": "androidx-material3/tokens/FabLargeTokens.kt",
-      "bytes": 1130,
-      "sha256": "b00772754ecd8d9a91eafe3e3bd86f574b725984beced2d91bfb32da1b753c63"
+      "bytes": 1162,
+      "sha256": "da14e534d0dbb016361211645a911fd0af3bc9ac0ddd0deee795706835bb0dcb"
     },
     {
       "path": "androidx-material3/tokens/FabMediumTokens.kt",
-      "bytes": 1181,
-      "sha256": "49888769965e3fe97d91d445ee8c66ad7b50f163fdd3dd91f0aa79fc76e8604b"
+      "bytes": 1167,
+      "sha256": "94706fabdac9941586897f858c13d90f4b08111316732e629a24c28e0b6cd9c7"
     },
     {
       "path": "androidx-material3/tokens/FabMenuBaselineTokens.kt",
-      "bytes": 2125,
-      "sha256": "25ff6dd124479cf08895b033ad4feba7b88d5f1bd67d669cb542ba6f1bf676ab"
+      "bytes": 2317,
+      "sha256": "7cc26ca70d7817e251fc15e409f9dfa231c7450af4e8a18a0ea00847af4e1e63"
+    },
+    {
+      "path": "androidx-material3/tokens/FabMenuPrimaryContainerTokens.kt",
+      "bytes": 2140,
+      "sha256": "5eec86cee66c6e6694078b9cc6ecc8d06faa1733664ef1e82ac68702b9afe063"
+    },
+    {
+      "path": "androidx-material3/tokens/FabMenuSecondaryContainerTokens.kt",
+      "bytes": 2160,
+      "sha256": "f5d6e4d6ef1ba084d9f0bda4204f3f0d537db0b3237d0677398b0548d8688322"
+    },
+    {
+      "path": "androidx-material3/tokens/FabMenuTertiaryContainerTokens.kt",
+      "bytes": 2150,
+      "sha256": "fd791ef3c7f1c672898a8a848042adf32278941e2e055ccc45296c94126999de"
     },
     {
       "path": "androidx-material3/tokens/FabPrimaryContainerTokens.kt",
-      "bytes": 1694,
-      "sha256": "b54af888659e9f397b5a42332ac1d15d271b2cce6452a71f58d39728f05aa2d1"
+      "bytes": 1726,
+      "sha256": "1b3328ff1be9e25da4bd625fdb104775650d7dce2526535d8ed5f2d949335e9d"
+    },
+    {
+      "path": "androidx-material3/tokens/FabPrimaryTokens.kt",
+      "bytes": 1672,
+      "sha256": "0371f7ce689be1fb2aa93a69cddabadfc61a97b670d3fde588b58d9a8512ec56"
     },
     {
       "path": "androidx-material3/tokens/FabSecondaryContainerTokens.kt",
-      "bytes": 1706,
-      "sha256": "3b805c60f71691812674a01dab227259315bd0e7d7996dc830df3da0dd292242"
+      "bytes": 1738,
+      "sha256": "76c29225552e17159d6d8ebbd33c55678c00f832b7abcb06c67b6c0cb8123d16"
+    },
+    {
+      "path": "androidx-material3/tokens/FabSecondaryTokens.kt",
+      "bytes": 1684,
+      "sha256": "20da3b90f90ffa488b8f2c5788bb4aa944b2f436d1764bfc84b67dd51d829fab"
     },
     {
       "path": "androidx-material3/tokens/FabSmallTokens.kt",
-      "bytes": 1126,
-      "sha256": "6dff0ad15397f9f91ede2f664232d2837da39b919b13926c5e13a486a496a060"
+      "bytes": 1158,
+      "sha256": "d09015baeda3fd76f1ece9f5d19c06d57333f25eb7cfe8399bcb482404cf9210"
+    },
+    {
+      "path": "androidx-material3/tokens/FabTertiaryTokens.kt",
+      "bytes": 1678,
+      "sha256": "0700d32c7e17ac85e2970b689ee711da616b768041659d5dea32c11c8e959ecf"
     },
     {
       "path": "androidx-material3/tokens/FilledAutocompleteTokens.kt",
-      "bytes": 7449,
-      "sha256": "e3c23e79aa9f2a4698b5324a1d19fd9f2dbb8338ac4a835e2259e7c43798c12b"
+      "bytes": 7072,
+      "sha256": "4afafe798e043e4d8d783b80c2b484b07e3b6f224ec4c1c94ce868f58d40d6c6"
     },
     {
       "path": "androidx-material3/tokens/FilledButtonTokens.kt",
-      "bytes": 4459,
-      "sha256": "7612e40587f9fa987a817ddd9a89c424da4e5b91edbe850bd3812156c6ee9e33"
+      "bytes": 4599,
+      "sha256": "1304804694398adc8cf4efee7bb9bdf46af147a080ff8106a3a1583cbe3c2798"
     },
     {
       "path": "androidx-material3/tokens/FilledCardTokens.kt",
-      "bytes": 2040,
-      "sha256": "554b4a7bd95dcb7636b1795a403099725d89847215ef8363920f9ec08d8b0c39"
+      "bytes": 2174,
+      "sha256": "4b1804c51d34371b4095649f6b85ec0ddba0d243098a683f08121a3750f7a94f"
     },
     {
       "path": "androidx-material3/tokens/FilledIconButtonTokens.kt",
-      "bytes": 2460,
-      "sha256": "1ccee7f721e8414f5035ea023d563a21a730f339355b92f6e38bff6cb25a264b"
+      "bytes": 2508,
+      "sha256": "9cfd9c0c926cadd2ca5391baf1f0d1832e098c91d54ccec1dfc82fae753b9b3e"
     },
     {
       "path": "androidx-material3/tokens/FilledTextFieldTokens.kt",
-      "bytes": 6878,
-      "sha256": "3cceaa2d42662fbd200b1ed543de1abfd5e727baade052ab446e35669350cc11"
+      "bytes": 6960,
+      "sha256": "5f2bfc28723835fded355c4311ec5655fc4f4c8dbbe5996c589d44486a221e9d"
     },
     {
       "path": "androidx-material3/tokens/FilledTonalButtonTokens.kt",
-      "bytes": 3028,
-      "sha256": "9887aa0fa5ee457e33c1bb428a5ef27fd7e0ab6319186f42f2c103d15e36e2a7"
+      "bytes": 4755,
+      "sha256": "d0c3a08254a6bbf53da22a0049452ff208f639ee16e95fb75c179e7102600a01"
     },
     {
       "path": "androidx-material3/tokens/FilledTonalIconButtonTokens.kt",
-      "bytes": 2548,
-      "sha256": "ecced6e7cb57f0a47726585902db0768d7a927a78e51527ea0e97b237f854b94"
+      "bytes": 2596,
+      "sha256": "a3324c165b57a45bfcb0485f9b9081e3f95e4937559b4b3df66e5f6483d1d695"
     },
     {
       "path": "androidx-material3/tokens/FilterChipTokens.kt",
-      "bytes": 7843,
-      "sha256": "6a718caa30f5ce889889bb20eae01f9fa9bf2400c36c1c8d8856b1dedc95a61a"
+      "bytes": 7919,
+      "sha256": "13c9af4c2e692c3eabb0486addf355fd4b8e0217ae7bd4bbc1ebe2482580ee40"
+    },
+    {
+      "path": "androidx-material3/tokens/FloatingToolbarFabTokens.kt",
+      "bytes": 2264,
+      "sha256": "39fd493c4237ed1000fc6a2c2c0617619d60c37789286d2fa3d9b978295804e6"
     },
     {
       "path": "androidx-material3/tokens/FloatingToolbarTokens.kt",
-      "bytes": 2106,
-      "sha256": "1c1485693112cdf4012fa78f4d44f48d3c1c0fd72aa9e3f727f54160b4c3271f"
+      "bytes": 1776,
+      "sha256": "625f3204feed17afddaefa239ec14230bf1813b304b1c8785aebbb2bde9f039d"
+    },
+    {
+      "path": "androidx-material3/tokens/IconButtonLargeTokens.kt",
+      "bytes": 2209,
+      "sha256": "8815a11ed3e1ddc366f17043fc9d7ac396db425d3a44babff50d73115521768a"
+    },
+    {
+      "path": "androidx-material3/tokens/IconButtonMediumTokens.kt",
+      "bytes": 2201,
+      "sha256": "a1012a4db956011496fc7a175059b03e7cbc52d0c2840b991d692949dcff8d9e"
+    },
+    {
+      "path": "androidx-material3/tokens/IconButtonSmallTokens.kt",
+      "bytes": 2199,
+      "sha256": "74cad9c2d1a7c074e16d62c9e2f88e341ad793262a5f207d9cf729ffccacae8f"
     },
     {
       "path": "androidx-material3/tokens/IconButtonTokens.kt",
-      "bytes": 2047,
-      "sha256": "dd95472ffbbd321e72c6417ac31e6afa27ec1391efb79aacd96daeb137c7d05e"
+      "bytes": 3967,
+      "sha256": "c440d7bb93eaf60eaa0110f9749954c67c45d999f752754218b58de2f8232393"
+    },
+    {
+      "path": "androidx-material3/tokens/IconButtonXLargeTokens.kt",
+      "bytes": 2211,
+      "sha256": "4dccf6882b44f37bf2adadaea6d4a3cda65d423fee0f17245fafcf56c9705c45"
+    },
+    {
+      "path": "androidx-material3/tokens/IconButtonXSmallTokens.kt",
+      "bytes": 2198,
+      "sha256": "91ba924e65347c0b4e518a928433b7aa1e1bf8b26f654f21fa3222a2efe4e746"
     },
     {
       "path": "androidx-material3/tokens/InputChipTokens.kt",
-      "bytes": 6341,
-      "sha256": "5592a6e747c423b9e8c82a4ab3eeb07383fb925288519687bad2c0d13c999b15"
-    },
-    {
-      "path": "androidx-material3/tokens/LargeIconButtonTokens.kt",
-      "bytes": 2063,
-      "sha256": "587f924a12c4a348c71c9ab2b1f94d39e5fa9ba03c8969362c46c50b997510e5"
+      "bytes": 6417,
+      "sha256": "e1b7dd7e553262fee61f3011be275c113f8d54f830d2b33c52ab79eba77e5048"
     },
     {
       "path": "androidx-material3/tokens/LinearProgressIndicatorTokens.kt",
-      "bytes": 1657,
-      "sha256": "43c6931eb19698ce8bc1b520882bae4d08e1bb1f7228a054664fac4090858f71"
+      "bytes": 1710,
+      "sha256": "5e3cb812626bb97639388cf7b218bb1b9c23dde261fa87251cf29159dd7fd3d7"
     },
     {
       "path": "androidx-material3/tokens/ListTokens.kt",
-      "bytes": 12620,
-      "sha256": "bc69140567eaa2780a9d945ef7b7e299e92214b9434a9b566708ac46e31bc463"
+      "bytes": 12939,
+      "sha256": "54adf1427e2af74f2a3eb3f56dd0d4b88814603efe265364bb11949b61ac6bbf"
     },
     {
       "path": "androidx-material3/tokens/LoadingIndicatorTokens.kt",
-      "bytes": 1438,
-      "sha256": "58624ed41af880124a8c27055a56cc0c3694594bf1b12ea8c2fb1234db24b0cf"
+      "bytes": 1471,
+      "sha256": "f2d8b067c03f8be0856ea05955e676b6dff37ed649aad866ccf0cb53690bf085"
     },
     {
-      "path": "androidx-material3/tokens/MediumIconButtonTokens.kt",
-      "bytes": 2054,
-      "sha256": "28f86ffc80ed10c93924ab7b62f7120269625fd48ffa168910310fa66e16f2ba"
+      "path": "androidx-material3/tokens/MeasurementTokens.kt",
+      "bytes": 2189,
+      "sha256": "f8ca32b8054615608c11e0fd610e07f8ccc68f70d72a7fc1f111ce960692b245"
     },
     {
       "path": "androidx-material3/tokens/MenuTokens.kt",
-      "bytes": 1611,
-      "sha256": "3accb63fef4e6d12477bdd5b2f77c776740ec79e0a8c765a3547305e6bcd846c"
+      "bytes": 1075,
+      "sha256": "1891bc790fc9a2ee62acae515e32ddd703cbdb4ba0bee7d228b7a9e7ecbe1763"
     },
     {
       "path": "androidx-material3/tokens/MotionSchemeKeyTokens.kt",
-      "bytes": 1059,
-      "sha256": "66a63f46bde19c92e671d2edc107e74abc7268abffc6037d4f51f03a4fe1ee9e"
+      "bytes": 1366,
+      "sha256": "8a142ccb8e26074faee86466fc42c20ec47bd9c2358a0df0d891ec1e8926f417"
     },
     {
       "path": "androidx-material3/tokens/MotionTokens.kt",
-      "bytes": 2669,
-      "sha256": "58bf152e5f81d8bcb80f1475a2e3c54535873245f41d005ab5c797cdd5dc6ebc"
+      "bytes": 2670,
+      "sha256": "fd72d64082389197bb25fcda8c44ea6e129ae5aec22df77e84634c666644f49b"
     },
     {
       "path": "androidx-material3/tokens/NavigationBarHorizontalItemTokens.kt",
-      "bytes": 1175,
-      "sha256": "909f9fa73a0d4df5b81607c3740ae60855f96c791c94ed9198ef942befd3c0c7"
+      "bytes": 1379,
+      "sha256": "cf3e2c187f604a9b2df83d9343435d1369a1bee32220100cd9819103630fedfd"
     },
     {
       "path": "androidx-material3/tokens/NavigationBarTokens.kt",
-      "bytes": 2226,
-      "sha256": "9122765b9afe35e9dc8177416c789146ace27fc0c1d54cded31531bae7ba09b0"
+      "bytes": 2198,
+      "sha256": "ffafb3f99a5b0577fc5d908015a7c052616a19da9571a2e83491792530088ff3"
     },
     {
       "path": "androidx-material3/tokens/NavigationBarVerticalItemTokens.kt",
-      "bytes": 1158,
-      "sha256": "6ed401ca1cfb22e9c42ff2721b358477952051a70e414163c57fdea350b822a3"
+      "bytes": 1343,
+      "sha256": "d56f6a91a8874b8156b2f85509b3bbdc72445d358ac8c4f18fb55d09e596a18d"
     },
     {
       "path": "androidx-material3/tokens/NavigationDrawerTokens.kt",
@@ -1068,123 +1153,123 @@
     },
     {
       "path": "androidx-material3/tokens/NavigationRailBaselineItemTokens.kt",
-      "bytes": 1621,
-      "sha256": "d42b05316d9f3dd91d6cd7408f94d833f41e1b4b890e07d5e042d84d00d115a2"
+      "bytes": 1839,
+      "sha256": "9b32dcc7efb0a8fc2f290448d240bccc3e4a4f2bd4fa205129f9a3d2efa5b63b"
     },
     {
       "path": "androidx-material3/tokens/NavigationRailCollapsedTokens.kt",
-      "bytes": 1492,
-      "sha256": "544ca112073d1a07c36700bdabb33170e2973d544090ce1d69ea60a1494ab532"
+      "bytes": 1472,
+      "sha256": "f4e149d66fc9929f07ce76badbbd10cda255df9779bba3c3606eff6ff6f8e602"
     },
     {
       "path": "androidx-material3/tokens/NavigationRailColorTokens.kt",
-      "bytes": 1960,
-      "sha256": "1e75bbbdfd5e349da0d69b56d135568203b6c771c9c5d8052afefde5938877ee"
+      "bytes": 1993,
+      "sha256": "30c88fd62f68faddb19595b772cd03a5229bac9b83e5c8ba7d7f6895e097c5fc"
     },
     {
       "path": "androidx-material3/tokens/NavigationRailExpandedTokens.kt",
-      "bytes": 1628,
-      "sha256": "d090f4e5e99e2b404e6a1a2724d8bc43dac3db972728860d0fe77a337dda3f28"
+      "bytes": 1677,
+      "sha256": "cf71d80c20f77db3a92686410751d99c9e0e01ac29fa97ea3162ee5e6300ed12"
     },
     {
       "path": "androidx-material3/tokens/NavigationRailHorizontalItemTokens.kt",
-      "bytes": 1416,
-      "sha256": "d45c4cf6d9d9d7e643fe7ef1fe5f333ccb72152fd845d4f79808dde08917427a"
+      "bytes": 1353,
+      "sha256": "66a51cdc74a191a1a1b84aafee3615e353f42cc3067cbdc287259cf3e5707fb7"
     },
     {
       "path": "androidx-material3/tokens/NavigationRailVerticalItemTokens.kt",
-      "bytes": 1405,
-      "sha256": "b9e13bcdf3b1614079cfb08265a36bbd4628c3d30b0db29cf29d270c6d5f532e"
+      "bytes": 1423,
+      "sha256": "27f4dae2a1e467118a30357d4a38b490a5d08197afe187e2b21d0998038af671"
     },
     {
       "path": "androidx-material3/tokens/OutlinedAutocompleteTokens.kt",
-      "bytes": 7176,
-      "sha256": "00c534962f3e9c7db17ab2c328217c6df65a8a70319a5f89834408e524598edb"
+      "bytes": 6810,
+      "sha256": "0bba869336425f7e9dfb4b646383aa26f931ffdb19219bb6c183ca247febbb9d"
     },
     {
       "path": "androidx-material3/tokens/OutlinedButtonTokens.kt",
-      "bytes": 4784,
-      "sha256": "cecb8a34196396158d4e62f394fc1f1f95852f4cfe8e5b29d902b1c179d74401"
+      "bytes": 4925,
+      "sha256": "e1a1f93cc94a15a8b2593d3929648bf18680705c4dab6c65b4d7436983dc578f"
     },
     {
       "path": "androidx-material3/tokens/OutlinedCardTokens.kt",
-      "bytes": 2485,
-      "sha256": "c2855b47d4cb38648542400f2d13d77c8e6ddd45ff2fdb7a2b1e1ed319840fee"
+      "bytes": 2620,
+      "sha256": "83d7376a4f3bef106db7ad207785603b3db422d67c5069aafa18ece3222a8470"
     },
     {
       "path": "androidx-material3/tokens/OutlinedIconButtonTokens.kt",
-      "bytes": 2754,
-      "sha256": "e30561f8543138086542bdec6b80c079f5451c5ddc3135cb6f78a66c573f0953"
+      "bytes": 2802,
+      "sha256": "eec31df61370e61b36450b5720459d154a9cec8715be2aec8e75cb7fe25f86c0"
     },
     {
       "path": "androidx-material3/tokens/OutlinedSegmentedButtonTokens.kt",
-      "bytes": 3535,
-      "sha256": "0004ab2f8287206fe107704a6966cd4f123901d36184e24b67673e998ccdf4c3"
+      "bytes": 3683,
+      "sha256": "aa56e9e2d5534dbe12fd38eda93670a019afdbabc0883d01df929d528d25f3ce"
     },
     {
       "path": "androidx-material3/tokens/OutlinedTextFieldTokens.kt",
-      "bytes": 6597,
-      "sha256": "04ffa7424f96b8ad0e82dfcf2bfbeb122a509c5b26478633ce56077018863fa6"
+      "bytes": 6587,
+      "sha256": "58b0695e06c4be411368a99c5ae6af993ddcd99967a364659a07a5c2bdc12162"
     },
     {
       "path": "androidx-material3/tokens/PaletteTokens.kt",
-      "bytes": 9046,
-      "sha256": "e0ddff484f0fd99e7d522afcfc7cd0eb0b38e35afac49711bda5f66ae1ef8bc2"
+      "bytes": 28083,
+      "sha256": "8d4cab3821932d20d4dec19adac671b3fe13db2391fb180d5234d228974308b6"
     },
     {
       "path": "androidx-material3/tokens/PlainTooltipTokens.kt",
-      "bytes": 1084,
-      "sha256": "e8bd62f82c4be1a560aa6508877b66b74629b0d1ab57a6eb6bbd82fd16600754"
+      "bytes": 1836,
+      "sha256": "f232add270e6024246d778d586891840e6d23ebd16098c0074c954fb39af6f59"
     },
     {
       "path": "androidx-material3/tokens/PrimaryNavigationTabTokens.kt",
-      "bytes": 3318,
-      "sha256": "4aaa987e35e573287909ffda53c13cceb5f43e1fc95fc1e3056b295d897ce957"
+      "bytes": 3528,
+      "sha256": "f20eccd3bafae13833614249220a67fabc24be0052ea5e8f26719fabd66ada6a"
     },
     {
       "path": "androidx-material3/tokens/ProgressIndicatorTokens.kt",
-      "bytes": 1279,
-      "sha256": "6e576f0947414aee1bcf35bd291c52facc5dbcedf8ab80947aea14dd05ab2bdc"
+      "bytes": 1298,
+      "sha256": "577d3d03a629c711c3c96d8abe8b1aad22b10438227455ebf96c7e1d0684eb2d"
     },
     {
       "path": "androidx-material3/tokens/RadioButtonTokens.kt",
-      "bytes": 2047,
-      "sha256": "6b29406301b2f20d5fd83fb740850e77a048422992577763d8d40deebd6031be"
+      "bytes": 2094,
+      "sha256": "b9ac63ab1078e17916a425f3fba10c3c6d6adbfc96b836345c865682e32e4fa1"
     },
     {
       "path": "androidx-material3/tokens/ReorderListTokens.kt",
-      "bytes": 1690,
-      "sha256": "561c1b8e69013a79a6c7a5e38ed82fd4004818b86da4197090e0233ae9bdf188"
+      "bytes": 1724,
+      "sha256": "7eee3ee25956554afd5110b3dbbf0c80c066323245e3bfb981c1fceb75d2f494"
     },
     {
       "path": "androidx-material3/tokens/RevealListTokens.kt",
-      "bytes": 1679,
-      "sha256": "0f5d624d15d68375122cbbcf19c5cdbd9f814ccddcb5dea91d70ced5e6a4ff2c"
+      "bytes": 1698,
+      "sha256": "cf20e384ca995fc3d3d2b6a11f95f8bcf31c0699cffc9e3eb2dd4e2d0c66078a"
     },
     {
       "path": "androidx-material3/tokens/RichTooltipTokens.kt",
-      "bytes": 1926,
-      "sha256": "1684bc6056f48ca294dde6234ae4b9d4dbbf83cef3d2d0208e71fc48b3052dfe"
+      "bytes": 1959,
+      "sha256": "108770410a1fb7ede8e7b252d0a2ba456b9b1df9df24473866042b80834fd1a2"
     },
     {
       "path": "androidx-material3/tokens/ScrimTokens.kt",
-      "bytes": 878,
-      "sha256": "820fde7f74bef2738b89e152c7a695d2946ccff084bb7c12b1e4dce8cc5e6f3c"
+      "bytes": 918,
+      "sha256": "6af6ae53613d4d51e80552345f015b70ae51ea205a9562990cd77c8717eebb2f"
     },
     {
       "path": "androidx-material3/tokens/SearchBarTokens.kt",
-      "bytes": 2214,
-      "sha256": "faa48c158a10ba59caa9bcdb44aa1849a75d34780666f5b92b525e83bddb8870"
+      "bytes": 4127,
+      "sha256": "5e504a527a7ee5ccbc65483ee2a813ba236b478b29e556bf5742ffae32b33cab"
     },
     {
       "path": "androidx-material3/tokens/SearchViewTokens.kt",
-      "bytes": 2084,
-      "sha256": "94e34b9966feea11cee453bc1b569162376837de6b9d6b4dbf9f0eaf5e2cd3ce"
+      "bytes": 3423,
+      "sha256": "1428b65af006650ddff752ee1aa8c5e5407c5efc4d69533c34c1a1a701e5d761"
     },
     {
       "path": "androidx-material3/tokens/SecondaryNavigationTabTokens.kt",
-      "bytes": 2465,
-      "sha256": "0c34a26bf5eff2cc6318a532a211e9c25e88c02fc05c0fd1b4bbb3c7057e5f74"
+      "bytes": 2601,
+      "sha256": "50ea1903161509fae7cbe20ae2b7a2ded7bdc3f613f4595d9c8f305187199be9"
     },
     {
       "path": "androidx-material3/tokens/SegmentedMenuTokens.kt",
@@ -1193,58 +1278,63 @@
     },
     {
       "path": "androidx-material3/tokens/ShapeKeyTokens.kt",
-      "bytes": 1456,
-      "sha256": "161fcd13e9ca20dc802ce492ff4a3373fb9c69ef61b09e1a45a41732510e4b28"
+      "bytes": 1457,
+      "sha256": "8a6ea3d6a1563c13c237c67af5f1fa43e4d95b386290b070288272ed956e4031"
     },
     {
       "path": "androidx-material3/tokens/ShapeTokens.kt",
-      "bytes": 2944,
-      "sha256": "02178111f81c7f03135cc7157040fa903180e212fd52b8f686b4304080efb5a3"
+      "bytes": 2380,
+      "sha256": "a17a55c86343625e988c75caed994d6b8ab78047f6555f64c82ec52a48db4831"
     },
     {
       "path": "androidx-material3/tokens/SheetBottomTokens.kt",
-      "bytes": 1712,
-      "sha256": "a495f9b0c219e4d5c99a61c84783e83164d8c4164350d0a7f45b3df15149d9ed"
+      "bytes": 1745,
+      "sha256": "a90da63b4ed2ab24d6f0bd15c31ddb2c4769ab7ae8560edd5e234bd143140c57"
     },
     {
       "path": "androidx-material3/tokens/SliderTokens.kt",
-      "bytes": 5321,
-      "sha256": "40089ceef55302211cc6e1812b69560ea1e362d85a742c9c79abb1f4076e26ff"
-    },
-    {
-      "path": "androidx-material3/tokens/SmallIconButtonTokens.kt",
-      "bytes": 2050,
-      "sha256": "c0f800d2d2c4bfedbe24131e225448556dbee80c52c3bfea52e30bf33df5a1a0"
+      "bytes": 5351,
+      "sha256": "9e14ae1f06ec89ad8927fe32e40a048d384a9176ebf2b1a5808bbbb348e4694d"
     },
     {
       "path": "androidx-material3/tokens/SnackbarTokens.kt",
-      "bytes": 2453,
-      "sha256": "b2db9c11b3f3ec0069cfbae6a62afd7a949fcc8b90185c2a821fc0e023735a29"
+      "bytes": 2485,
+      "sha256": "262458c9af6fa12ce3c55cf6d605e087864eb862155f8eccd58f2442b9ab3c6b"
     },
     {
       "path": "androidx-material3/tokens/SplitButtonLargeTokens.kt",
-      "bytes": 1804,
-      "sha256": "afb0e4313b9ce7479c7648fe37e96f60374738958abb39920247923ed4e3362d"
+      "bytes": 1893,
+      "sha256": "219e4db60316b06ac1d9123644ebb0b6b8cfa4cb29a270408d318763c0db791e"
     },
     {
       "path": "androidx-material3/tokens/SplitButtonMediumTokens.kt",
-      "bytes": 1794,
-      "sha256": "9b532414c7f0b40d830bdeb2b778a079aec1f3c12f59e3f7a986d75e1a8d4478"
+      "bytes": 1883,
+      "sha256": "1c4773533b7e72bb382cdf15d576dbe433ee30ac7b1149d5905ad416d7ab5dc1"
     },
     {
       "path": "androidx-material3/tokens/SplitButtonSmallTokens.kt",
-      "bytes": 1793,
-      "sha256": "f7e378dd30c7bc0e2a15939f48805ee372544fca4fa01f0baa7636456e1f0a7a"
+      "bytes": 1882,
+      "sha256": "df15dfa438f8b9fad973d12a2b5f0d33ae2733d599f333a1c706f305d3ca656f"
     },
     {
       "path": "androidx-material3/tokens/SplitButtonXLargeTokens.kt",
-      "bytes": 1807,
-      "sha256": "c3825c41ead0189951a2a973c2398e993b37daa4736a584dbe747a8265ed2aea"
+      "bytes": 1896,
+      "sha256": "0de149292e50bd28f0288dcbd842d2a9ab0aacbdec811928eca08f106f3e556b"
     },
     {
       "path": "androidx-material3/tokens/SplitButtonXSmallTokens.kt",
-      "bytes": 1843,
-      "sha256": "4b3108fa867223ec5846f71c55002f01026f2d891f972834cc9241885461f4b0"
+      "bytes": 1932,
+      "sha256": "ed1052786912e7b20af2651e0bfce9d781d8c7c0ef2413e39295c4fc3bc31891"
+    },
+    {
+      "path": "androidx-material3/tokens/StandardButtonGroupSmallTokens.kt",
+      "bytes": 1065,
+      "sha256": "2a368a8e2751c236246a27b0f99ca87a6f8525bd5f3275e75231055278c7eb6d"
+    },
+    {
+      "path": "androidx-material3/tokens/StandardIconButtonTokens.kt",
+      "bytes": 2088,
+      "sha256": "b576b4a305259b705f2b38aae4b4c2db96c205e8b0bd857ed91be8eeef6194a4"
     },
     {
       "path": "androidx-material3/tokens/StandardMenuTokens.kt",
@@ -1253,28 +1343,33 @@
     },
     {
       "path": "androidx-material3/tokens/StandardMotionTokens.kt",
-      "bytes": 1352,
-      "sha256": "4b36c30679dcc0b1ec6010e4e40c070901151b59252d9a21d0e4348511370592"
+      "bytes": 1354,
+      "sha256": "4124e14213437f8f81d28331a485cace359310e05ad7311e033c3642f67f13c6"
     },
     {
-      "path": "androidx-material3/tokens/StateTokens.kt",
-      "bytes": 935,
-      "sha256": "f9bddb282a3ca50e0c05bda6b5aa713441f885e3fe16866bfb44cee42059552f"
+      "path": "androidx-material3/tokens/StandardToolbarTokens.kt",
+      "bytes": 3180,
+      "sha256": "4b4f83a801e776aa78aa659b479b29bf4dfc240ebe27ef509f956cf96102d97d"
+    },
+    {
+      "path": "androidx-material3/tokens/StateLayerTokens.kt",
+      "bytes": 939,
+      "sha256": "4ad63297f95008b0d88e1e6cd9a27df409befcdda4cfad086277bb2a6acde863"
     },
     {
       "path": "androidx-material3/tokens/SuggestionChipTokens.kt",
-      "bytes": 4019,
-      "sha256": "69bb0710c284abf90b044c738d0b94b07e3d5989c9ac88c5836afd7124f630d8"
+      "bytes": 4081,
+      "sha256": "83ca09ff0a4085175d5b315be689552701059fd028e4950d0f021ea35e636974"
     },
     {
       "path": "androidx-material3/tokens/SwitchTokens.kt",
-      "bytes": 6336,
-      "sha256": "02e6a40ac3b295782066f7d6de65badab2070240f56f7eb03d482cc0b6f32c85"
+      "bytes": 6457,
+      "sha256": "14c9bf81d83657ecf1e6789f92bbdd9b1c20a79123ffc4a637043d743ac0bcaf"
     },
     {
       "path": "androidx-material3/tokens/TextButtonTokens.kt",
-      "bytes": 1968,
-      "sha256": "19a99527114c7844bacab8fba885738f1a662274565dc043d3de2841c4b393b8"
+      "bytes": 2063,
+      "sha256": "69f3050858a887240ecb9ded4e6a2749c084ddca6c24d50fc998f1fe9e72fedf"
     },
     {
       "path": "androidx-material3/tokens/TimeInputTokens.kt",
@@ -1283,33 +1378,28 @@
     },
     {
       "path": "androidx-material3/tokens/TimePickerTokens.kt",
-      "bytes": 6621,
-      "sha256": "c5fc3f727d18098c95be81d09863b8274a36554e49eb26a14ac3fc7d8dd9884e"
-    },
-    {
-      "path": "androidx-material3/tokens/TonalButtonTokens.kt",
-      "bytes": 4609,
-      "sha256": "d508dda0d548423d2b5a7d186510855f97fefdb5d56497898e08ed06bc52ce03"
+      "bytes": 6654,
+      "sha256": "baa0140f325f836f940a03bee9955b24cdd1d8e08f141d7617bd99ad22d88ff1"
     },
     {
       "path": "androidx-material3/tokens/TypefaceTokens.kt",
-      "bytes": 1216,
-      "sha256": "a1411a760a5d2a1f47c6b698f7e051779566c83b723c13ed698dfae06ef7d36e"
+      "bytes": 1380,
+      "sha256": "e4e5bd495d2a39b0e2d89b1add8ace8757f4b4292abd4e47cb239230a012420c"
     },
     {
       "path": "androidx-material3/tokens/TypeScaleTokens.kt",
-      "bytes": 16942,
-      "sha256": "7ca6378374d78da8a1091d2ee4a4c228f70d0daef65dfd51c18b58f7d9679ba4"
+      "bytes": 16949,
+      "sha256": "770499a78124d258d250348411bb6de6b6d70fdcfd6e83605d1a96648ca67a2c"
     },
     {
       "path": "androidx-material3/tokens/TypographyKeyTokens.kt",
-      "bytes": 2256,
-      "sha256": "4e8ab038fbee1ea2f8227f319fdb5165b727be55bb86e81b780c55eceb7baf10"
+      "bytes": 2257,
+      "sha256": "1d574833b2536319a9b4cbe92b53beb39dd97d1d6ddd62ca1ea59291ada7e439"
     },
     {
       "path": "androidx-material3/tokens/TypographyTokens.kt",
       "bytes": 15528,
-      "sha256": "b536f8f056cc768ecbff9bf44b0223cacdb2be209e774e0b0819526cf311ef48"
+      "sha256": "82091a329c2ddfe27c2d65bd9fa60625956e57c9995ff41ef266486d8293d452"
     },
     {
       "path": "androidx-material3/tokens/VibrantMenuTokens.kt",
@@ -1317,39 +1407,29 @@
       "sha256": "aeac45794cfc759148405370522e125c544e99329c2bf0c7825c2c5d60eaaab5"
     },
     {
-      "path": "androidx-material3/tokens/XLargeIconButtonTokens.kt",
-      "bytes": 2064,
-      "sha256": "df1976ee94530b6d8d976eb76076b7a38c47ad8f7adb18f104b7c689a5c8ced8"
-    },
-    {
-      "path": "androidx-material3/tokens/XSmallIconButtonTokens.kt",
-      "bytes": 2051,
-      "sha256": "de7f1104278675ca249682a1da5ad6d14196c68882482408043d757cce7390e2"
-    },
-    {
-      "path": "androidx-material3/TonalPalette.kt",
-      "bytes": 8731,
-      "sha256": "7fc9e2774f9c3953540e9cbff1195dce76f4651295d197d7288d614a204fbb0e"
+      "path": "androidx-material3/tokens/VibrantToolbarTokens.kt",
+      "bytes": 3105,
+      "sha256": "bafa06534760c5a1d85d04a9e87e4c93d2c334d63248b80ccfd66f453945490d"
     },
     {
       "path": "androidx-material3/Tooltip.kt",
-      "bytes": 60123,
-      "sha256": "b1047314137da575357cc56742f6dc4b264bd50d0838b09655cb897fe635ad86"
+      "bytes": 63817,
+      "sha256": "366f095e3d74654cb41e8be06a58f4f3cfb811d1e91e2a7ecc697e97e8a2767c"
     },
     {
       "path": "androidx-material3/Typography.kt",
-      "bytes": 44290,
-      "sha256": "e175d32bbe0f8fdf3534cef2cb703531e11eb8d105d167e2a248d3e34cb6a55d"
+      "bytes": 40809,
+      "sha256": "1de5590f17ec3564c502d2c17eb75bc3f69eae1d45ce88059a217801e2d0f1d3"
     },
     {
       "path": "androidx-material3/WavyProgressIndicator.kt",
-      "bytes": 24395,
-      "sha256": "d968b8e289c5d1346fa3d2dc92892c9bb3c90abaa4f5a8224925abd00ad0f5d0"
+      "bytes": 26700,
+      "sha256": "dee3a94d5a471b23f02ffa473b76d36ec9721bfb0e86dcaf0f2e349c9efa6a7a"
     },
     {
       "path": "androidx-material3/WideNavigationRail.kt",
-      "bytes": 80635,
-      "sha256": "4858edae99c27e8a2fc19e74589edfdc5f0179f855b0b8a965d6d46595a020cc"
+      "bytes": 70394,
+      "sha256": "63056bcd9627bf5509c3313330fd0ee5ae21abdd19632e6308deb047aeb3e9f6"
     },
     {
       "path": "androidx-material3/WideNavigationRailState.kt",

@@ -174,13 +174,7 @@ public fun ModalBottomSheet(
     }
     if (sheetState.hasExpandedState) {
         LaunchedEffect(sheetState) {
-            val shouldShow =
-                if (ComposeMaterial3Flags.isModalBottomSheetStateRestorationFixEnabled) {
-                    sheetState.targetValue == Hidden
-                } else {
-                    true
-                }
-            if (shouldShow) {
+            if (sheetState.targetValue == Hidden) {
                 sheetState.show()
             }
         }
@@ -201,7 +195,12 @@ public expect class ModalBottomSheetProperties(
     shouldDismissOnBackPress: Boolean = true,
     shouldDismissOnClickOutside: Boolean = true,
 ) {
+    /**
+     * Whether the modal bottom sheet can be dismissed by pressing the back button. If true,
+     * pressing the back button will call onDismissRequest.
+     */
     public val shouldDismissOnBackPress: Boolean
+    /** Whether the modal bottom sheet can be dismissed by clicking on the scrim. */
     public val shouldDismissOnClickOutside: Boolean
 }
 

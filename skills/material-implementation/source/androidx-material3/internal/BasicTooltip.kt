@@ -27,6 +27,7 @@ import androidx.compose.foundation.gestures.waitForUpOrCancellation
 import androidx.compose.foundation.layout.Box
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.TooltipState
+import androidx.compose.material3.TooltipStateImpl
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.MutableState
@@ -133,7 +134,22 @@ internal fun BasicTooltipBox(
         )
     }
 
-    DisposableEffect(state) { onDispose { state.onDispose() } }
+    DisposableEffect(state) {
+        val restoreJob =
+            if (state is TooltipStateImpl && state.hasPendingRestore) {
+                scope.launch {
+                    if (state.consumePendingRestore()) {
+                        state.show()
+                    }
+                }
+            } else {
+                null
+            }
+        onDispose {
+            restoreJob?.cancel()
+            state.onDispose()
+        }
+    }
 }
 
 @Composable
