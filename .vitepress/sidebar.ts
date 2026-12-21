@@ -86,6 +86,7 @@ const COMPONENT_NAV: ComponentNavNode[] = [
     ],
   },
   { text: 'Radio button', slug: 'components/radio-button' },
+  { text: 'Scroll fields', slug: 'components/scroll-fields' },
   { text: 'Search', slug: 'components/search' },
   {
     text: 'Sheets',

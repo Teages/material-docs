@@ -3,7 +3,7 @@ title: Scaffold
 slug: foundations/layout/scaffold/rails
 section: foundations
 source: https://m3.material.io/foundations/layout/scaffold/rails
-updated: 2026-07-17T05:27:27.930Z
+updated: 2026-07-17T05:27:18.520Z
 tab: Rails
 description: A fundamental UI design structure that provides a standard platform for assembling key components
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp

@@ -3,7 +3,7 @@ title: Shape
 slug: styles/shape/shape-morph
 section: styles
 source: https://m3.material.io/styles/shape/shape-morph
-updated: 2026-07-17T05:28:54.725Z
+updated: 2026-07-17T05:28:47.757Z
 tab: Shape morph
 description: The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing
 header_image: ../../../assets/images/cda400b1-mroeagzl-shape.webp

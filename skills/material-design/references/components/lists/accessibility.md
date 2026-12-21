@@ -3,7 +3,7 @@ title: Lists
 slug: components/lists/accessibility
 section: components
 source: https://m3.material.io/components/lists/accessibility
-updated: 2026-08-06T17:09:16.197Z
+updated: 2026-12-08T13:03:06.128Z
 tab: Accessibility
 description: Lists are continuous, vertical indexes of text or images.
 header_image: ../../../assets/images/5ecbc028-mrolj0m0-list.webp
@@ -113,12 +113,12 @@ All list items must be able to be activated using the **Space** or **Enter** key
 
 ### Multi-action lists
 
-Multi-action list items contain a primary action and at least one supplementary action.  <br><br>The list item as a whole isn't selectable; only the individual actions are.
+Multi-action list items contain a primary action and at least one secondary action.  <br><br>The list item as a whole isn't selectable; only the individual actions are.
 
  A person should be able to use a keyboard to:
 
 - **Tab** to the list item, which focuses the first element
-- Move between between all focusable elements in the list using the **Up**, **Down**, **Left**, and **Right** arrow keys
+- Move between between all focusable elements in the list using the arrow keys
 - Activate a focused element using **Space** or **Enter**   
 
 [More on multi-action lists](guidelines.md#db85439b-0e67-43b0-a2dc-61395738af64)

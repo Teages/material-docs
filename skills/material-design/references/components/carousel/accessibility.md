@@ -3,7 +3,7 @@ title: Carousel
 slug: components/carousel/accessibility
 section: components
 source: https://m3.material.io/components/carousel/accessibility
-updated: 2026-08-18T17:48:11.944Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Accessibility
 description: Carousels show a collection of items that can be scrolled on and off the screen. Contain visual items like images or video, along with optional label text.
 header_image: ../../../assets/images/02bf71b0-mrol8uqv-carousel.webp

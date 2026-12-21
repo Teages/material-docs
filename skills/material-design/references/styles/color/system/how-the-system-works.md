@@ -3,7 +3,7 @@ title: Color system
 slug: styles/color/system/how-the-system-works
 section: styles
 source: https://m3.material.io/styles/color/system/how-the-system-works
-updated: 2026-07-23T20:32:56.894Z
+updated: 2026-09-25T15:27:44.928Z
 tab: How the system works
 description: Create accessible, personal color schemes communicating your product's hierarchy, state, and brand
 header_image: ../../../../assets/images/c104f12e-mroe1r89-color.webp
@@ -197,6 +197,8 @@ The 26 standard color roles are already assigned to elements of the UI. When a n
 ![Diagram of all the color roles with an example of how it would look applied to a UI](../../../../assets/images/b5851694-lna5nn2o-color-roles-ui-elements.webp)
 
 Color roles assigned to the UI
+
+<a id="0207ef40-7f0d-4da8-9280-f062aa6b3e04"></a>
 
 ## Color roles support three levels of contrast
 

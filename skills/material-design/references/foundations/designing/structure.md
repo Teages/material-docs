@@ -3,7 +3,7 @@ title: Designing
 slug: foundations/designing/structure
 section: foundations
 source: https://m3.material.io/foundations/designing/structure
-updated: 2026-07-17T05:01:47.617Z
+updated: 2026-07-17T05:00:37.465Z
 tab: Structure
 description: Implement intuitive, accessible layouts, considering structure, color, and flow
 header_image: ../../../assets/images/5f73260c-mrodc2bu-accessibility.webp

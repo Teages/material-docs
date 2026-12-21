@@ -3,7 +3,7 @@ title: Search
 slug: components/search/guidelines
 section: components
 source: https://m3.material.io/components/search/guidelines
-updated: 2026-07-27T04:04:05.736Z
+updated: 2026-12-14T10:24:23.906Z
 tab: Guidelines
 description: Search lets people enter a keyword or phrase to get relevant information. Search bars can display suggested keywords or phrases as the user types.
 header_image: ../../../assets/images/6aa7eaea-mrolplrw-search-bar.webp
@@ -246,7 +246,7 @@ Search suggestions or results should swap from full-screen in compact windows to
 
 <video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmlfo0cyf-GM3%20-%20Search%20Bar%20-%20Guidelines%2026%20-%20v02.mp4?alt=media" aria-label="Animation shows search suggestions adapting from full-screen on mobile to a docked layout as the window size increases."></video>
 
-Search suggestions and results should adapt to fit different window sizes
+Search suggestions and results should adapt to fit different breakpoints
 
 ## Behavior
 

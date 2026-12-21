@@ -3,7 +3,7 @@ title: Lists
 slug: components/lists/specs
 section: components
 source: https://m3.material.io/components/lists/specs
-updated: 2026-08-06T17:09:16.197Z
+updated: 2026-12-08T13:03:06.128Z
 tab: Specs
 description: Lists are continuous, vertical indexes of text or images.
 header_image: ../../../assets/images/5ecbc028-mrolj0m0-list.webp
@@ -65,11 +65,11 @@ In a **single-action list**, each item is a single tappable area
 
 **Multi-action list** items include a primary action, and one or more secondary actions
 
-![A list with 1 item selected.](../../../assets/images/f2d80b89-mio9x63z-06-3p-singleselect.webp)
+![A list with radio buttons and 1 item selected.](../../../assets/images/8753db8d-mwvawfm1-06-3p-singleselect.webp)
 
 A **single-select list**
 
-![A list with 2 items selected.](../../../assets/images/ad7358b9-mio9xiam-07-3p-multiselect.webp)
+![A list with checkboxes and 2 items selected.](../../../assets/images/c286ba56-mwvax86r-07-3p-multiselect.webp)
 
 A **multi-select list**
 
@@ -107,7 +107,7 @@ Use the table's menu to select a token set. The **common** set combines baseline
 **Lists tokens** · 2 token sets · 179 tokens · [live token table](https://m3.material.io/components/lists/specs) · [full token data](../../../tokens/raws/lists.json) · DSDB `TOKEN_TABLE.6c818a16475113bd`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -355,22 +355,23 @@ The **leading** and **trailing** slot positions must be a smaller width than the
 
 1\. **Leading slots** can contain:
 
-- Visual elements: Avatar, icon, image, or video thumbnail
-- [Selection](../../foundations/interaction/selection.md "Selection lets users choose specific items to act on.") controls: Checkbox, radio button, or switch
-- Customizations: Badge or larger image
+- Elements: Avatar, checkbox, icon, image, radio button, switch, or video thumbnail
+- Customizations: Badge\* or larger image
 
 2\. **Content slots** must be the largest-width slot and can contain:
 
 - Default content: Label text, supporting text
-- Optional add-ons: Badge, icon, in-line label, or more text elements
+- Optional add-ons: Badge\*, icon, in-line label, or more text elements
 - Avoid long lines of text to preserve readability
 
 <br>3. **Trailing slots** can contain:
 
-- Action elements or text: Icon, icon button, or trailing text
-- Selection controls: Checkbox, radio button, or switch
+- Elements: Checkbox, icon, icon button, radio button, or switch
+- Trailing text
 
-![Slot diagram showing slot placement in the middle of the list.](../../../assets/images/cb07854a-mioefhsu-13-3p-vqa.webp)
+\* Adding badges isn't supported on web
+
+![Slot diagram showing slot placement in the middle of the list.](../../../assets/images/ccfd453e-mwvabv5p-13-3p-vqa.webp)
 
 The content slot must be the largest section, placed in the middle of the list item
 
@@ -472,7 +473,7 @@ Baseline list [tokens](../../foundations/design-tokens/overview.md "Design token
 **Lists tokens** · 1 token set · 171 tokens · [live token table](https://m3.material.io/components/lists/specs) · [full token data](../../../tokens/raws/lists-2.json) · DSDB `TOKEN_TABLE.6c818a16475113bd`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -695,7 +696,7 @@ States are visual representations used to communicate the status of a component 
 
 #### One-line lists
 
-![Alignment, padding, and size specifications for baseline list items with 1 line of text.](../../../assets/images/016e9a6b-miofu0i1-22-3p.webp)
+![Alignment, padding, and size specifications for baseline list items with 1 line of text.](../../../assets/images/14d70ed3-mx3s45pm-22-3p-fixed-padding.webp)
 
 Baseline one-line list alignment, padding, and size measurements
 

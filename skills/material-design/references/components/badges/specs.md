@@ -3,7 +3,7 @@ title: Badges
 slug: components/badges/specs
 section: components
 source: https://m3.material.io/components/badges/specs
-updated: 2026-07-17T06:58:42.753Z
+updated: 2026-07-17T06:58:33.953Z
 tab: Specs
 description: Badges are used as indicators to convey dynamic information, such as counts or status. A badge can include labels or numbers.
 header_image: ../../../assets/images/2f85757a-mrokq7vv-badge.webp
@@ -45,7 +45,7 @@ Browse the component elements, attributes, tokens, and their values.
 **Badges tokens** · 1 token set · 13 tokens · [live token table](https://m3.material.io/components/badges/specs) · [full token data](../../../tokens/raws/badges.json) · DSDB `TOKEN_TABLE.59a1b3a9a90ca8b3`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

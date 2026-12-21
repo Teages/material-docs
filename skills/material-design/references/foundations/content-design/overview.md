@@ -3,7 +3,7 @@ title: Content design
 slug: foundations/content-design/overview
 section: foundations
 source: https://m3.material.io/foundations/content-design/overview
-updated: 2026-07-17T05:27:26.453Z
+updated: 2026-07-17T05:27:18.520Z
 description: UX writing and information design make UIs easy to use
 header_image: ../../../assets/images/fa64e927-mrodh0vv-content-design.webp
 ---

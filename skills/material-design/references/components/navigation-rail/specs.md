@@ -3,7 +3,7 @@ title: Navigation rail
 slug: components/navigation-rail/specs
 section: components
 source: https://m3.material.io/components/navigation-rail/specs
-updated: 2026-07-24T07:30:37.949Z
+updated: 2026-07-24T07:30:32.348Z
 tab: Specs
 description: Navigation rails let people switch between UI views on mid-sized devices. They can contain 3-7 destinations plus an optional FAB.
 header_image: ../../../assets/images/8152bf64-mrols341-nav-rail.webp
@@ -57,7 +57,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn abou
 **Navigation rail tokens** · 6 token sets · 53 tokens · [live token table](https://m3.material.io/components/navigation-rail/specs) · [full token data](../../../tokens/raws/navigation-rail.json) · DSDB `TOKEN_TABLE.5b55bd7cc1ea6e29`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -246,7 +246,7 @@ Navigation rail padding and size measurements
 **Navigation rail tokens** · 7 token sets · 124 tokens · [live token table](https://m3.material.io/components/navigation-rail/specs) · [full token data](../../../tokens/raws/navigation-rail-2.json) · DSDB `TOKEN_TABLE.5b55bd7cc1ea6e29`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Navigation rail (baseline)** · `md.comp.navigation-rail` · 71 tokens

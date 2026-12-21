@@ -3,7 +3,7 @@ title: Segmented buttons
 slug: components/segmented-buttons/guidelines
 section: components
 source: https://m3.material.io/components/segmented-buttons/guidelines
-updated: 2026-09-16T18:18:17.328Z
+updated: 2026-09-16T18:16:25.985Z
 tab: Guidelines
 description: Segmented buttons help people select options, switch views, or sort elements.
 header_image: ../../../assets/images/92787107-mrol3xad-seg-buttons.webp

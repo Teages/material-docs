@@ -3,7 +3,7 @@ title: Dialogs
 slug: components/dialogs/accessibility
 section: components
 source: https://m3.material.io/components/dialogs/accessibility
-updated: 2026-07-28T07:11:33.307Z
+updated: 2026-07-28T07:11:26.061Z
 tab: Accessibility
 description: Dialogs provide important prompts in a user flow. Use dialogs to make sure users act on information
 header_image: ../../../assets/images/982ed86e-mrolg618-dialog.webp

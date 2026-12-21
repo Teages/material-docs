@@ -3,7 +3,7 @@ title: Spacing
 slug: styles/spacing/tokens
 section: styles
 source: https://m3.material.io/styles/spacing/tokens
-updated: 2026-07-17T05:30:24.800Z
+updated: 2026-07-17T05:30:14.238Z
 tab: Tokens
 description: Spacing is the distance around and between component and layout elements
 header_image: ../../../assets/images/8d52b9aa-mroeb49a-spacing.webp
@@ -25,7 +25,7 @@ The spacing system tokens are only used on Jetpack Compose.
 **Measurement tokens** · 1 token set · 18 tokens · [live token table](https://m3.material.io/styles/spacing/tokens) · [full token data](../../../tokens/raws/spacing.json) · DSDB `MEASUREMENT.20543ce18892f7d9`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Spacing** · `md.sys.measurement` · 18 tokens

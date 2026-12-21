@@ -3,7 +3,7 @@ title: Flutter
 slug: develop/flutter
 section: develop
 source: https://m3.material.io/develop/flutter
-updated: 2026-07-17T05:06:20.633Z
+updated: 2026-07-17T05:05:15.470Z
 description: A framework for building beautiful, natively compiled applications from a single codebase. Support is available for Material Design 3.
 header_image: ../../assets/images/72af664a-mrod31eo-flutter.webp
 ---

@@ -3,7 +3,7 @@ title: Styles
 slug: styles
 section: styles
 source: https://m3.material.io/styles
-updated: 2026-07-17T05:32:35.561Z
+updated: 2026-07-17T05:32:30.021Z
 description: Styles are the visual aspects of a UI that give it a distinct look and feel. They can be customized by changing your Material theme.
 header_image: ../assets/images/f92492c6-mrod6ghd-styles-overview.webp
 ---

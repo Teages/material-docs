@@ -3,7 +3,7 @@ title: Buttons
 slug: components/buttons/specs
 section: components
 source: https://m3.material.io/components/buttons/specs
-updated: 2026-07-24T06:19:49.216Z
+updated: 2026-12-08T15:10:05.334Z
 tab: Specs
 description: Buttons help people take action, such as sending an email, sharing a document, or liking a comment. Common buttons prompt most actions in a UI.
 header_image: ../../../assets/images/26e051f0-mrokw4sd-buttons.webp
@@ -54,7 +54,7 @@ Use the table's menu to select a token set. Button token sets are separated into
 **Buttons tokens** · 10 token sets · 295 tokens · [live token table](https://m3.material.io/components/buttons/specs) · [full token data](../../../tokens/raws/buttons.json) · DSDB `TOKEN_TABLE.1c4257f8804f9478`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -655,7 +655,7 @@ Use the table's menu to switch token sets. The baseline button token sets are or
 **Buttons tokens** · 5 token sets · 192 tokens · [live token table](https://m3.material.io/components/buttons/specs) · [full token data](../../../tokens/raws/buttons-2.json) · DSDB `TOKEN_TABLE.1c4257f8804f9478`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

@@ -3,7 +3,7 @@ title: FABs
 slug: components/floating-action-button/specs
 section: components
 source: https://m3.material.io/components/floating-action-button/specs
-updated: 2026-07-27T13:59:42.096Z
+updated: 2026-12-02T22:38:27.797Z
 tab: Specs
 description: Floating action buttons (FABs) help people take primary actions. They’re used to represent the most important action on a screen, such as Create or Reply.
 header_image: ../../../assets/images/5e6c8131-mrol052s-fab.webp
@@ -55,7 +55,7 @@ Use the table's menu to select a token set. FAB tokens are organized by size and
 **Floating action buttons (FABs) tokens** · 9 token sets · 165 tokens · [live token table](https://m3.material.io/components/floating-action-button/specs) · [full token data](../../../tokens/raws/floating-action-button.json) · DSDB `TOKEN_TABLE.41587918e51cca98`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -376,7 +376,7 @@ Use the table's menu to select a token set. This only includes tokens for small 
 **Floating action buttons (FABs) tokens** · 1 token set · 29 tokens · [live token table](https://m3.material.io/components/floating-action-button/specs) · [full token data](../../../tokens/raws/floating-action-button-2.json) · DSDB `TOKEN_TABLE.41587918e51cca98`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 - Token sets requested by the page but missing from the data module: \[Deprecated\] FAB - Size - Small

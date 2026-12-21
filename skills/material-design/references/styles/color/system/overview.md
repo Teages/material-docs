@@ -3,7 +3,7 @@ title: Color system
 slug: styles/color/system/overview
 section: styles
 source: https://m3.material.io/styles/color/system/overview
-updated: 2026-07-23T20:32:56.894Z
+updated: 2026-09-25T15:27:44.928Z
 tab: Overview
 description: Create accessible, personal color schemes communicating your product's hierarchy, state, and brand
 header_image: ../../../../assets/images/c104f12e-mroe1r89-color.webp

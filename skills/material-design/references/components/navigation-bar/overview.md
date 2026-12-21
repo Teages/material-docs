@@ -3,7 +3,7 @@ title: Navigation bar
 slug: components/navigation-bar/overview
 section: components
 source: https://m3.material.io/components/navigation-bar/overview
-updated: 2026-07-28T07:36:27.700Z
+updated: 2026-08-18T05:24:51.350Z
 tab: Overview
 description: Navigation bars let people switch between UI views on smaller devices. They’re a common navigation component on handheld screens.
 header_image: ../../../assets/images/ed5a347d-mrolprcj-nav-bar.webp
@@ -17,13 +17,13 @@ Navigation bars let people switch between UI views on smaller devices. They’re
 
 ![Navigation bar](../../../assets/images/ed5a347d-mrolprcj-nav-bar.webp)
 
-- Use navigation bars in [compact](../../foundations/layout/breakpoints/compact.md "Window widths smaller than 600dp, such as a phone in portrait orientation.") or [medium](../../foundations/layout/breakpoints/medium.md "Window widths from 600dp to 839dp, such as a tablet or foldable in portrait orientation.") window sizes
+- Use navigation bars in [compact](../../foundations/layout/breakpoints/compact.md "Window widths smaller than 600dp, such as a phone in portrait orientation.") or [medium breakpoints](../../foundations/layout/breakpoints/medium.md "Window widths from 600dp to 839dp, such as a tablet or foldable in portrait orientation.")
 - Can contain 3-5 destinations of equal importance
 - Destinations don't change. They should be consistent across app screens.
 
 ![Two navigation bars of different widths with 4 destinations.](../../../assets/images/cd636fb1-m0fodjau-01.webp)
 
-Navigation bar for compact and medium window sizes
+Navigation bar for compact and medium breakpoints
 
 ## Availability & resources
 
@@ -51,7 +51,7 @@ Variants and naming:
 - Added **flexible&#xA0;**&#x6E;avigation bar
 
   - Shorter height
-  - Can be used in medium window sizes with horizontal navigation items
+  - Can be used in medium breakpoints with horizontal navigation items
 
 Color:
 

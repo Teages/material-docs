@@ -3,10 +3,10 @@ title: Text fields
 slug: components/text-fields/accessibility
 section: components
 source: https://m3.material.io/components/text-fields/accessibility
-updated: 2026-09-08T08:21:17.878Z
+updated: 2026-12-09T22:00:41.776Z
 tab: Accessibility
 description: Text fields let users enter text into a UI. They typically appear in forms and dialogs.
-header_image: ../../../assets/images/d5f29b17-mrol2zzv-textfields.webp
+header_image: ../../../assets/images/5eb7d58a-mxdnze3k-hero-1x1.webp
 ---
 
 # Text fields
@@ -17,91 +17,94 @@ Text fields let users enter text into a UI. They typically appear in forms and d
 
 ## Use cases
 
-User should be able to:
+People should be able to use assistive technology to:
 
-- Navigate to and activate a text field with assistive technology
-- Input information into the text field
+- Navigate to and activate a text field
+- Input information into a text field
 - Receive and understand supporting text and error messages
 - Navigate to and select interactive icons
 
 ## Interaction & style
 
-The containers for both filled and outlined text fields provide the same functionality. Changes to color and thickness of stroke help provide clear visual cues for interaction.
+An active state is shown by:
 
-![2 filled text fields in enabled empty state and in focused populated state have visual cues to identify their state.](../../../assets/images/addb6d6a-mtsdrr40-01.webp)
+- Cursor and cancel icon appearing
+- Label moving upward
 
-Filled text fields
+![2 filled text fields both empty and populated, with label position, cancel icon, and cursor indicating active states.](../../../assets/images/298cee3c-mvyto9gy-01.webp)
 
-![2 outlined text fields in enabled empty state and in focused populated state have visual cues to identify their state.](../../../assets/images/819f5222-mtsdstko-02.webp)
+For both filled (1) and outlined (2), the label moves to the edge of the container when active
 
-Outlined text fields
-
-Containers improve the discoverability of text fields by creating contrast between the text field and surrounding content. <br><br>In some contexts, outlined text fields can improve the perception of the fields with a 3:1 or greater contrast ratio between the container outline and the background.<br>
+Label and input text must provide at least 4:5:1 contrast with the background and container color. Icons must provide at least 3:1 contrast.
 
 ::: tip Do
-![An outlined text field with label text that passes the minimum contrast of 3:1.](../../../assets/images/4df99eb0-lx32k7wf-3.webp)
+![A filled text field with label text that passes the minimum contrast of 4:5:1 for text, and 3:1 for icons.](../../../assets/images/d23a192a-mvytzmr7-02_do.webp)
 
-Make sure the container outline has a minimum contrast of 3:1 to the background<br>
-
-<br>
+Make sure the label text has a minimum contrast of 4:5:1 with the background, and icons have a minimum contrast of 3:1
 :::
 
 ::: danger Don't
-![An outlined text field with label text fails the minimum 3:1 contrast.](../../../assets/images/62e1d0f7-lx32kef6-4.webp)
+![A filled text field with label text that fails the minimum contrast of 4:5:1 for text, and 3:1 for icons.](../../../assets/images/9f452936-mvyu0sah-03_dont.webp)
 
-Don't choose colors that won't pass Material's minimum contrast of 3:1
+Don't choose colors that won't pass Material's minimum contrast of 4:5:1 for label text, or 3:1 for icons
 :::
 
 ## Keyboard navigation
 
-| Keys | Actions                                  |
-| :--- | ---------------------------------------- |
-| Tab  | Focus lands on (non-disabled) text field |
+| Keys    | Actions                                                                                   |
+| :------ | ----------------------------------------------------------------------------------------- |
+| **Tab** | Focus lands on leading icon button, if present, then text field. Skips focus if disabled. |
 
 ## Labeling elements
 
-If the UI text is correctly linked, assistive tech (such as a screenreader) will read the UI text followed by the component’s role.<br><br>The [accessibility](../../foundations/overview/principles.md "Accessible design makes products usable for people with all kinds of abilities.") label for a text field is the same as the text field label.
+The [accessibility](../../foundations/overview/principles.md "Accessible design makes products usable for people with all kinds of abilities.") label for a text field is the same as the text field label text. The role is **Input field**.
 
-![The text field and accessibility label both read “Email.” The role is “textbox.”](../../../assets/images/b6fda1af-lx32ks8b-5.webp)
+![The text field and accessibility label are both “email,” with “input field” as role.](../../../assets/images/652e98a6-mvyu47id-04.webp)
 
 A text field’s label should include its UI text
 
-For text fields with interactive trailing icons, the accessibility label clarifies its function.
+### Icons & buttons
 
-For example, when a password is hidden, the label for the view icon is "Show password," and when the password is visible, the label is "Hide password."<br><br>When an icon has no actionable role, like an error icon, the label is "Error."
+Icon button labels should explain the action, like **Show password**, or **Hide password**.
 
-![The trailing icon’s accessibility label “Show Password.” The role is “Button.”](../../../assets/images/bc236093-lx32l5y8-6.webp)
+When an icon isn’t a button, label the status or intent, like **Error**.
 
-When a trailing icon in the field acts as a button, the label should clarify function, while the role explains the component type
+![The trailing icon’s accessibility label is “show password.” The role is “button.”](../../../assets/images/7bd044da-mvyuancy-05.webp)
 
-The prefix and suffix of a text field provides symbols and abbreviations to help users enter the correct values. <br> <br>The [accessibility](../../foundations/overview/principles.md "Accessible design makes products usable for people with all kinds of abilities.") label for prefix and suffix needs to have a unique id attribute, for example, the currency name for a currency symbol prefix.
+When a text field’s trailing icon acts as a button, the accessibility label should clarify its function, while the role explains the component type
 
-![Text field accessibility labels “UI text” are “Euro” for a currency prefix and “At gmail dot com” for the email address suffix.](../../../assets/images/2a73c1a5-lx32leg0-7.webp)
+### Supporting text
 
-A form containing fields with both a prefix for currency, and a suffix for email address
+Supporting text should be included as helper text description, like the **aria-describedby** field on web.
 
-When there is an error, "alert" is applied to the role and the error message to the text label.
+As a fallback, the main label can contain both label text and supporting text.
 
-If a text field displays both supporting text and error text, the label should include the supporting text first, followed by the error text.
+![A text field’s accessibility label reads has “contact email,” for label, “input field” for role, and “enter a company email address” for description.](../../../assets/images/0a82ebf4-mvyu9xfi-06.webp)
 
-![The text field accessibility labels is: UI text “Not a valid ZIP code.” The role is “Alert.”](../../../assets/images/de7f72b9-lx32lojq-8.webp)
+Include a text field’s supporting text in a separate accessibility label
 
-Text field error messages should be given an “alert” role in accessibility labels
+### Errors
 
-The accessibility label for the character counter clarifies the number of characters that can be entered into the text field.
+When there’s an error, the role is **Alert**, and supporting text is replaced by an error message.
 
-![A character counter's accessibility label reads: UI text (“Character count, 5/20”)](../../../assets/images/d4bcb365-lx32m4pa-9.webp)
+![The text field accessibility label is: UI text “Enter a 5-digit zip code.” The role is “Alert.”](../../../assets/images/85bada91-mvyum5l4-07.webp)
 
-The remaining character counter should be called “character count” within the label
+Text field error messages should use an **Alert** role
 
-The text displayed in the supporting text is also used for its accessibility label.
+### Counters
 
-![The accessibility label uses the supporting text. It reads: UI text (“Please use the company email address”). Role \[No role\].](../../../assets/images/55c77f35-lx32meu7-10.webp)
+The character counter's accessibility label tells people how many characters they can enter into the text field.
 
-Text field supporting text should have its own accessibility label
+![A character counter's accessibility label reads: “Character count, 148 of 200 characters entered.”](../../../assets/images/0468921c-mvyuodoh-08.webp)
 
-If a text field requires input, indicate so with an asterisk at the end of the text field label. The accessibility label must include the asterisk.
+The character counter’s label should include current characters and total allowable characters
 
-![Accessibility label reads: UI text (“Username*”). The role is “Textbox.”](../../../assets/images/43862daa-lx32mlzg-11.webp)
+### Asterisks in required fields
 
-A required text field’s accessibility label should include any supporting text
+Asterisks can be used to mark required fields.  
+
+When using an asterisk in the label text, include it in the accessibility label.
+
+![Accessibility label reads: “Username.” The role is “input field.”](../../../assets/images/9465186e-mvyur89y-09.webp)
+
+Include an asterisk in accessibility label if it’s included in the label text

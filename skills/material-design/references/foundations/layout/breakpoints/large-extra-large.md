@@ -3,7 +3,7 @@ title: Breakpoints
 slug: foundations/layout/breakpoints/large-extra-large
 section: foundations
 source: https://m3.material.io/foundations/layout/breakpoints/large-extra-large
-updated: 2026-07-17T04:55:59.912Z
+updated: 2026-12-15T19:11:27.711Z
 tab: Large & extra-large
 description: Breakpoints ensure layouts work across a wide range of devices
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp
@@ -20,7 +20,7 @@ These breakpoints are most useful for creating web experiences tailored to lapto
 - Layouts for large [breakpoints](overview.md "Breakpoints are opinionated window sizes where a layout changes to match available space, device conventions, and ergonomics (previously window size classes).") are for screen widths **from 1200dp to 1599dp**
 - Layouts for extra-large breakpoints are for screen widths of **1600dp and larger**
 
-![Large window with a video app in 2 pane layout.](../../../../assets/images/c0f9c143-mp41v09e-01.webp)
+![Large window with a video app in 2 pane layout.](../../../../assets/images/c517e90c-mxngmb61-01.webp)
 
 A two-pane layout is recommended for large and extra-large breakpoints
 

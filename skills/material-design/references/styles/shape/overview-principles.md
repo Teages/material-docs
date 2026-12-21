@@ -3,7 +3,7 @@ title: Shape
 slug: styles/shape/overview-principles
 section: styles
 source: https://m3.material.io/styles/shape/overview-principles
-updated: 2026-07-17T05:28:54.725Z
+updated: 2026-07-17T05:28:47.757Z
 tab: Overview & principles
 description: The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing
 header_image: ../../../assets/images/cda400b1-mroeagzl-shape.webp

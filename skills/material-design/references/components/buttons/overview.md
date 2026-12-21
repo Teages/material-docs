@@ -3,7 +3,7 @@ title: Buttons
 slug: components/buttons/overview
 section: components
 source: https://m3.material.io/components/buttons/overview
-updated: 2026-07-24T06:19:49.216Z
+updated: 2026-12-08T15:10:05.334Z
 tab: Overview
 description: Buttons help people take action, such as sending an email, sharing a document, or liking a comment. Common buttons prompt most actions in a UI.
 header_image: ../../../assets/images/26e051f0-mrokw4sd-buttons.webp
@@ -24,11 +24,11 @@ Buttons help people take action, such as sending an email, sharing a document, o
 - Two shape options: round and square
 - Keep labels concise and use sentence case
 
-![5 variants of buttons.](../../../assets/images/caa57584-mmm1qv5u-01.webp)
+![5 variants of buttons.](../../../assets/images/03ac05f3-mwmjsb1r-01.webp)
 
 1. Elevated button
 2. Filled button
-3. Filled tonal button
+3. Tonal button
 4. Outlined button
 5. Text button
 

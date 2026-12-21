@@ -3,7 +3,7 @@ title: Grids & spacing
 slug: foundations/layout/grids-spacing/spacing
 section: foundations
 source: https://m3.material.io/foundations/layout/grids-spacing/spacing
-updated: 2026-07-17T05:07:21.447Z
+updated: 2026-12-14T16:57:21.448Z
 tab: Spacing
 description: Grids and spacing organize content and actions for any layout
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp

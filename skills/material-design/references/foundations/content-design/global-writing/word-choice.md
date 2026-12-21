@@ -3,7 +3,7 @@ title: Global writing
 slug: foundations/content-design/global-writing/word-choice
 section: foundations
 source: https://m3.material.io/foundations/content-design/global-writing/word-choice
-updated: 2026-07-17T05:07:22.750Z
+updated: 2026-07-17T05:07:13.788Z
 tab: Word choice
 description: Global writing is easier to read, understand, and translate. This guidance is for all American English that is localized.
 header_image: ../../../../assets/images/fa64e927-mrodh0vv-content-design.webp

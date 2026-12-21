@@ -3,7 +3,7 @@ title: FABs
 slug: components/floating-action-button/guidelines
 section: components
 source: https://m3.material.io/components/floating-action-button/guidelines
-updated: 2026-07-27T13:59:42.096Z
+updated: 2026-12-02T22:38:27.797Z
 tab: Guidelines
 description: Floating action buttons (FABs) help people take primary actions. They’re used to represent the most important action on a screen, such as Create or Reply.
 header_image: ../../../assets/images/5e6c8131-mrol052s-fab.webp
@@ -15,7 +15,7 @@ Floating action buttons (FABs) help people take primary actions. They’re used 
 
 [Overview](overview.md) · [Specs](specs.md) · **Guidelines** · [Accessibility](accessibility.md)
 
-![3 screens with various FAB sizes.](../../../assets/images/0ec3e88e-mkapod2e-01.webp)
+![3 screens with various FAB sizes.](../../../assets/images/f54c296f-mx6oa0a3-01.webp)
 
 FABs have multiple sizes that scale with the breakpoint
 
@@ -23,7 +23,7 @@ FABs have multiple sizes that scale with the breakpoint
 
 Use a FAB for the most important action on a screen; it appears in front of all other content.<br><br>The FAB can be aligned left, center, or right. It can be positioned above the navigation bar, or nested within it.
 
-![A Compose FAB is positioned above a nav bar on a mobile email inbox.](../../../assets/images/ced7dee8-mkapp0w4-02.webp)
+![A Compose FAB is positioned above a nav bar on a mobile email inbox.](../../../assets/images/11d98048-mx6oa5x4-02.webp)
 
 FABs can use dynamic color
 
@@ -41,7 +41,7 @@ Choose the FAB size based on the visual hierarchy of your layout. <br><br>Note:
 2. Medium FAB
 3. Large FAB
 
-The FAB is the smallest size, and is best used in [compact windows](../../foundations/layout/breakpoints/compact.md "Window widths smaller than 600dp, such as a phone in portrait orientation.") where other actions may be present on screen.<br><br>The medium FAB is recommended for most situations, and works best in compact and [medium windows](../../foundations/layout/breakpoints/medium.md "Window widths from 600dp to 839dp, such as a tablet or foldable in portrait orientation."). Use it for important actions without taking up too much space. <br><br>A large FAB is useful in any window size when the layout calls for a clear and prominent primary action, but is best suited for [expanded](../../foundations/layout/breakpoints/expanded.md "Window widths 840dp to 1199dp, such as a tablet or foldable in landscape orientation, or desktop.") and larger breakpoints, where its size helps draw attention.
+The FAB is the smallest size, and is best used in [compact windows](../../foundations/layout/breakpoints/compact.md "Window widths smaller than 600dp, such as a phone in portrait orientation.") where other actions may be present on screen.<br><br>The medium FAB is recommended for most situations, and works best in compact and [medium windows](../../foundations/layout/breakpoints/medium.md "Window widths from 600dp to 839dp, such as a tablet or foldable in portrait orientation."). Use it for important actions without taking up too much space. <br><br>A large FAB is useful in any breakpoint when the layout calls for a clear and prominent primary action, but is best suited for [expanded](../../foundations/layout/breakpoints/expanded.md "Window widths 840dp to 1199dp, such as a tablet or foldable in landscape orientation, or desktop.") and larger breakpoints, where its size helps draw attention.
 
 ![A medium FAB over an email app UI.](../../../assets/images/060c0fa4-mkapq84r-04.webp)
 
@@ -160,7 +160,7 @@ Individual components, such as cards, shouldn’t have their own FAB
 
 When a FAB animates on screen, it expands outward from a central point. The icon within it can be animated as well.<br><br>While FABs should be relevant to screen content, they aren't attached to the surface on which content appears. FABs move separately from other UI elements because of their relative importance.<br><br>**Screen transitions<br>**&#x46;ABs can morph to launch related actions. When a screen changes its layout, the FAB should disappear and reappear during the transition.<br><br>**Reappearance<br>**&#x54;he FAB should only reappear if it's relevant to the new screen. It should reappear in the same position, if possible.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fm0e6834q-FAB-A.mp4?alt=media" aria-label="FAB appearing from the bottom of the screen, moving to a position above the  navigation bar."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmx6p42wm-GM3%20-%20Button%20FAB%20-%20Guidelines-%2019%20-%20V02.mp4?alt=media" aria-label="FAB appearing from the bottom of the screen, moving to a position above the navigation bar."></video>
 
 FAB animating on screen
 
@@ -168,7 +168,7 @@ FAB animating on screen
 
 The FAB can expand and adapt to any shape using a container transform transition pattern. This includes a surface that's part of the app structure, or a surface that spans the entire screen.<br><br>The FAB can also transition into a FAB menu. <br><br>[More on FAB menus](../fab-menu/overview.md)
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fm1l6g0wn-FAB-B-1.mp4?alt=media" aria-label="Compose FAB expands to container size, opening a draft email screen."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fm3%2Fimages%2Fmx6pifj3-GM3%20-%20Button%20FAB%20-%20Guidelines-%2020%20-%20V02.mp4?alt=media" aria-label="Compose FAB expands to container size, opening a draft email screen."></video>
 
 FABs can expand and adapt to any shape
 
@@ -176,7 +176,7 @@ FABs can expand and adapt to any shape
 
 FABs remain in place on scroll.<br><br>Extended FABs can collapse into a FAB on scroll and expand on reaching the bottom of the view.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fm1l6g857-FAB-C_1.mp4?alt=media" aria-label="Extended FAB collapsed into a FAB when scrolling on the page."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmx6p5bok-GM3%20-%20Button%20FAB%20-%20Guidelines-%2021%20-%20V02.mp4?alt=media" aria-label="Extended FAB collapsed into a FAB when scrolling on the page."></video>
 
 FABs stay in place above a scrolling background
 
@@ -185,7 +185,7 @@ FABs stay in place above a scrolling background
 When tabs are present, the FAB should briefly disappear, then reappear when the new content moves into place. This shows that the FAB is not connected to any particular tab.
 
 ::: tip Do
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmd8w19ca-GM3_Expressive_FAB_Guidelines_FAB-D_v02.mp4?alt=media" aria-label="FAB blinks away and reappears with new screen content."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmx6p5ui9-GM3%20-%20Button%20FAB%20-%20Guidelines-%2022%20-%20V02.mp4?alt=media" aria-label="FAB blinks away and reappears with new screen content."></video>
 
 The FAB should disappear and reappear when switching pages
 :::
@@ -193,7 +193,7 @@ The FAB should disappear and reappear when switching pages
 Don't animate the FAB with body content.
 
 ::: danger Don't
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmd8w1k06-GM3_Expressive_FAB_Guidelines_FAB-E_v02.mp4?alt=media" aria-label="FAB moves horizontally when scrolling between tabs."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmx6p6ltp-GM3%20-%20Button%20FAB%20-%20Guidelines-%2023%20-%20V02.mp4?alt=media" aria-label="FAB moves horizontally when scrolling between tabs."></video>
 
 Don’t keep the FAB on screen when switching pages
 :::

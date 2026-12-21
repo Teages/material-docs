@@ -3,7 +3,7 @@ title: Extended FABs
 slug: components/extended-fab/accessibility
 section: components
 source: https://m3.material.io/components/extended-fab/accessibility
-updated: 2026-07-27T13:55:35.429Z
+updated: 2026-07-27T13:55:30.401Z
 tab: Accessibility
 description: Extended floating action buttons (extended FABs) help people take primary actions, just like FABs. They’re wider than FABs and include a text label, providing more detail and a larger target surface.
 header_image: ../../../assets/images/887b4662-mrokxauh-exfab.webp

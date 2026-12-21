@@ -3,7 +3,7 @@ title: Progress indicators
 slug: components/progress-indicators/specs
 section: components
 source: https://m3.material.io/components/progress-indicators/specs
-updated: 2026-07-29T13:37:52.778Z
+updated: 2026-07-29T13:37:47.883Z
 tab: Specs
 description: Progress indicators inform users about the status of ongoing processes, such as loading an app. It show the status of a process in real time.
 header_image: ../../../assets/images/b98c24cf-mrolmmmc-progress-indicator.webp
@@ -51,7 +51,7 @@ Browse the component elements, attributes, tokens, and their values. [View basel
 **Progress indicators tokens** · 3 token sets · 38 tokens · [live token table](https://m3.material.io/components/progress-indicators/specs) · [full token data](../../../tokens/raws/progress-indicators.json) · DSDB `TOKEN_TABLE.6f51f7ab7775a392`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -166,7 +166,7 @@ The circular and linear progress indicator had separate token sets. These are no
 **Progress indicators tokens** · 2 token sets · 18 tokens · [live token table](https://m3.material.io/components/progress-indicators/specs) · [full token data](../../../tokens/raws/progress-indicators-2.json) · DSDB `TOKEN_TABLE.6f51f7ab7775a392`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

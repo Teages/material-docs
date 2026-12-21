@@ -3,7 +3,7 @@ title: Loading indicator
 slug: components/loading-indicator/accessibility
 section: components
 source: https://m3.material.io/components/loading-indicator/accessibility
-updated: 2026-07-29T13:35:08.589Z
+updated: 2026-07-29T13:35:03.854Z
 tab: Accessibility
 description: Loading indicators show the progress of a process for a short wait time
 header_image: ../../../assets/images/9db90a3a-mroll4xd-loading-indicator.webp

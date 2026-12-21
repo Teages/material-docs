@@ -3,7 +3,7 @@ title: Jetpack Compose
 slug: develop/android/jetpack-compose
 section: develop
 source: https://m3.material.io/develop/android/jetpack-compose
-updated: 2026-07-28T07:03:05.793Z
+updated: 2026-11-18T16:00:52.042Z
 description: Android's modern toolkit for building native UI using Material 3
 header_image: ../../../assets/images/9aac1164-mrod22lr-jetpack-compose.webp
 ---
@@ -19,9 +19,15 @@ Android's modern toolkit for building native UI using Material 3
 The latest from Jetpack Compose
 
 ::: tip Do
-[![May 19, 2026](../../../assets/images/bc6aeee8-mpmh7vnx-develop1.webp)](https://m3.material.io/blog/material-is-compose-first)
+[![Nov 18, 2026](../../../assets/images/694786a1-mwmb5npd-compose-is-stable-header-image.webp)](https://m3.material.io/blog/compose-material-3-is-stable)
 
-Material Android is all-in on Compose. Read about upcoming Material Compose features like stable Expressive components, a Styles API for easier customization, and Navigation3 integration into the adaptive library.
+Build production-ready UIs with expressive components, theming, and improved accessibility
+:::
+
+::: tip Do
+[![May 19, 2026](../../../assets/images/31bc0200-mwmawrof-01-io26_133_tsv-2.webp)](https://m3.material.io/blog/material-is-compose-first)
+
+Material Android is all-in on Compose. Read about upcoming Material Compose features like stable Expressive components
 :::
 
 ::: tip Do

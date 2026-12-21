@@ -3,7 +3,7 @@ title: Menus
 slug: components/menus/accessibility
 section: components
 source: https://m3.material.io/components/menus/accessibility
-updated: 2026-07-28T07:32:19.493Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Accessibility
 description: Menus display a list of choices on a temporary surface. Menus can open from a variety of components, including icon buttons and text fields.
 header_image: ../../../assets/images/28de6038-mrolo9uj-menu.webp

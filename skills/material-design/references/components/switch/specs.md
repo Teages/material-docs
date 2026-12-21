@@ -3,7 +3,7 @@ title: Switch
 slug: components/switch/specs
 section: components
 source: https://m3.material.io/components/switch/specs
-updated: 2026-07-17T07:03:01.922Z
+updated: 2026-07-17T07:02:52.596Z
 tab: Specs
 description: Switches toggle the selection of an item on or off. Switches are the best way to let users adjust settings.
 header_image: ../../../assets/images/78ac94dc-mrol9oru-switch.webp
@@ -31,7 +31,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn more
 **Switch tokens** · 1 token set · 78 tokens · [live token table](https://m3.material.io/components/switch/specs) · [full token data](../../../tokens/raws/switch.json) · DSDB `TOKEN_TABLE.33b1b2925d9ff561`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

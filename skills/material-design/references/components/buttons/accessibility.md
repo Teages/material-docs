@@ -3,7 +3,7 @@ title: Buttons
 slug: components/buttons/accessibility
 section: components
 source: https://m3.material.io/components/buttons/accessibility
-updated: 2026-07-24T06:19:49.216Z
+updated: 2026-12-08T15:10:05.334Z
 tab: Accessibility
 description: Buttons help people take action, such as sending an email, sharing a document, or liking a comment. Common buttons prompt most actions in a UI.
 header_image: ../../../assets/images/26e051f0-mrokw4sd-buttons.webp

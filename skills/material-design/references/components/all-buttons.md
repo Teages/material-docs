@@ -3,7 +3,7 @@ title: All buttons
 slug: components/all-buttons
 section: components
 source: https://m3.material.io/components/all-buttons
-updated: 2026-07-17T06:58:41.575Z
+updated: 2026-11-17T21:47:49.162Z
 description: When choosing the right button for an action, consider the level of emphasis each button type provides
 header_image: ../../assets/images/48ca741b-mrokrjo9-all-buttons.webp
 ---
@@ -56,7 +56,7 @@ Each screen should contain a single prominent button for the primary action. Thi
 
 A product can show more than one button at a time in a layout. Use different color styles to create visual hierarchy and indicate the importance of each button.
 
-![3 types of hierarchy: high emphasis, medium emphasis, and low emphasis.](../../assets/images/365579e2-m0gpi7ar-2.webp)
+![3 types of hierarchy: high emphasis, medium emphasis, and low emphasis.](../../assets/images/b47fa552-mwl8437d-2.webp)
 
 A button’s level of emphasis helps determine its appearance, typography, and placement
 

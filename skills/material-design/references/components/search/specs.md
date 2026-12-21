@@ -3,7 +3,7 @@ title: Search
 slug: components/search/specs
 section: components
 source: https://m3.material.io/components/search/specs
-updated: 2026-07-27T04:04:05.736Z
+updated: 2026-12-14T10:24:23.906Z
 tab: Specs
 description: Search lets people enter a keyword or phrase to get relevant information. Search bars can display suggested keywords or phrases as the user types.
 header_image: ../../../assets/images/6aa7eaea-mrolplrw-search-bar.webp
@@ -21,9 +21,9 @@ Search lets people enter a keyword or phrase to get relevant information. Search
 
 When a person executes a **search**, results appear in a list below the search bar
 
-| Variant | M3        | M3 Expressive |
-| ------- | --------- | :-----------: |
-| Search  | Available |   Available   |
+| **Variant** | **M3**    | **M3 Expressive** |
+| ----------- | --------- | :---------------: |
+| Search      | Available |     Available     |
 
 ## Configurations
 
@@ -78,7 +78,7 @@ Use the table's menu to select a token set. The **search bar** set only contains
 **Search tokens** · 2 token sets · 85 tokens · [live token table](https://m3.material.io/components/search/specs) · [full token data](../../../tokens/raws/search.json) · DSDB `TOKEN_TABLE.07341534518f78d0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Platform: Web, Compose · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

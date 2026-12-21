@@ -3,7 +3,7 @@ title: Tabs
 slug: components/tabs/specs
 section: components
 source: https://m3.material.io/components/tabs/specs
-updated: 2026-07-17T07:03:01.541Z
+updated: 2026-12-02T21:09:34.091Z
 tab: Specs
 description: Tabs organize content across different screens, data sets, and other interactions.
 header_image: ../../../assets/images/2b3549ca-mrol7c2h-tabs.webp
@@ -15,7 +15,7 @@ Tabs organize content across different screens, data sets, and other interaction
 
 [Overview](overview.md) · **Specs** · [Guidelines](guidelines.md) · [Accessibility](accessibility.md)
 
-## Tokens and specs
+## Tokens & specs
 
 Select a component variant below to see its elements, attributes, tokens, and their values.
 
@@ -23,7 +23,7 @@ Select a component variant below to see its elements, attributes, tokens, and th
 **Tabs tokens** · 2 token sets · 83 tokens · [live token table](https://m3.material.io/components/tabs/specs) · [full token data](../../../tokens/raws/tabs.json) · DSDB `TOKEN_TABLE.6039f0080a95df1e`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -127,7 +127,7 @@ For secondary tabs.
 
 ## Primary tabs
 
-![6 elements of primary tabs.](../../../assets/images/f11cce33-m2lequcy-1.webp)
+![6 elements of primary tabs.](../../../assets/images/54bb9142-mx6ksuv9-01-3p.webp)
 
 1. Container
 2. Badge (optional)
@@ -140,9 +140,9 @@ For secondary tabs.
 
 Color values are implemented through [design tokens](../../foundations/design-tokens/overview.md "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code."). For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-![7 color roles applied to primary tabs in light and dark themes.](../../../assets/images/14fa8ae7-m2lerpx7-2.webp)
+![7 color roles applied to primary tabs.](../../../assets/images/d2f2ae8e-mx6ktwei-02-3p.webp)
 
-Primary tab color roles used for light and dark schemes:
+Primary tab color roles used for light and dark themes:
 
 1. Surface
 2. Primary
@@ -154,7 +154,7 @@ Primary tab color roles used for light and dark schemes:
 
 ### Primary tabs states
 
-![Diagram of all primary tab states in both light and dark mode](../../../assets/images/ad1b08a3-m8t9w5tr-03-3p.webp)
+![Diagram of all primary tab states in both light and dark mode.](../../../assets/images/f6a7a386-mx6kx7e9-03-3p.webp)
 
 1. Enabled (active destination)
 2. Hover (active destination)
@@ -167,7 +167,7 @@ Primary tab color roles used for light and dark schemes:
 
 ## Secondary tabs
 
-![5 elements of secondary tabs.](../../../assets/images/3d8b0bbb-m2letsf5-4.webp)
+![5 elements of secondary tabs.](../../../assets/images/937f2f8a-mx6ky1lo-04-3p.webp)
 
 1. Container
 2. Badge (optional)
@@ -179,9 +179,9 @@ Primary tab color roles used for light and dark schemes:
 
 Color values are implemented through [design tokens](../../foundations/design-tokens/overview.md "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code."). For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-![5 color roles applied to secondary tabs in light and dark themes.](../../../assets/images/7cabd2a8-m2leuvo3-5.webp)
+![5 color roles applied to secondary tabs in light and dark themes.](../../../assets/images/580c262d-mx6kyvzs-05-3p.webp)
 
-Secondary tab color roles used for light and dark schemes:
+Secondary tab color roles used for light and dark themes:
 
 1. Surface
 2. On surface
@@ -191,7 +191,7 @@ Secondary tab color roles used for light and dark schemes:
 
 ### Secondary tabs states
 
-![Diagram of all secondary tab states in both light and dark mode](../../../assets/images/ec003a22-m8t9wue2-06-3p.webp)
+![Diagram of all secondary tab states in both light and dark mode.](../../../assets/images/bf6c1e68-mx6kzdp8-06-3p.webp)
 
 1. Enabled (active destination)
 2. Hover (active destination)
@@ -204,18 +204,18 @@ Secondary tab color roles used for light and dark schemes:
 
 ## Measurements
 
-![Diagram of measurements for four and two tabs per container, including icon and label placement.](../../../assets/images/56e39383-m92tisv3-07-3p.webp)
+![Diagram of measurements for 4 and 2 tabs per container, including icon and label placement.](../../../assets/images/3ee0d91b-mx6l0ty3-07-3p.webp)
 
 Tabs are divided into equal sections, with labels and icons positioned vertically centered. The divider is included in the height, placed inside the container.
 
-![Diagram of Primary tab active indicator measurements.](../../../assets/images/0ec10a4b-m92thj1h-08-3p.webp)
+![Diagram of Primary tab active indicator measurements.](../../../assets/images/b66ed389-mx6l1y6o-08-3p.webp)
 
-Primary tab active indicators are inset 2dp on each side, have a fully rounded corner radius, and a minimum length of 24dp.
+Primary tab active indicators are inset 2dp on each side, have a fully rounded corner radius, and a minimum length of 24dp
 
 |                Attribute               |    Value   |
 | :------------------------------------: | :--------: |
-|   Container height (label text only)   |    48dp    |
-| Container height (icon and label text) |    64dp    |
+|   Container height (label text only)   |    47dp    |
+| Container height (icon and label text) |    63dp    |
 |                Icon size               |    24dp    |
 |             Divider height             |     1dp    |
 |     Primary active indicator height    |     3dp    |

@@ -3,7 +3,7 @@ title: Snackbar
 slug: components/snackbar/specs
 section: components
 source: https://m3.material.io/components/snackbar/specs
-updated: 2026-07-28T08:03:08.607Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Specs
 description: Snackbars provide brief messages about app processes at the bottom of the screen.
 header_image: ../../../assets/images/80fde276-mrolbxf9-snack-bars.webp
@@ -30,7 +30,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn more
 **Snackbar tokens** · 1 token set · 40 tokens · [live token table](https://m3.material.io/components/snackbar/specs) · [full token data](../../../tokens/raws/snackbar.json) · DSDB `TOKEN_TABLE.346ae12a744b45dd`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

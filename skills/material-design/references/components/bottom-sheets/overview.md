@@ -3,7 +3,7 @@ title: Bottom sheets
 slug: components/bottom-sheets/overview
 section: components
 source: https://m3.material.io/components/bottom-sheets/overview
-updated: 2026-07-28T07:45:12.661Z
+updated: 2026-12-03T19:30:55.621Z
 tab: Overview
 description: Bottom sheets are surfaces containing supplementary content, anchored to the bottom of the screen.
 header_image: ../../../assets/images/6c46e006-mrolk9tf-bottom-sheet.webp
@@ -17,12 +17,12 @@ Bottom sheets are surfaces containing supplementary content, anchored to the bot
 
 ![Bottom sheets](../../../assets/images/6c46e006-mrolk9tf-bottom-sheet.webp)
 
-- Use bottom sheets in [compact](../../foundations/layout/breakpoints/compact.md "Window widths smaller than 600dp, such as a phone in portrait orientation.") and [medium breakpoints](../../foundations/layout/breakpoints/medium.md "Window widths from 600dp to 839dp, such as a tablet or foldable in portrait orientation.")
+- Use bottom sheets at [compact](../../foundations/layout/breakpoints/compact.md "Window widths smaller than 600dp, such as a phone in portrait orientation.") and [medium breakpoints](../../foundations/layout/breakpoints/medium.md "Window widths from 600dp to 839dp, such as a tablet or foldable in portrait orientation.")
 - Two variants: standard and modal
-- Content should be additional or secondary (not the app’s main content)
+- Content should be secondary, and not the product’s main content
 - Bottom sheets can be dismissed in order to interact with the main content
 
-![Side by side view of standard bottom sheet modal bottom sheet](../../../assets/images/e1cf0d55-lvp3m82k-1.webp)
+![Side by side view of standard and modal bottom sheets.](../../../assets/images/a8cf1624-mx7tlnut-01.webp)
 
 1. Standard bottom sheet
 2. Modal bottom sheet
@@ -43,4 +43,6 @@ Bottom sheets are surfaces containing supplementary content, anchored to the bot
 - Shape: Bottom sheets have a 28dp top corner radius
 - Layout: New max-width of 640dp and an optional drag handle with an accessible 48dp hit target
 
-![Diagram of floating sheet set on screen background](../../../assets/images/48a4b208-lvp3mrmz-2.webp)
+![M3 bottom sheet on mobile.](../../../assets/images/cc300f5a-mx7tjr2j-02.webp)
+
+M3 bottom sheet

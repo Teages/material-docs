@@ -3,7 +3,7 @@ title: Tooltips
 slug: components/tooltips/accessibility
 section: components
 source: https://m3.material.io/components/tooltips/accessibility
-updated: 2026-07-17T07:03:02.412Z
+updated: 2026-12-03T22:59:37.700Z
 tab: Accessibility
 description: Tooltips display brief labels or messages. Tooltips are informative, specific, and action-oriented text labels that provide contextual support
 header_image: ../../../assets/images/85dcf0fb-mrokvaf6-tooltips.webp
@@ -27,7 +27,7 @@ People should be able to do the following using assistive technology:
 Plain and rich tooltips without required actions should remain on screen long enough for people to receive the information without disrupting their existing flow or task.
 
 ::: tip Do
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fm1i00uln-lwj9io0m-GM3-Components-ToolTips-Guidelines-1-v01.mp4?alt=media" aria-label="A cursor hovers over an icon that identifies it as a star, which remains after moving away."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmx859hvx-GM3%20-%20Tooltips%20-%20v1%20(1).mp4?alt=media" aria-label="A cursor hovers over an icon that identifies it as a star, which remains after moving away."></video>
 
 Plain tooltips should remain on the screen temporarily after the cursor moves away
 :::
@@ -54,7 +54,7 @@ Avoid trapping screen reader and keyboard focus on rich tooltips.
 
 People should be able to move linearly through the rest of the page.
 
-![Different elements of a rich tooltip are given a focus order, moving from parent element to inline link to text button.](../../../assets/images/72ad326f-mjha0vdq-04.webp)
+![Different elements of a rich tooltip are given a focus order, moving from parent element to inline link to text button.](../../../assets/images/72ad326f-mjhffpvg-04.webp)
 
 1. Parent element
 2. Inline link

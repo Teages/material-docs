@@ -3,7 +3,7 @@ title: Date pickers
 slug: components/date-pickers/accessibility
 section: components
 source: https://m3.material.io/components/date-pickers/accessibility
-updated: 2026-07-27T14:12:27.562Z
+updated: 2026-10-22T09:39:07.139Z
 tab: Accessibility
 description: Date pickers let people select a date, or a range of dates. Date pickers can display past, present, or future dates.
 header_image: ../../../assets/images/f7780654-mrolej37-date-picker.webp

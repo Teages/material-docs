@@ -3,7 +3,7 @@ title: Style guide
 slug: foundations/content-design/style-guide/word-choice
 section: foundations
 source: https://m3.material.io/foundations/content-design/style-guide/word-choice
-updated: 2026-08-04T07:53:19.197Z
+updated: 2026-08-04T07:53:14.777Z
 tab: Word choice
 description: UI text should be understandable by anyone, anywhere
 header_image: ../../../../assets/images/fa64e927-mrodh0vv-content-design.webp

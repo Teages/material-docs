@@ -3,7 +3,7 @@ title: States
 slug: foundations/interaction/states/overview
 section: foundations
 source: https://m3.material.io/foundations/interaction/states/overview
-updated: 2026-07-17T05:30:22.307Z
+updated: 2026-07-17T05:30:14.238Z
 tab: Overview
 description: States show the interaction status of a component or UI element
 header_image: ../../../../assets/images/5ed4705d-mrodtmx2-gestures.webp

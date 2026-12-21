@@ -3,7 +3,7 @@ title: Typography
 slug: styles/typography/overview
 section: styles
 source: https://m3.material.io/styles/typography/overview
-updated: 2026-08-28T15:09:40.768Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Overview
 description: Use typography to make content readable and beautiful
 header_image: ../../../assets/images/d80420f7-mroebtvb-typography.webp

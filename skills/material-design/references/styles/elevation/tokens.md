@@ -3,7 +3,7 @@ title: Elevation
 slug: styles/elevation/tokens
 section: styles
 source: https://m3.material.io/styles/elevation/tokens
-updated: 2026-07-17T05:03:59.318Z
+updated: 2026-12-01T21:06:02.547Z
 tab: Tokens
 description: Elevation is the distance between two surfaces on the z-axis
 header_image: ../../../assets/images/861cb0a4-mroe5jof-elevation.webp
@@ -23,7 +23,7 @@ Elevation levels can be implemented with tokens. Surface tint color is deprecate
 **Elevation tokens** · 1 token set · 7 tokens · [live token table](https://m3.material.io/styles/elevation/tokens) · [full token data](../../../tokens/raws/elevation.json) · DSDB `ELEVATION.20543ce18892f7d9`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -44,9 +44,9 @@ Elevation level tokens
 
 ## Component elevation
 
-Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused (which usually raises elevation by one level). Elevation has no shadow or value of its own by default.
+Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused, which usually raises elevation by one level. Elevation has no shadow or value of its own by default.
 
-| Resting level | Component                                                                                                                                                                                                                                                                                                                                                               | DP Height |
+| Resting level | Component                                                                                                                                                                                                                                                                                                                                                               | dp height |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | 5             | (not assigned as resting level)                                                                                                                                                                                                                                                                                                                                         | 12dp      |
 | 4             | (not assigned as resting level)                                                                                                                                                                                                                                                                                                                                         | 8dp       |

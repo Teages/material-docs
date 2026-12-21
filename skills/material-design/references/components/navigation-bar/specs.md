@@ -3,7 +3,7 @@ title: Navigation bar
 slug: components/navigation-bar/specs
 section: components
 source: https://m3.material.io/components/navigation-bar/specs
-updated: 2026-07-28T07:36:27.700Z
+updated: 2026-08-18T05:24:51.350Z
 tab: Specs
 description: Navigation bars let people switch between UI views on smaller devices. They’re a common navigation component on handheld screens.
 header_image: ../../../assets/images/ed5a347d-mrolprcj-nav-bar.webp
@@ -50,13 +50,13 @@ In compact windows, navigation bars use vertical items. In medium windows, navig
 
 ## Tokens & specs
 
-Use the table's menu to switch between token sets for the navigation bar and the nav items. [](#3425f33a-0b11-492a-ae5a-40d63f939384)[Learn about design tokens](../../foundations/design-tokens/overview.md)
+Use the table's menu to switch between token sets for the navigation bar and the nav items. [Learn about design tokens](../../foundations/design-tokens/overview.md)
 
 ::: token-table navigation-bar
 **Navigation bar tokens** · 3 token sets · 33 tokens · [live token table](https://m3.material.io/components/navigation-bar/specs) · [full token data](../../../tokens/raws/navigation-bar.json) · DSDB `TOKEN_TABLE.52865380210a9b69`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -191,8 +191,6 @@ Navigation bar width and margins for compact and medium windows.<br>
 6. Large badge
 7. Large badge label
 
-<a id="3425f33a-0b11-492a-ae5a-40d63f939384"></a>
-
 ### Tokens & specs
 
 These tokens are for the baseline navigation bar.
@@ -201,7 +199,7 @@ These tokens are for the baseline navigation bar.
 **Navigation bar tokens** · 4 token sets · 85 tokens · [live token table](https://m3.material.io/components/navigation-bar/specs) · [full token data](../../../tokens/raws/navigation-bar-2.json) · DSDB `TOKEN_TABLE.52865380210a9b69`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

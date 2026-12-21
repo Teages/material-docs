@@ -3,7 +3,7 @@ title: Radio button
 slug: components/radio-button/specs
 section: components
 source: https://m3.material.io/components/radio-button/specs
-updated: 2026-07-17T07:17:47.331Z
+updated: 2026-08-04T10:48:45.543Z
 tab: Specs
 description: Radio buttons allow users to select one option from a set.
 header_image: ../../../assets/images/4f5493ed-mrolqz3g-radio-button.webp
@@ -29,7 +29,7 @@ Radio buttons allow users to select one option from a set.
 **Radio button tokens** · 1 token set · 26 tokens · [live token table](https://m3.material.io/components/radio-button/specs) · [full token data](../../../tokens/raws/radio-button.json) · DSDB `TOKEN_TABLE.6acb269a58d5f93f`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

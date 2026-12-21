@@ -3,7 +3,7 @@ title: Grids & spacing
 slug: foundations/layout/grids-spacing/density
 section: foundations
 source: https://m3.material.io/foundations/layout/grids-spacing/density
-updated: 2026-07-17T05:07:21.447Z
+updated: 2026-12-14T16:57:21.448Z
 tab: Density
 description: Grids and spacing organize content and actions for any layout
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp
@@ -109,7 +109,7 @@ To ensure density settings can be easily reverted, settings interactions must us
 
 Don't scale layouts below 48x48dp by default.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fm7fb8wiw-GM3_Expressive_Density_12a_IA_v03.mp4?alt=media" aria-label="A density menu with large, medium, and small options to customize the screen layout of a table on desktop."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxnic7lk-Gm3%20-%20Layout%20-%20Density%20-%20IA%20-v02.mp4?alt=media" aria-label="A density menu with large, medium, and small options to customize the screen layout of a table on desktop."></video>
 
 People can opt in to dense layouts in settings
 

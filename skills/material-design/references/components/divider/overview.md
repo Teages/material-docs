@@ -3,7 +3,7 @@ title: Divider
 slug: components/divider/overview
 section: components
 source: https://m3.material.io/components/divider/overview
-updated: 2026-07-17T07:13:07.955Z
+updated: 2026-12-03T16:23:15.925Z
 tab: Overview
 description: A divider is a thin line that groups content in lists and containers.
 header_image: ../../../assets/images/a7c150fd-mrolhaoy-divider.webp
@@ -21,9 +21,9 @@ A divider is a thin line that groups content in lists and containers.
 - Only use dividers if items can’t be grouped with open space
 - Use dividers to group things, not separate individual items
 
-![Screen shot of five stacked dividers](../../../assets/images/74ec73f3-lv6aebbf-1.webp)
+![A mobile app with a list of 5 podcasts, each separated by a divider.](../../../assets/images/38df1750-mx7p9wy0-01.webp)
 
-Dividers separating items in a list
+Dividers organize content in a list for easy scanning
 
 ## Availability & resources
 
@@ -37,9 +37,9 @@ Dividers separating items in a list
 
 ## Differences from M2
 
-- Color: New color mappings and compatibility with dynamic color
+- Color: New color mappings and compatibility with [dynamic color](../../styles/color/dynamic/choosing-a-source.md "Dynamic color takes a single color from a user's wallpaper or in-app content and creates an accessible color scheme assigned to elements in the UI.")
 - Configurations: Ability to have vertical dividers
 
-![Screen shot of three dividers](../../../assets/images/5aea8367-lv6afl2u-2.webp)
+![Inbox with 3 emails, separated by GM3 dividers.](../../../assets/images/65282c02-mx7pas95-02.webp)
 
 Dividers have new color mappings

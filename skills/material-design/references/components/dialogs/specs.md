@@ -3,7 +3,7 @@ title: Dialogs
 slug: components/dialogs/specs
 section: components
 source: https://m3.material.io/components/dialogs/specs
-updated: 2026-07-28T07:11:33.307Z
+updated: 2026-07-28T07:11:26.061Z
 tab: Specs
 description: Dialogs provide important prompts in a user flow. Use dialogs to make sure users act on information
 header_image: ../../../assets/images/982ed86e-mrolg618-dialog.webp
@@ -23,7 +23,7 @@ Select a component variant below to see its elements, attributes, [tokens](../..
 **Dialogs tokens** · 2 token sets · 101 tokens · [live token table](https://m3.material.io/components/dialogs/specs) · [full token data](../../../tokens/raws/dialogs.json) · DSDB `TOKEN_TABLE.0b1e39a67d5bafdc`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

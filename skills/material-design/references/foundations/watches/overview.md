@@ -3,7 +3,7 @@ title: Design for watches
 slug: foundations/watches/overview
 section: foundations
 source: https://m3.material.io/foundations/watches/overview
-updated: 2026-07-17T05:36:36.316Z
+updated: 2026-07-17T05:36:26.485Z
 tab: Overview
 description: Watches have special design considerations and interaction patterns
 header_image: ../../../assets/images/729910f3-mroczzd8-foundations.webp

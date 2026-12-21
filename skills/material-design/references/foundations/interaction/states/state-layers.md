@@ -3,7 +3,7 @@ title: States
 slug: foundations/interaction/states/state-layers
 section: foundations
 source: https://m3.material.io/foundations/interaction/states/state-layers
-updated: 2026-07-17T05:30:22.307Z
+updated: 2026-07-17T05:30:14.238Z
 tab: State layers
 description: States show the interaction status of a component or UI element
 header_image: ../../../../assets/images/5ed4705d-mrodtmx2-gestures.webp
@@ -69,7 +69,7 @@ Four overlay states and their values:
 **State opacities tokens** · 1 token set · 5 tokens · [live token table](https://m3.material.io/foundations/interaction/states/state-layers) · [full token data](../../../../tokens/raws/interaction-states-state-layers.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **State opacities** · `md.sys.state` · 5 tokens

@@ -3,7 +3,7 @@ title: Usability
 slug: foundations/usability/overview
 section: foundations
 source: https://m3.material.io/foundations/usability/overview
-updated: 2026-07-17T05:36:34.121Z
+updated: 2026-07-17T05:36:26.485Z
 tab: Overview
 description: Usability focuses on making products intuitive and easy to understand for everyone
 header_image: ../../../assets/images/729910f3-mroczzd8-foundations.webp

@@ -3,7 +3,7 @@ title: FAB menu
 slug: components/fab-menu/specs
 section: components
 source: https://m3.material.io/components/fab-menu/specs
-updated: 2026-07-17T06:58:41.835Z
+updated: 2026-07-17T06:58:33.953Z
 tab: Specs
 description: The floating action button (FAB) menu opens from a FAB to display multiple related actions
 header_image: ../../../assets/images/951102e8-mrokyk8h-fab_menu.webp
@@ -47,7 +47,7 @@ Use the table's menu to switch token sets. The FAB menu has a common token set a
 **FAB menu tokens** · 7 token sets · 117 tokens · [live token table](https://m3.material.io/components/fab-menu/specs) · [full token data](../../../tokens/raws/fab-menu.json) · DSDB `TOKEN_TABLE.1a076cec8bc202c2`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

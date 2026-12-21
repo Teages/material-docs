@@ -3,7 +3,7 @@ title: FAB menu
 slug: components/fab-menu/guidelines
 section: components
 source: https://m3.material.io/components/fab-menu/guidelines
-updated: 2026-07-17T06:58:41.835Z
+updated: 2026-07-17T06:58:33.953Z
 tab: Guidelines
 description: The floating action button (FAB) menu opens from a FAB to display multiple related actions
 header_image: ../../../assets/images/951102e8-mrokyk8h-fab_menu.webp

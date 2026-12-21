@@ -3,7 +3,7 @@ title: Carousel
 slug: components/carousel/specs
 section: components
 source: https://m3.material.io/components/carousel/specs
-updated: 2026-08-18T17:48:11.944Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Specs
 description: Carousels show a collection of items that can be scrolled on and off the screen. Contain visual items like images or video, along with optional label text.
 header_image: ../../../assets/images/02bf71b0-mrol8uqv-carousel.webp
@@ -30,7 +30,7 @@ Browse the component elements, attributes, tokens, and their values.
 **Carousel tokens** · 1 token set · 27 tokens · [live token table](https://m3.material.io/components/carousel/specs) · [full token data](../../../tokens/raws/carousel.json) · DSDB `TOKEN_TABLE.43a124d2adc8a2ef`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

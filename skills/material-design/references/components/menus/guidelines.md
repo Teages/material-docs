@@ -3,7 +3,7 @@ title: Menus
 slug: components/menus/guidelines
 section: components
 source: https://m3.material.io/components/menus/guidelines
-updated: 2026-07-28T07:32:19.493Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Guidelines
 description: Menus display a list of choices on a temporary surface. Menus can open from a variety of components, including icon buttons and text fields.
 header_image: ../../../assets/images/28de6038-mrolo9uj-menu.webp
@@ -265,15 +265,11 @@ In dense products, such as on desktop, menus can open instantly to reduce motion
 
 Desktop menus can open instantly
 
-### Filtering
+### Searching and filtering
 
-A menu can include a text field to filter options. This pattern is also known as autocomplete. 
+A menu can be paired with a text field to help people choose the right option. This pattern is also known as a combo box or autocomplete.<br><br>As text is entered, the list highlights the nearest matching value, or filters to the items matching the input.<br><br>[More on this pattern at the W3C](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/)
 
-As someone types, the list of menu options filters to show relevant results. This helps people quickly find the right option from a long list. 
-
-Menu items ease into their new position as the menu is filtered.
-
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmhloarxl-GM3_Menus_Guidelines%2025_IA_v01.mp4?alt=media" aria-label="An animation showing a text field being typed into. As text is added, the list of menu items below filters down to show only matching options."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fm3%2Fimages%2Fmufvcs9i-Baseline%20%20-%20ComboBox%20-%20Guidelines%2013%20-%20IA%20-V01%20(1).mp4?alt=media" aria-label="An animation showing a text field being typed into. As text is added, the list of menu items below filters down to show only matching options."></video>
 
 As a person types in the text field, the menu options filter to match the input
 

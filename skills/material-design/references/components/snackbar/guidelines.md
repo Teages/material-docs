@@ -3,7 +3,7 @@ title: Snackbar
 slug: components/snackbar/guidelines
 section: components
 source: https://m3.material.io/components/snackbar/guidelines
-updated: 2026-07-28T08:03:08.607Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Guidelines
 description: Snackbars provide brief messages about app processes at the bottom of the screen.
 header_image: ../../../assets/images/80fde276-mrolbxf9-snack-bars.webp

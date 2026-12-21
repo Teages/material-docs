@@ -3,7 +3,7 @@ title: Bottom sheets
 slug: components/bottom-sheets/specs
 section: components
 source: https://m3.material.io/components/bottom-sheets/specs
-updated: 2026-07-28T07:45:12.661Z
+updated: 2026-12-03T19:30:55.621Z
 tab: Specs
 description: Bottom sheets are surfaces containing supplementary content, anchored to the bottom of the screen.
 header_image: ../../../assets/images/6c46e006-mrolk9tf-bottom-sheet.webp
@@ -15,15 +15,17 @@ Bottom sheets are surfaces containing supplementary content, anchored to the bot
 
 [Overview](overview.md) · **Specs** · [Guidelines](guidelines.md) · [Accessibility](accessibility.md)
 
+## Anatomy
+
 Modal bottom sheets are above a scrim while standard bottom sheets don't have a scrim. Besides this, both variants of bottom sheets have the same specs.
 
-![Diagram of container, drag handle, scrim](../../../assets/images/37d5f5f5-lvutved1-1.webp)
+![Diagram of a bottom sheet’s container, drag handle, scrim.](../../../assets/images/e46d6239-mx7x3zpr-01-3p.webp)
 
 1. Container
 2. Drag handle (optional)
-3. Scrim
+3. Scrim (modal only)
 
-## Tokens and specs
+## Tokens & specs
 
 Browse the component elements, attributes, tokens, and their values. [*Learn more about design tokens*](../../foundations/design-tokens/overview.md)
 
@@ -31,7 +33,7 @@ Browse the component elements, attributes, tokens, and their values. [*Learn mo
 **Bottom sheets tokens** · 1 token set · 13 tokens · [live token table](https://m3.material.io/components/bottom-sheets/specs) · [full token data](../../../tokens/raws/bottom-sheets.json) · DSDB `TOKEN_TABLE.75e530a1014802b3`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -60,9 +62,9 @@ For bottom sheets.
 
 Color values are implemented through [design tokens](../../foundations/design-tokens/overview.md "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code."). For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](../../foundations/design-tokens/overview.md)
 
-![Two diagrams featuring color opposites of scrim, container, drag handle](../../../assets/images/f6936bd1-lvutweax-2.webp)
+![2 diagrams featuring bottom sheet elements in light and dark modes.](../../../assets/images/c57333c5-mx7x5oog-02-3p.webp)
 
-Bottom sheet color roles used for both light and dark schemes:
+Bottom sheet color roles used for both light and dark themes:
 
 1. Scrim\*
 2. On surface variant
@@ -72,16 +74,16 @@ Bottom sheet color roles used for both light and dark schemes:
 
 ## Measurements
 
-![Bottom sheet on larger device with 56dp top and 56dp side margins](../../../assets/images/0b2c6a58-lvutx4kk-3.webp)
+Bottom sheets span the full window width up to 640dp. When the window width exceeds 640dp, bottom sheets adjust to have a top margin of 56dp and side margins of 56dp.
+
+![Bottom sheet on larger device with 56dp top and 56dp side margins.](../../../assets/images/00578517-mx7x6xni-03-3p.webp)
 
 Bottom sheet padding and size measurements
-
-Bottom sheets span the full window width up to 640dp. When the window width exceeds 640dp, bottom sheets adjust to have a top margin of 56dp and side margins of 56dp. 
 
 | Attribute                               | Value                             |
 | --------------------------------------- | --------------------------------- |
 | Drag handle alignment (horizontal)      | Center                            |
-| Drag handle padding top/bottom          | 22dp                              |
+| Drag handle padding top/bottom          | 16dp                              |
 | Top margin                              | 72dp                              |
 | Top margin (window width > 640dp)       | 56dp                              |
 | Start/end margin (window width > 640dp) | 56dp                              |

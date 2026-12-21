@@ -3,7 +3,7 @@ title: Canonical layout examples
 slug: foundations/layout/canonical-examples/supporting-pane
 section: foundations
 source: https://m3.material.io/foundations/layout/canonical-examples/supporting-pane
-updated: 2026-07-17T04:57:39.159Z
+updated: 2026-07-17T04:57:22.302Z
 tab: Supporting pane
 description: Canonical layout examples are designs for common screen layouts across all breakpoints
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp

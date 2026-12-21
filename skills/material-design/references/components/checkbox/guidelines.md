@@ -3,7 +3,7 @@ title: Checkbox
 slug: components/checkbox/guidelines
 section: components
 source: https://m3.material.io/components/checkbox/guidelines
-updated: 2026-08-12T09:53:04.800Z
+updated: 2026-08-12T09:52:55.631Z
 tab: Guidelines
 description: Checkboxes allow users to select one or more items from a set. Checkboxes can turn an option on or off.
 header_image: ../../../assets/images/004cd063-mrolb4sl-checkbox.webp

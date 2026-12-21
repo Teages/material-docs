@@ -3,7 +3,7 @@ title: Motion physics system
 slug: styles/motion/overview/how-it-works
 section: styles
 source: https://m3.material.io/styles/motion/overview/how-it-works
-updated: 2026-07-17T05:25:55.367Z
+updated: 2026-07-17T05:24:35.674Z
 tab: How it works
 description: The motion physics system makes a UI expressive and easy to use
 header_image: ../../../../assets/images/61e083a5-mroe7x9e-motion.webp
@@ -27,7 +27,7 @@ The motion physics system makes a UI expressive and easy to use
 
 Material introduced the **motion physics system** with M3 Expressive. This new physics-based system makes interactions and transitions feel more alive, fluid, and natural. It represents a new motion language for Google products, and is easier to implement and customize than ever before. 
 
-The physics system is replacing the previous system based on [easing and duration](../easing-and-duration/applying-easing-and-duration.md).
+The physics system is replacing the previous system based on [easing and duration](../easing-and-duration/applying-easing-duration.md).
 
 [More on M3 Expressive](https://m3.material.io/blog/building-with-m3-expressive)
 

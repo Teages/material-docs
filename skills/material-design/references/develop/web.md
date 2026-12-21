@@ -3,7 +3,7 @@ title: Web
 slug: develop/web
 section: develop
 source: https://m3.material.io/develop/web
-updated: 2026-07-17T05:36:33.730Z
+updated: 2026-07-17T05:36:26.485Z
 description: Material Web is Google’s component library for building applications that work in any web framework.
 header_image: ../../assets/images/649a2229-mrod4hrb-web.webp
 ---

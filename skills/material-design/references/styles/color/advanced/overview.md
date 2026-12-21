@@ -3,7 +3,7 @@ title: Advanced customizations
 slug: styles/color/advanced/overview
 section: styles
 source: https://m3.material.io/styles/color/advanced/overview
-updated: 2026-07-17T04:53:46.229Z
+updated: 2026-12-02T18:21:46.882Z
 tab: Overview
 description: Apply, define, or adjust colors to create a fine-tuned, unique color experience
 header_image: ../../../../assets/images/c104f12e-mroe1r89-color.webp
@@ -19,9 +19,9 @@ Apply, define, or adjust colors to create a fine-tuned, unique color experience
 
 From changing a component’s default color mapping to creating additional color roles, advanced customizations fall within one of three general actions: applying, defining, or adjusting colors.
 
-![Collage of green primary color mapped to a custom volume component; a custom teal tertiary color role applied to a weather widget; a custom orange caution color; and an illustration of an avatar in yellow, red, and green color themes](../../../../assets/images/d3785fe9-lwt29uqj-1.webp)
+![Collage of purple primary color mapped to a custom volume component; a custom teal tertiary color role applied to a weather widget; a custom orange caution color; and an illustration of an avatar in yellow, red, and green color themes.](../../../../assets/images/d83deea8-mx6a40p8-01.webp)
 
-Advanced customizations include the ability to remap colors on components; define new colors in addition to the scheme; define custom color roles; and apply dynamic color to imagery.
+Advanced customizations include the ability to remap colors on components, define new colors in addition to the scheme, define custom color roles, and apply dynamic color to imagery
 
 ## Apply colors
 

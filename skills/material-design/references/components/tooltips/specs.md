@@ -3,7 +3,7 @@ title: Tooltips
 slug: components/tooltips/specs
 section: components
 source: https://m3.material.io/components/tooltips/specs
-updated: 2026-07-17T07:03:02.412Z
+updated: 2026-12-03T22:59:37.700Z
 tab: Specs
 description: Tooltips display brief labels or messages. Tooltips are informative, specific, and action-oriented text labels that provide contextual support
 header_image: ../../../assets/images/85dcf0fb-mrokvaf6-tooltips.webp
@@ -20,28 +20,35 @@ Tooltips display brief labels or messages. Tooltips are informative, specific, a
 Select a component variant below to see its attributes, tokens, and values.
 
 ::: token-table tooltips
-**Tooltips tokens** · 2 token sets · 44 tokens · [live token table](https://m3.material.io/components/tooltips/specs) · [full token data](../../../tokens/raws/tooltips.json) · DSDB `TOKEN_TABLE.37697297db0555a6`
+**Tooltips tokens** · 2 token sets · 51 tokens · [live token table](https://m3.material.io/components/tooltips/specs) · [full token data](../../../tokens/raws/tooltips.json) · DSDB `TOKEN_TABLE.37697297db0555a6`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
-**Tooltip - Plain** · `md.comp.plain-tooltip` · 9 tokens
+**Tooltip - Plain** · `md.comp.plain-tooltip` · 16 tokens
 
 For plain tooltips.
 
 | Group | Token | Type | Reference chain | Resolved value | Other contexts |
 | --- | --- | --- | --- | --- | --- |
-| Enabled › Container | `md.comp.plain-tooltip.container.color` | Color | `md.sys.color.inverse-surface` → `md.ref.palette.neutral20` | `#322F35` | Dark: `#E6E0E9` via `md.ref.palette.neutral90` |
-| Enabled › Container | `md.comp.plain-tooltip.container.shape` | Shape | `md.sys.shape.corner.extra-small` | `Rounded corners 4dp` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.font` | Font names | `md.sys.typescale.body-small.font` → `md.ref.typeface.plain` | `Roboto` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.line-height` | Line height | `md.sys.typescale.body-small.line-height` | `16pt` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.size` | Font size | `md.sys.typescale.body-small.size` | `12pt` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.weight` | Font weight | `md.sys.typescale.body-small.weight` → `md.ref.typeface.weight-regular` | `400` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.tracking` | Font tracking | `md.sys.typescale.body-small.tracking` | `0.4pt` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.type` | Typography | composite<br>font names: `md.comp.plain-tooltip.supporting-text.font` → `md.sys.typescale.body-small.font` → `md.ref.typeface.plain`<br>font weight: `md.comp.plain-tooltip.supporting-text.weight` → `md.sys.typescale.body-small.weight` → `md.ref.typeface.weight-regular`<br>font size: `md.comp.plain-tooltip.supporting-text.size` → `md.sys.typescale.body-small.size`<br>line height: `md.comp.plain-tooltip.supporting-text.line-height` → `md.sys.typescale.body-small.line-height`<br>font tracking: `md.comp.plain-tooltip.supporting-text.tracking` → `md.sys.typescale.body-small.tracking` | `Roboto · weight 400 · size 12pt · line height 16pt · tracking 0.4pt` | — |
-| Enabled › Supporting text | `md.comp.plain-tooltip.supporting-text.color` | Color | `md.sys.color.inverse-on-surface` → `md.ref.palette.neutral95` | `#F5EFF7` | Dark: `#322F35` via `md.ref.palette.neutral20`<br>Medium contrast: `#FFFFFF` via `md.ref.palette.neutral100`<br>High contrast: `#FFFFFF` via `md.ref.palette.neutral100` |
+| Container | `md.comp.plain-tooltip.container.color` | Color | `md.sys.color.inverse-surface` → `md.ref.palette.neutral20` | `#322F35` | Dark: `#E6E0E9` via `md.ref.palette.neutral90` |
+| Container | `md.comp.plain-tooltip.container.shape` | Shape | `md.sys.shape.corner.extra-small` | `Rounded corners 4dp` | — |
+| Layout | `md.comp.plain-tooltip.min-height` | Length | — | `24dp` | — |
+| Layout | `md.comp.plain-tooltip.max-width` | Length | — | `320dp` | — |
+| Layout | `md.comp.plain-tooltip.max-height` | Length | — | `56dp` | — |
+| Layout | `md.comp.plain-tooltip.gap.trigger-tooltip` | Length | `md.sys.measurement.space50` | `4dp` | — |
+| Layout | `md.comp.plain-tooltip.padding.vertical` | Length | `md.sys.measurement.space50` | `4dp` | — |
+| Layout | `md.comp.plain-tooltip.padding.horizontal` | Length | `md.sys.measurement.space100` | `8dp` | — |
+| Layout | `md.comp.plain-tooltip.min-width` | Length | — | `40dp` | — |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.color` | Color | `md.sys.color.inverse-on-surface` → `md.ref.palette.neutral95` | `#F5EFF7` | Dark: `#322F35` via `md.ref.palette.neutral20`<br>Medium contrast: `#FFFFFF` via `md.ref.palette.neutral100`<br>High contrast: `#FFFFFF` via `md.ref.palette.neutral100` |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.type` | Typography | `md.sys.typescale.body-small` → composite<br>font names: `md.sys.typescale.body-small.font` → `md.ref.typeface.plain`<br>font weight: `md.sys.typescale.body-small.weight` → `md.ref.typeface.weight-regular`<br>font size: `md.sys.typescale.body-small.size`<br>line height: `md.sys.typescale.body-small.line-height`<br>font tracking: `md.sys.typescale.body-small.tracking` | `Roboto · weight 400 · size 12pt · line height 16pt · tracking 0.4pt` | — |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.font` (deprecated) | Font names | `md.sys.typescale.body-small.font` → `md.ref.typeface.plain` | `Roboto` | — |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.line-height` (deprecated) | Line height | `md.sys.typescale.body-small.line-height` | `16pt` | — |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.size` (deprecated) | Font size | `md.sys.typescale.body-small.size` | `12pt` | — |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.weight` (deprecated) | Font weight | `md.sys.typescale.body-small.weight` → `md.ref.typeface.weight-regular` | `400` | — |
+| Supporting text | `md.comp.plain-tooltip.supporting-text.tracking` (deprecated) | Font tracking | `md.sys.typescale.body-small.tracking` | `0.4pt` | — |
 
 **Tooltip - Rich** · `md.comp.rich-tooltip` · 35 tokens
 
@@ -110,10 +117,10 @@ Plain tooltip color roles used for light and dark themes:
 
 Plain tooltip padding and size measurements
 
-|     Attribute    | Value |
-| :--------------: | :---: |
-| Container height |  24dp |
-|      Padding     |  8dp  |
+|     Attribute    |   Value  |
+| :--------------: | :------: |
+| Container height | 24dp min |
+|      Padding     |    8dp   |
 
 ## Rich tooltip
 
@@ -143,11 +150,11 @@ Rich tooltip color roles used for light and dark themes:
 
 Rich tooltip padding and size measurements
 
-|        Attribute       | Value |
-| :--------------------: | :---: |
-|       Top padding      |  12dp |
-|     Bottom padding     |  8dp  |
-| Left and right padding |  16dp |
+|           Attribute          | Value |
+| :--------------------------: | :---: |
+|          Top padding         |  12dp |
+|        Bottom padding        |  8dp  |
+| Leading and trailing padding |  16dp |
 
 ### Rich tooltip configurations
 

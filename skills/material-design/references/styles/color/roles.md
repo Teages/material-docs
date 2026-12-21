@@ -3,7 +3,7 @@ title: Color roles
 slug: styles/color/roles
 section: styles
 source: https://m3.material.io/styles/color/roles
-updated: 2026-07-27T13:48:22.900Z
+updated: 2026-07-27T13:48:17.896Z
 description: "There are 26 standard color roles organized into six groups: primary, secondary, tertiary, error, surface, and outline"
 header_image: ../../../assets/images/c104f12e-mroe1r89-color.webp
 ---

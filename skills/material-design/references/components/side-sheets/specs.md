@@ -3,7 +3,7 @@ title: Side sheets
 slug: components/side-sheets/specs
 section: components
 source: https://m3.material.io/components/side-sheets/specs
-updated: 2026-07-28T07:57:48.089Z
+updated: 2026-07-28T07:57:43.329Z
 tab: Specs
 description: Side sheets are surfaces containing supplementary content or actions to support tasks as part of a flow.
 header_image: ../../../assets/images/8356bb92-mrogenhe-hero-1x1.webp
@@ -23,7 +23,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn more
 **Side sheets tokens** · 1 token set · 31 tokens · [live token table](https://m3.material.io/components/side-sheets/specs) · [full token data](../../../tokens/raws/side-sheets.json) · DSDB `TOKEN_TABLE.06c2c925cf96adca`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

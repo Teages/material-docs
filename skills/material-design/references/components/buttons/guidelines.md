@@ -3,7 +3,7 @@ title: Buttons
 slug: components/buttons/guidelines
 section: components
 source: https://m3.material.io/components/buttons/guidelines
-updated: 2026-07-24T06:19:49.216Z
+updated: 2026-12-08T15:10:05.334Z
 tab: Guidelines
 description: Buttons help people take action, such as sending an email, sharing a document, or liking a comment. Common buttons prompt most actions in a UI.
 header_image: ../../../assets/images/26e051f0-mrokw4sd-buttons.webp
@@ -73,7 +73,7 @@ A: Default button; B: Toggle (unselected); C: Toggle (selected) for five button 
 
 1. Elevated button
 2. Filled button
-3. Filled tonal button
+3. Tonal button
 4. Outlined button
 5. Text button
 
@@ -255,7 +255,7 @@ Filled buttons can be responsive to the layout grid and help emphasize main acti
 
 The **tonal** button style is useful in contexts where a lower-priority button requires slightly more emphasis than an outline would give, such as **Next** in an onboarding flow. Tonal buttons use the secondary color mapping.
 
-![Shopping app with 2 tonal-style filled buttons.](../../../assets/images/399fc8e9-mmm0gmxc-30.webp)
+![Shopping app with 2 tonal buttons.](../../../assets/images/399fc8e9-mmm0gmxc-30.webp)
 
 The tonal style has less emphasis than filled or emphasis
 

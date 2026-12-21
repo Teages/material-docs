@@ -3,7 +3,7 @@ title: Usability
 slug: foundations/usability/applying-m3-expressive
 section: foundations
 source: https://m3.material.io/foundations/usability/applying-m3-expressive
-updated: 2026-07-17T05:36:34.121Z
+updated: 2026-07-17T05:36:26.485Z
 tab: Applying M3 Expressive
 description: Usability focuses on making products intuitive and easy to understand for everyone
 header_image: ../../../assets/images/729910f3-mroczzd8-foundations.webp

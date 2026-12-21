@@ -3,7 +3,7 @@ title: Navigation rail
 slug: components/navigation-rail/overview
 section: components
 source: https://m3.material.io/components/navigation-rail/overview
-updated: 2026-07-24T07:30:37.949Z
+updated: 2026-07-24T07:30:32.348Z
 tab: Overview
 description: Navigation rails let people switch between UI views on mid-sized devices. They can contain 3-7 destinations plus an optional FAB.
 header_image: ../../../assets/images/8152bf64-mrols341-nav-rail.webp

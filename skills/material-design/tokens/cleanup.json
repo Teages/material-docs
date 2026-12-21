@@ -319,6 +319,104 @@
       "droppedSets": [],
       "droppedTokens": [
         {
+          "name": "md.comp.chips.height",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.padding.top",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.padding.bottom",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.with-avatar.padding.leading",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.label-text",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.unselected.shape",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.selected.shape",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax"
+        },
+        {
+          "name": "md.comp.chips.unselected.hovered.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.selected.hovered.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.unselected.focused.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.selected.focused.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.focused.indicator.outline.offset",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.pressed.shape",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.pressed.shape.motion",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.unselected.pressed.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.selected.pressed.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.unselected.dragged.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        },
+        {
+          "name": "md.comp.chips.selected.dragged.state-layer.opacity",
+          "successors": [],
+          "reason": "Deprecated due to incorrect syntax."
+        }
+      ],
+      "renamed": {}
+    },
+    {
+      "id": "chips-2",
+      "source": "https://m3.material.io/components/chips/specs",
+      "droppedSets": [],
+      "droppedTokens": [
+        {
           "name": "md.comp.assist-chip.container.surface-tint-layer.color",
           "successors": [],
           "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
@@ -2665,15 +2763,10 @@
       "renamed": {}
     },
     {
-      "id": "text-fields",
+      "id": "text-fields-2",
       "source": "https://m3.material.io/components/text-fields/specs",
       "droppedSets": [],
       "droppedTokens": [
-        {
-          "name": "md.comp.filled-text-field.container.height",
-          "successors": [],
-          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
-        },
         {
           "name": "md.comp.outlined-text-field.container.height",
           "successors": [],
@@ -2693,15 +2786,195 @@
           "name": "md.comp.outlined-text-field.focus.indicator.outline.thickness",
           "successors": [],
           "reason": "Deprecating - instead use focus outline tokens"
+        },
+        {
+          "name": "md.comp.filled-text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.outlined-select.text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.outlined-select.menu.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.outlined-select.text-field.caret.color",
+          "successors": [],
+          "reason": "Removed caret related tokens from Select variants as these components don't support entering free text."
+        },
+        {
+          "name": "md.comp.outlined-select.text-field.error.focus.caret.color",
+          "successors": [],
+          "reason": "Removed caret related tokens from Select variants as these components don't support entering free text."
+        },
+        {
+          "name": "md.comp.filled-select.text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.filled-select.menu.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.filled-select.text-field.caret.color",
+          "successors": [],
+          "reason": "Removed caret related tokens from Select variants as these components don't support entering free text."
+        },
+        {
+          "name": "md.comp.filled-select.text-field.error.focus.caret.color",
+          "successors": [],
+          "reason": "Removed caret related tokens from Select variants as these components don't support entering free text."
+        },
+        {
+          "name": "md.comp.filled-autocomplete.text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.container.height",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.selected.container.color",
+          "successors": [],
+          "reason": "Deprecating per bug b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.color",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.font",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.line-height",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.size",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.tracking",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.weight",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.list-item.label-text.type",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.divider.color",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.filled-autocomplete.menu.divider.height",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.text-field.container.height",
+          "successors": [],
+          "reason": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.container.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.container.height",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.selected.container.color",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.color",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.font",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.line-height",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.size",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.tracking",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.weight",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.list-item.label-text.type",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.divider.color",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
+        },
+        {
+          "name": "md.comp.outlined-autocomplete.menu.divider.height",
+          "successors": [],
+          "reason": "Deprecating per b/262592125"
         }
       ],
       "renamed": {}
     },
     {
-      "id": "time-pickers",
+      "id": "time-pickers-2",
       "source": "https://m3.material.io/components/time-pickers/specs",
       "droppedSets": [],
       "droppedTokens": [
+        {
+          "name": "md.comp.time-input.surface-tint-layer.color",
+          "successors": [],
+          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
+        },
         {
           "name": "md.comp.time-picker.surface-tint-layer.color",
           "successors": [],
@@ -2718,11 +2991,6 @@
           "successors": [
             "md.comp.time-picker.clock-dial.shape"
           ]
-        },
-        {
-          "name": "md.comp.time-input.surface-tint-layer.color",
-          "successors": [],
-          "reason": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
         }
       ],
       "renamed": {}
@@ -2858,6 +3126,31 @@
       "source": "https://m3.material.io/components/tooltips/specs",
       "droppedSets": [],
       "droppedTokens": [
+        {
+          "name": "md.comp.plain-tooltip.supporting-text.font",
+          "successors": [],
+          "reason": "Use supporting text type style"
+        },
+        {
+          "name": "md.comp.plain-tooltip.supporting-text.line-height",
+          "successors": [],
+          "reason": "Use supporting text type style"
+        },
+        {
+          "name": "md.comp.plain-tooltip.supporting-text.size",
+          "successors": [],
+          "reason": "Use supporting text type style"
+        },
+        {
+          "name": "md.comp.plain-tooltip.supporting-text.weight",
+          "successors": [],
+          "reason": "Use supporting text type style"
+        },
+        {
+          "name": "md.comp.plain-tooltip.supporting-text.tracking",
+          "successors": [],
+          "reason": "Use supporting text type style"
+        },
         {
           "name": "md.comp.rich-tooltip.container.surface-tint-layer.color",
           "successors": [],

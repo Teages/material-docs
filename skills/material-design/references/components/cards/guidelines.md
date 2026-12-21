@@ -3,7 +3,7 @@ title: Cards
 slug: components/cards/guidelines
 section: components
 source: https://m3.material.io/components/cards/guidelines
-updated: 2026-07-24T06:14:10.548Z
+updated: 2026-07-24T06:14:05.288Z
 tab: Guidelines
 description: Cards display content and actions about a single subject.
 header_image: ../../../assets/images/e6cac4be-mrol77ga-card.webp

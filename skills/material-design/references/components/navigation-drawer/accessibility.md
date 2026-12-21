@@ -3,7 +3,7 @@ title: Navigation drawer
 slug: components/navigation-drawer/accessibility
 section: components
 source: https://m3.material.io/components/navigation-drawer/accessibility
-updated: 2026-07-30T05:22:52.002Z
+updated: 2026-07-30T07:35:20.442Z
 tab: Accessibility
 description: Navigation drawers let people switch between UI views on larger devices. Navigation drawers provide access to destinations in your app.
 header_image: ../../../assets/images/d8c55002-mrolqnn9-nav-drawer.webp

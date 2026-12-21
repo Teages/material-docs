@@ -3,7 +3,7 @@ title: Date pickers
 slug: components/date-pickers/guidelines
 section: components
 source: https://m3.material.io/components/date-pickers/guidelines
-updated: 2026-07-27T14:12:27.562Z
+updated: 2026-10-22T09:39:07.139Z
 tab: Guidelines
 description: Date pickers let people select a date, or a range of dates. Date pickers can display past, present, or future dates.
 header_image: ../../../assets/images/f7780654-mrolej37-date-picker.webp
@@ -21,7 +21,9 @@ Docked date picker on desktop
 
 ## Usage
 
-Date pickers let people select a date or range of dates. They should be suitable for the context in which they appear.<br><br>Date pickers can be embedded into:
+Date pickers let people select a date or range of dates. They should be suitable for the context in which they appear.
+
+Date pickers can be embedded into:
 
 1. [Dialogs](../dialogs/overview.md "Dialogs provide important prompts in a user flow.") on compact [breakpoints](../../foundations/layout/breakpoints/overview.md) like mobile
 2. [Text field](../text-fields/overview.md "Text fields let users enter text into a UI.") drop-downs on medium and [expanded breakpoints](../../foundations/layout/breakpoints/expanded.md "Window widths 840dp to 1199dp, such as a tablet or foldable in landscape orientation, or desktop.") like tablet and desktop

@@ -3,7 +3,7 @@ title: Navigation bar
 slug: components/navigation-bar/guidelines
 section: components
 source: https://m3.material.io/components/navigation-bar/guidelines
-updated: 2026-07-28T07:36:27.700Z
+updated: 2026-08-18T05:24:51.350Z
 tab: Guidelines
 description: Navigation bars let people switch between UI views on smaller devices. They’re a common navigation component on handheld screens.
 header_image: ../../../assets/images/ed5a347d-mrolprcj-nav-bar.webp

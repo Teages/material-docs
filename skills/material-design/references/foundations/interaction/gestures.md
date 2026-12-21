@@ -3,7 +3,7 @@ title: Gestures
 slug: foundations/interaction/gestures
 section: foundations
 source: https://m3.material.io/foundations/interaction/gestures
-updated: 2026-07-17T05:06:24.826Z
+updated: 2026-07-17T05:05:15.470Z
 description: Gestures are all the ways people interact with UI elements using touch
 header_image: ../../../assets/images/5ed4705d-mrodtmx2-gestures.webp
 ---

@@ -3,7 +3,7 @@ title: Bidirectionality & RTL
 slug: foundations/layout/bidirectionality-rtl
 section: foundations
 source: https://m3.material.io/foundations/layout/bidirectionality-rtl
-updated: 2026-08-05T08:56:11.377Z
+updated: 2026-08-05T08:56:06.988Z
 description: Design products that adapt to languages that read right-to-left (RTL)
 header_image: ../../../assets/images/acd43809-mrodw83s-understanding-layout.webp
 ---

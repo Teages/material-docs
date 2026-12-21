@@ -3,7 +3,7 @@ title: Design tokens
 slug: foundations/design-tokens/overview
 section: foundations
 source: https://m3.material.io/foundations/design-tokens/overview
-updated: 2026-07-17T05:01:46.434Z
+updated: 2026-07-17T05:00:37.465Z
 tab: Overview
 description: Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code.
 header_image: ../../../assets/images/bb661d10-mrodm4ea-design-tokens.webp

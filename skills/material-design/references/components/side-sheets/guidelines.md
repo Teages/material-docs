@@ -3,7 +3,7 @@ title: Side sheets
 slug: components/side-sheets/guidelines
 section: components
 source: https://m3.material.io/components/side-sheets/guidelines
-updated: 2026-07-28T07:57:48.089Z
+updated: 2026-07-28T07:57:43.329Z
 tab: Guidelines
 description: Side sheets are surfaces containing supplementary content or actions to support tasks as part of a flow.
 header_image: ../../../assets/images/8356bb92-mrogenhe-hero-1x1.webp

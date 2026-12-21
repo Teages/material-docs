@@ -3,7 +3,7 @@ title: Develop
 slug: develop
 section: develop
 source: https://m3.material.io/develop
-updated: 2026-07-22T02:01:04.752Z
+updated: 2026-11-18T16:07:19.050Z
 description: Implement Material Design with code and developer documentation for Jetpack Compose, Android Views, Flutter, and the web
 header_image: ../assets/images/aeaed55c-mroejyqi-develop.webp
 ---
@@ -19,9 +19,15 @@ Implement Material Design with code and developer documentation for Jetpack Comp
 The latest in Material development
 
 ::: tip Do
-[![May 19, 2026](../assets/images/bc6aeee8-mpmh7vnx-develop1.webp)](https://m3.material.io/blog/material-is-compose-first?utm_source=develop&utm_medium=referral&utm_campaign=IO26)
+[![Nov 18, 2026](../assets/images/694786a1-mwmb5npd-compose-is-stable-header-image.webp)](https://m3.material.io/blog/compose-material-3-is-stable)
 
-Jetpack Compose is the modern toolkit for building Material UI on Android. The Material Views (MDC-Android) library is in maintenance mode and will only receive critical fixes.
+Build production-ready UIs with expressive components, theming, and improved accessibility
+:::
+
+::: tip Do
+[![May 19, 2026](../assets/images/31bc0200-mwmawrof-01-io26_133_tsv-2.webp)](https://m3.material.io/blog/material-is-compose-first)
+
+Material Android is all-in on Compose. Read about upcoming Material Compose features like stable Expressive components
 :::
 
 ## Material platforms

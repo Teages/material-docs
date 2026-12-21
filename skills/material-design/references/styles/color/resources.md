@@ -3,7 +3,7 @@ title: Color resources
 slug: styles/color/resources
 section: styles
 source: https://m3.material.io/styles/color/resources
-updated: 2026-07-17T04:58:29.062Z
+updated: 2026-07-17T04:58:21.083Z
 description: Use color tools and tutorials to quickly create and apply color palettes
 header_image: ../../../assets/images/c104f12e-mroe1r89-color.webp
 ---

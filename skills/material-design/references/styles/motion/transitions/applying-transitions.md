@@ -3,7 +3,7 @@ title: Transitions
 slug: styles/motion/transitions/applying-transitions
 section: styles
 source: https://m3.material.io/styles/motion/transitions/applying-transitions
-updated: 2026-07-17T05:34:42.925Z
+updated: 2026-07-17T05:33:47.203Z
 tab: Applying transitions
 description: Transitions help guide people as they navigate an app
 header_image: ../../../../assets/images/61e083a5-mroe7x9e-motion.webp

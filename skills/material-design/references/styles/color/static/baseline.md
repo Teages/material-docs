@@ -3,7 +3,7 @@ title: Static color schemes
 slug: styles/color/static/baseline
 section: styles
 source: https://m3.material.io/styles/color/static/baseline
-updated: 2026-07-17T05:32:35.739Z
+updated: 2026-12-03T21:57:00.602Z
 tab: Baseline
 description: Static color schemes are ideal for branded products that should have a consistent, uniform design
 header_image: ../../../../assets/images/c104f12e-mroe1r89-color.webp
@@ -19,15 +19,15 @@ Static color schemes are ideal for branded products that should have a consisten
 
 **Baseline** is the default static color scheme. It uses accessible color pairings and includes colors for both light and dark themes.
 
-**With the baseline color scheme, end-users see**
+With the baseline color scheme, end-users see:
 
 - An accessible UI with static colors
 
-![Mobile screenshot of music app.](../../../../assets/images/41d8aca1-m4k1tpg9-5.webp)
+![Mobile screenshot of music app.](../../../../assets/images/c651d8cc-mx82qg1v-5.webp)
 
 Music app with the static baseline color scheme
 
-![Tablet screenshot of a news app.](../../../../assets/images/1b3e8739-mlikbtg5-6.webp)
+![Tablet screenshot of a news app.](../../../../assets/images/2337539e-mx82qlgm-6.webp)
 
 News app with the static baseline color scheme
 
@@ -35,11 +35,11 @@ News app with the static baseline color scheme
 
 Get baseline colors in Figma using the [Material Theme Builder](https://www.figma.com/community/plugin/1034969338659738588/material-theme-builder "Material Theme Builder (MTB) is a Figma plugin that allows markers to emulate the color extraction process for dynamic color and create custom tonal schemes.").
 
-![Color swatches showing the entire baseline color scheme and derivative accent colors.](../../../../assets/images/dc0b40c8-lnomy8pz-static-baseline-colors-lt.webp)
+![Color swatches showing the entire baseline color scheme and derivative accent colors.](../../../../assets/images/6d9db43a-mx82xoh4-7.webp)
 
 Baseline scheme colors in light theme
 
-![Color swatches showing the entire baseline color scheme and derivative accent colors.](../../../../assets/images/b0ae331c-lnomz44y-static-baseline-colors-lt-1.webp)
+![Color swatches showing the entire baseline color scheme and derivative accent colors.](../../../../assets/images/2c6ddac3-mx82y8rm-8.webp)
 
 Baseline scheme colors in dark theme
 
@@ -49,7 +49,7 @@ Baseline scheme colors in dark theme
 **Color tokens** · 2 token sets · 289 tokens · [live token table](https://m3.material.io/styles/color/static/baseline) · [full token data](../../../../tokens/raws/color-static-baseline.json) · DSDB `COLOR.20543ce18892f7d9`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -361,12 +361,12 @@ All tonal color tokens available in the default color scheme
 
 ### Use the Design Kit and M3 baseline colors in new design files
 
-1. Create your Figma file. Enable the [M3 Design Kit](https://www.figma.com/community/file/1035203688168086460) in your Assets panel.
-2. Compose screens and layouts using Material Components from the design kit
-3. Apply M3 baseline color roles to custom components and UI elements by hovering on the element's color property in the Design panel on the right of the screen and selecting the **Style** icon (four dots). This opens a selection dialog.
-4. Search for "M3" to see the baseline color roles
-5. Select the baseline color role that most closely matches the use case and intent (see [Color roles](../roles.md) for more information on what color to use where)
-6. Repeat until all custom elements are using M3 baseline color roles
+1. Create your Figma file. Enable the [M3 Design Kit](https://www.figma.com/community/file/1035203688168086460) in your **Assets** panel.
+2. Compose screens and layouts using Material components from the design kit.
+3. Apply M3 baseline color roles to custom components and UI elements by hovering on the element's color property in the **Design** panel on the right of the screen and selecting the **Style** icon (four dots). This opens a selection dialog.
+4. Search for "M3" to see the baseline color roles.
+5. Select the baseline color role that most closely matches the use case and intent. [See color roles](../roles.md) for more information on what color to use where.
+6. Repeat until all custom elements are using M3 baseline color roles.
 
 ### Apply baseline colors to an existing file
 
@@ -376,16 +376,16 @@ All tonal color tokens available in the default color scheme
 2. Find the [Material Theme Builder plugin](https://www.figma.com/community/plugin/1034969338659738588/material-theme-builder) and select **Run**. This will open a plugin dialog showing the default color scheme, including Core colors and Extended colors.
 3. Open the plugin's **Settings** (gear icon at lower right of dialog) and select the checkbox for **Generate State Layers**. This makes sure there are color for the state layers needed to design interactions. [Learn more about state layers](../../../foundations/interaction/states/state-layers.md)
 4. Navigate out of settings.
-5. With the Current Theme dropdown at the top of the dialog, select **Baseline.**
+5. In the **Current Theme** dropdown at the top of the dialog, select **Baseline.**
 6. Select the frames or components in your file and then hit **Swap** in the bottom right of the dialog. This will automatically update the colors for any M3 Design Kit components.
 
 **Then, update any remaining non-M3 color styles**
 
-1. Manually change any hex values or non-M3 color styles by selecting all and looking through the Selection colors in the Design panel on the right of the screen.
+1. Manually change any hex values or non-M3 color styles by selecting all and looking through the **Selection** colors in the **Design** panel on the right of the screen.
 2. Any colors that don't start with "M3" need to be replaced with a corresponding baseline color.
-3. Hover on a non-M3 color row in the Design panel and select the **Style** icon (four dots). This opens a selection dialog.
+3. Hover on a non-M3 color row in the **Design** panel and select the **Style** icon (four dots). This opens a selection dialog.
 4. Search for "M3" to see the baseline color roles.
-5. Select the baseline color role that most closely matches that color's use case (see [Color roles](../roles.md) for more information on what color to use where) and select **Use style** to apply it to the selected objects.
+5. Select the baseline color role that most closely matches that color's use case. [See color roles](../roles.md) for more information on what color to use where. Select **Use style** to apply it to the selected objects.
 6. Repeat until all non-M3 colors in the file have been replaced with M3 baseline color roles.
 
-**Need to make adjustments to the scheme? Check out&#x20;**[**Advanced customizations**](../advanced/overview.md)
+**Need to make adjustments to the scheme?&#x20;**[**Check out advanced customizations**](../advanced/overview.md)

@@ -3,7 +3,7 @@ title: Components
 slug: components
 section: components
 source: https://m3.material.io/components
-updated: 2026-09-01T07:50:47.382Z
+updated: 2026-11-17T00:43:22.935Z
 description: "Components are interactive building blocks for creating a user interface. They can be organized into categories based on their purpose: Action, containment, communication, navigation, selection, and text input."
 header_image: ../assets/images/41ad0990-mroehtir-component-overview.webp
 ---

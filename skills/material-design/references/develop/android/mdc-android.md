@@ -3,7 +3,7 @@ title: Android Views (MDC-Android)
 slug: develop/android/mdc-android
 section: develop
 source: https://m3.material.io/develop/android/mdc-android
-updated: 2026-08-04T11:11:59.907Z
+updated: 2026-08-04T11:11:55.548Z
 description: Modular and customizable code for building Android products.
 header_image: ../../../assets/images/cbf4290d-mrod19az-mdc-android.webp
 ---
@@ -23,7 +23,7 @@ Modular and customizable code for building Android products.
 The latest from Android Views (MDC-Android)
 
 ::: tip Do
-[![May 19, 2026](../../../assets/images/bc6aeee8-mpmh7vnx-develop1.webp)](https://m3.material.io/blog/material-is-compose-first)
+[![May 19, 2026](../../../assets/images/bc6aeee8-mq9d019b-compose-first.webp)](https://m3.material.io/blog/material-is-compose-first)
 
 Material Views 1.14 (MDC-Android) is the final stable release for the Views library. There’s never been a better time to migrate to Jetpack Compose.
 :::

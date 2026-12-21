@@ -3,7 +3,7 @@ title: Radio button
 slug: components/radio-button/accessibility
 section: components
 source: https://m3.material.io/components/radio-button/accessibility
-updated: 2026-07-17T07:17:47.331Z
+updated: 2026-08-04T10:48:45.543Z
 tab: Accessibility
 description: Radio buttons allow users to select one option from a set.
 header_image: ../../../assets/images/4f5493ed-mrolqz3g-radio-button.webp

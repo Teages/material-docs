@@ -3,7 +3,7 @@ title: Alt text
 slug: foundations/content-design/alt-text
 section: foundations
 source: https://m3.material.io/foundations/content-design/alt-text
-updated: 2026-07-17T04:53:47.324Z
+updated: 2026-07-17T04:53:39.998Z
 description: Effective alt text describes the meaning and context of images for screen reader users
 header_image: ../../../assets/images/fa64e927-mrodh0vv-content-design.webp
 ---

@@ -3,7 +3,7 @@ title: Lists
 slug: components/lists/overview
 section: components
 source: https://m3.material.io/components/lists/overview
-updated: 2026-08-06T17:09:16.197Z
+updated: 2026-12-08T13:03:06.128Z
 tab: Overview
 description: Lists are continuous, vertical indexes of text or images.
 header_image: ../../../assets/images/5ecbc028-mrolj0m0-list.webp

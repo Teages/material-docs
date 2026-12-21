@@ -3,20 +3,20 @@ title: Easing and duration
 slug: styles/motion/easing-and-duration/tokens-specs
 section: styles
 source: https://m3.material.io/styles/motion/easing-and-duration/tokens-specs
-updated: 2026-07-17T05:03:58.337Z
+updated: 2026-12-09T15:45:45.506Z
 tab: Tokens & specs
 description: Easing and duration create responsive and expressive motion
-header_image: ../../../../assets/images/61e083a5-mroe7x9e-motion.webp
+header_image: ../../../../assets/images/61e083a5-mroe90xq-motion.webp
 ---
 
 # Easing and duration
 
 Easing and duration create responsive and expressive motion
 
-[Applying easing and duration](applying-easing-and-duration.md) · **Tokens & specs**
+[Applying easing & duration](applying-easing-duration.md) · **Tokens & specs**
 
 ::: info Note
-In the expressive update, components and motion now use the [motion physics system](../overview/how-it-works.md), which uses springs. Products should migrate to the new system. The easing and duration system is still used for transitions and can be used by teams that haven't yet updated to GM3 Expressive, but is no longer maintained.
+In the expressive update, components and motion now use the [motion physics system](../overview/how-it-works.md), which uses springs. Products should migrate to the new system. The easing and duration system is still used for transitions and can be used by teams that haven't yet updated to M3 Expressive, but is no longer maintained.
 :::
 
 ## Tokens
@@ -27,7 +27,7 @@ Motion easing and duration can be implemented using easing and duration tokens. 
 **Motion tokens** · 1 token set · 45 tokens · [live token table](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs) · [full token data](../../../../tokens/raws/motion-easing-and-duration-tokens-specs.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: Platform: Android · Motion scheme: Standard
-- Not configurable here (group default used): Theme: Light · Audience: 1P Baseline · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Audience: 1P Baseline · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Other contexts: Platform: Web, Compose · Motion scheme: Expressive. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -108,10 +108,10 @@ Emphasized accelerate
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Token         | md.sys.motion.easing.emphasized                                                                                                                                                     | md.sys.motion.easing.emphasized.decelerate                                                                                         | md.sys.motion.easing.emphasized.accelerate                                                                                         |
 | Android       | [pathInterpolator(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)](https://developer.android.com/reference/android/view/animation/PathInterpolator) | [PathInterpolator(0.05f, 0.7f, 0.1f, 1f)](https://developer.android.com/reference/android/view/animation/PathInterpolator)         | [PathInterpolator(0.3f, 0f, 0.8f, 0.15f)](https://developer.android.com/reference/android/view/animation/PathInterpolator)         |
-| CSS           | N/A (Use Standard as a fallback)                                                                                                                                                    | [cubic-bezier(0.05, 0.7, 0.1, 1.0)](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                        | [cubic-bezier(0.3, 0.0, 0.8, 0.15)](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                        |
+| CSS           | N/A (Use **standard** as a fallback)                                                                                                                                                | [cubic-bezier(0.05, 0.7, 0.1, 1.0)](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                        | [cubic-bezier(0.3, 0.0, 0.8, 0.15)](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                        |
 | Flutter       | [easeInOutCubicEmphasized](https://api.flutter.dev/flutter/animation/Curves/easeInOutCubicEmphasized-constant.html)                                                                 | [Cubic(0.05, 0.7, 0.1, 1.0);](https://api.flutter.dev/flutter/animation/Cubic-class.html)                                          | [Cubic(0.3, 0.0, 0.8, 0.15);](https://api.flutter.dev/flutter/animation/Cubic-class.html)                                          |
-| iOS           | N/A (Use Standard as a fallback)                                                                                                                                                    | [ControlPoints:0.05f:0.7f:0.1f:1.0f\];](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                | [ControlPoints:0.3f:0.0f:0.8f:0.15f\];](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                |
-| After Effects | Use [After Effects Easing Panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download)                                                  | Use [After Effects Easing Panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) | Use [After Effects Easing Panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) |
+| iOS           | N/A (Use **standard** as a fallback)                                                                                                                                                | [ControlPoints:0.05f:0.7f:0.1f:1.0f\];](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                | [ControlPoints:0.3f:0.0f:0.8f:0.15f\];](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                |
+| After Effects | Use [After Effects easing panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download)                                                  | Use [After Effects easing panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) | Use [After Effects easing panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) |
 
 <a id="601d5552-a6e6-4d74-9886-ff8f24b9ec35"></a>
 
@@ -138,7 +138,7 @@ Standard accelerate
 | CSS           | [cubic-bezier(0.2, 0.0, 0, 1.0);](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                          | [cubic-bezier(0, 0, 0, 1);](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                                | [cubic-bezier(0.3, 0, 1, 1);](https://www.w3schools.com/cssref/func_cubic-bezier.asp)                                              |
 | Flutter       | [Cubic(0.2, 0.0, 0, 1.0);](https://api.flutter.dev/flutter/animation/Cubic-class.html)                                             | [Cubic(0, 0, 0, 1);](https://api.flutter.dev/flutter/animation/Cubic-class.html)                                                   | [Cubic(0.3, 0, 1, 1);](https://api.flutter.dev/flutter/animation/Cubic-class.html)                                                 |
 | iOS           | [ControlPoints:0.2f:0.0f:0.0f:1.0f](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                    | [ControlPoints:0.0f:0.0f:0.0f:1.0f](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                    | [ControlPoints:0.3f:0.0f:1.0f:1.0f\];](https://developer.apple.com/documentation/quartzcore/camediatimingfunction)                 |
-| After Effects | Use [After Effects Easing Panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) | Use [After Effects Easing Panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) | Use [After Effects Easing Panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) |
+| After Effects | Use [After Effects easing panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) | Use [After Effects easing panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) | Use [After Effects easing panel](https://storage.googleapis.com/material-io-static/resources/material-easing-1.1.3.zxp) (download) |
 
 ## Duration
 
@@ -155,7 +155,7 @@ These are used for small utility-focused transitions.
 
 <video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flxo7xbhz-GM3-Styles-Motion-Easing_Duration-Tokens-3-v01.mp4?alt=media" aria-label="Animation showing a 200ms duration and standard easing curve applied to selection control interactions."></video>
 
-Selection controls have a short duration of 200ms with Standard easing
+Selection controls have a short duration of 200ms with standard easing
 
 ### Medium durations
 
@@ -170,13 +170,13 @@ These are used for transitions that traverse a medium area of the screen.
 
 <video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flxo7xucu-GM3-Styles-Motion-Easing_Duration-Tokens-4-v01.mp4?alt=media" aria-label="Animation showing a FAB expanding into a sheet with a 400ms duration and Emphasized easing."></video>
 
-A FAB expanding into a Sheet uses a 400ms duration with Emphasized easing
+A FAB expanding into a sheet uses a 400ms duration with emphasized easing
 
 <a id="48bf653e-46f9-48f5-87e0-eaf8ea3fe716"></a>
 
 ### Long durations
 
-These durations are often paired with Emphasized easing. They're used for large expressive transitions.
+These durations are often paired with emphasized easing. They're used for large expressive transitions.
 
 |           **Token**          | **Value** |
 | :--------------------------: | --------- |
@@ -187,9 +187,9 @@ These durations are often paired with Emphasized easing. They're used for large 
 
 <video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flxo7ysp0-GM3-Styles-Motion-Easing_Duration-Tokens-5-v01.mp4?alt=media" aria-label="Animation showing a card expanding into a full screen with a 500ms duration and emphasized easing."></video>
 
-A Card expanding to full screen uses a long 500ms duration with Emphasized easing
+A card expanding to full screen uses a long 500ms duration with emphasized easing
 
-### Extra long durations
+### Extra-long durations
 
 Though rare, some transitions use durations above 600ms. These are usually used for ambient transitions that don't involve user input.
 
@@ -202,4 +202,4 @@ Though rare, some transitions use durations above 600ms. These are usually used 
 
 <video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flxo7z9jk-GM3-Styles-Motion-Easing_Duration-Tokens-6-v01.mp4?alt=media" aria-label="Animation showing the transition of an ambient carousel auto-advancing with a 1000ms duration and emphasized easing."></video>
 
-An ambient carousel auto-advance transition uses an extra long 1000ms duration with emphasized easing
+An ambient carousel auto-advance transition uses an extra-long 1000ms duration with emphasized easing

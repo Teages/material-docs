@@ -3,7 +3,7 @@ title: Menus
 slug: components/menus/specs
 section: components
 source: https://m3.material.io/components/menus/specs
-updated: 2026-07-28T07:32:19.493Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Specs
 description: Menus display a list of choices on a temporary surface. Menus can open from a variety of components, including icon buttons and text fields.
 header_image: ../../../assets/images/28de6038-mrolo9uj-menu.webp
@@ -63,7 +63,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn abou
 **Menus tokens** · 3 token sets · 213 tokens · [live token table](https://m3.material.io/components/menus/specs) · [full token data](../../../tokens/raws/menus.json) · DSDB `TOKEN_TABLE.385a28e5d3bb3dd0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -413,7 +413,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn abou
 **Menus tokens** · 1 token set · 49 tokens · [live token table](https://m3.material.io/components/menus/specs) · [full token data](../../../tokens/raws/menus-2.json) · DSDB `TOKEN_TABLE.385a28e5d3bb3dd0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

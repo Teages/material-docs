@@ -3,7 +3,7 @@ title: Design for immersive XR
 slug: foundations/xr/design/accessibility
 section: foundations
 source: https://m3.material.io/foundations/xr/design/accessibility
-updated: 2026-07-17T07:32:25.090Z
+updated: 2026-07-17T07:32:19.166Z
 tab: Accessibility
 description: Resources and guidance for immersive extended reality (XR) devices
 header_image: ../../../../assets/images/d24f9b3f-mrombasj-hero-image.webp

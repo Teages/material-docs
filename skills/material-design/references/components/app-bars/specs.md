@@ -3,7 +3,7 @@ title: App bars
 slug: components/app-bars/specs
 section: components
 source: https://m3.material.io/components/app-bars/specs
-updated: 2026-07-24T06:22:06.561Z
+updated: 2026-07-24T06:22:00.032Z
 tab: Specs
 description: Top app bars display navigation, actions, and text at the top of a screen. They contain a title and actions related to the current screen.
 header_image: ../../../assets/images/e7ae438b-mroev7y0-hero-1x1-light.webp
@@ -66,7 +66,7 @@ Select a token set to view in the table's menu. App bar token sets are organized
 **App bars tokens** · 4 token sets · 34 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · [full token data](../../../tokens/raws/app-bars.json) · DSDB `TOKEN_TABLE.3ec622835c7987b5`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
-- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **App bar - Common** · `md.comp.app-bar` · 19 tokens
@@ -140,7 +140,7 @@ The default [search](../search/overview.md "Search lets people enter a keyword o
 **Search tokens** · 2 token sets · 85 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · [full token data](../../../tokens/raws/app-bars-2.json) · DSDB `TOKEN_TABLE.07341534518f78d0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -402,7 +402,7 @@ Select a token set to view in the table's menu. Baseline app bar token sets are 
 **App bars tokens** · 6 token sets · 80 tokens · [live token table](https://m3.material.io/components/app-bars/specs) · [full token data](../../../tokens/raws/app-bars-3.json) · DSDB `TOKEN_TABLE.3ec622835c7987b5`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

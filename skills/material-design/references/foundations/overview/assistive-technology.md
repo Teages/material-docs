@@ -3,7 +3,7 @@ title: Overview
 slug: foundations/overview/assistive-technology
 section: foundations
 source: https://m3.material.io/foundations/overview/assistive-technology
-updated: 2026-07-17T05:27:26.725Z
+updated: 2026-07-17T05:27:18.520Z
 tab: Assistive technology
 description: Accessible design enables users with diverse abilities to navigate, understand, and enjoy a UI
 header_image: ../../../assets/images/5f73260c-mrodc2bu-accessibility.webp

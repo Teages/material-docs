@@ -1,6 +1,6 @@
 {
   "site": "https://m3.material.io",
-  "carbonVersion": "2026-10-13_06-10-19",
+  "carbonVersion": "2026-12-17_12-20-16",
   "dataModuleVersion": "1789970763497130",
   "pages": [
     {
@@ -12,7 +12,7 @@
       "description": "Implement Material Design with code and developer documentation for Jetpack Compose, Android Views, Flutter, and the web",
       "section": "develop",
       "sourceUrl": "https://m3.material.io/develop",
-      "updated": "2026-07-22T02:01:04.752Z",
+      "updated": "2026-11-18T16:07:19.050Z",
       "pageCanonId": "c3d29ede-a66a-427b-8efc-afe353e8d513",
       "headerImage": "skills/material-design/assets/images/aeaed55c-mroejyqi-develop.webp",
       "tabs": [
@@ -37,7 +37,7 @@
       "description": "Modular and customizable code for building Android products.",
       "section": "develop",
       "sourceUrl": "https://m3.material.io/develop/android/mdc-android",
-      "updated": "2026-08-04T11:11:59.907Z",
+      "updated": "2026-08-04T11:11:55.548Z",
       "pageCanonId": "dc7f3bb6-9507-43d3-b8f8-7c68888fc7fa",
       "headerImage": "skills/material-design/assets/images/cbf4290d-mrod19az-mdc-android.webp",
       "tabs": [
@@ -62,7 +62,7 @@
       "description": "Android's modern toolkit for building native UI using Material 3",
       "section": "develop",
       "sourceUrl": "https://m3.material.io/develop/android/jetpack-compose",
-      "updated": "2026-07-28T07:03:05.793Z",
+      "updated": "2026-11-18T16:00:52.042Z",
       "pageCanonId": "dfec5d08-385a-4b2d-ad23-e44cc3410cef",
       "headerImage": "skills/material-design/assets/images/9aac1164-mrod22lr-jetpack-compose.webp",
       "tabs": [
@@ -87,7 +87,7 @@
       "description": "A framework for building beautiful, natively compiled applications from a single codebase. Support is available for Material Design 3.",
       "section": "develop",
       "sourceUrl": "https://m3.material.io/develop/flutter",
-      "updated": "2026-07-17T05:06:20.633Z",
+      "updated": "2026-07-17T05:05:15.470Z",
       "pageCanonId": "d1fb318b-1f4a-43bf-b3b5-35543257b935",
       "headerImage": "skills/material-design/assets/images/72af664a-mrod31eo-flutter.webp",
       "tabs": [
@@ -112,7 +112,7 @@
       "description": "Material Web is Google’s component library for building applications that work in any web framework.",
       "section": "develop",
       "sourceUrl": "https://m3.material.io/develop/web",
-      "updated": "2026-07-17T05:36:33.730Z",
+      "updated": "2026-07-17T05:36:26.485Z",
       "pageCanonId": "510dbdc8-6dae-4e5e-8d5f-dd93176cc7dd",
       "headerImage": "skills/material-design/assets/images/649a2229-mrod4hrb-web.webp",
       "tabs": [
@@ -137,7 +137,7 @@
       "description": "Foundations inform the basis of any great user interface, from accessibility standards to essential patterns for layout and interaction.",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations",
-      "updated": "2026-07-17T05:06:20.337Z",
+      "updated": "2026-07-17T05:05:15.470Z",
       "pageCanonId": "4b25a580-a734-4c2c-9f51-90c7431d2a66",
       "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
       "tabs": [
@@ -162,7 +162,7 @@
       "description": "Accessible design enables users with diverse abilities to navigate, understand, and enjoy a UI",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/overview",
-      "updated": "2026-07-17T05:27:26.725Z",
+      "updated": "2026-07-17T05:27:18.520Z",
       "pageCanonId": "4101047f-0a57-42f9-b537-2f1dcd7d1fa7",
       "headerImage": "skills/material-design/assets/images/5f73260c-mrodc2bu-accessibility.webp",
       "tabs": [
@@ -194,7 +194,7 @@
       "description": "Implement intuitive, accessible layouts, considering structure, color, and flow",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/designing",
-      "updated": "2026-07-17T05:01:47.617Z",
+      "updated": "2026-07-17T05:00:37.465Z",
       "pageCanonId": "d352451b-8348-4816-abac-4d7983f72f88",
       "headerImage": "skills/material-design/assets/images/5f73260c-mrodc2bu-accessibility.webp",
       "tabs": [
@@ -247,7 +247,7 @@
       "description": "Ensure text is helpful, clear, and resilient to change",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/writing",
-      "updated": "2026-07-17T05:36:35.129Z",
+      "updated": "2026-07-17T05:36:26.485Z",
       "pageCanonId": "672aa1bf-2faf-4bf9-b0b5-7a9d782da071",
       "headerImage": "skills/material-design/assets/images/5f73260c-mrodc2bu-accessibility.webp",
       "tabs": [
@@ -286,7 +286,7 @@
       "description": "UX writing and information design make UIs easy to use",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/content-design/overview",
-      "updated": "2026-07-17T05:27:26.453Z",
+      "updated": "2026-07-17T05:27:18.520Z",
       "pageCanonId": "e34bf326-f486-4b48-8b76-db3b0ce8a7a7",
       "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
       "tabs": [
@@ -311,7 +311,7 @@
       "description": "Effective alt text describes the meaning and context of images for screen reader users",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/content-design/alt-text",
-      "updated": "2026-07-17T04:53:47.324Z",
+      "updated": "2026-07-17T04:53:39.998Z",
       "pageCanonId": "5a576ba1-d2c8-4708-a167-2a10d0260f72",
       "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
       "tabs": [
@@ -336,7 +336,7 @@
       "description": "Global writing is easier to read, understand, and translate. This guidance is for all American English that is localized.",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/content-design/global-writing",
-      "updated": "2026-07-17T05:07:22.750Z",
+      "updated": "2026-07-17T05:07:13.788Z",
       "pageCanonId": "33c706d8-c9b9-4190-a403-d028a56da5cb",
       "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
       "tabs": [
@@ -368,7 +368,7 @@
       "description": "Notifications help people see information they need or want at the right time",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/content-design/notifications",
-      "updated": "2026-07-17T05:27:27.225Z",
+      "updated": "2026-07-17T05:27:18.520Z",
       "pageCanonId": "844999f2-e85f-4f25-bca4-6fb422a3853d",
       "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
       "tabs": [
@@ -393,7 +393,7 @@
       "description": "UI text should be understandable by anyone, anywhere",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/content-design/style-guide",
-      "updated": "2026-08-04T07:53:19.197Z",
+      "updated": "2026-08-04T07:53:14.777Z",
       "pageCanonId": "09101f02-d770-422e-ad62-1031f867c1aa",
       "headerImage": "skills/material-design/assets/images/fa64e927-mrodh0vv-content-design.webp",
       "tabs": [
@@ -432,7 +432,7 @@
       "description": "Get to know the key terms and concepts behind Material, from A to Z",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/glossary",
-      "updated": "2026-09-28T10:25:36.597Z",
+      "updated": "2026-09-28T10:00:22.719Z",
       "pageCanonId": "e168c820-1e32-47af-8b0f-8960299aff3c",
       "headerImage": "skills/material-design/assets/images/8b39c4b9-mroe0hmh-material-a-z.webp",
       "tabs": [
@@ -457,7 +457,7 @@
       "description": "Building for everyone with everyone",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/building-for-all",
-      "updated": "2026-07-17T04:57:38.755Z",
+      "updated": "2026-07-17T04:57:22.302Z",
       "pageCanonId": "3b4b956e-da36-419d-bf59-c1c0455601af",
       "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
       "tabs": [
@@ -489,7 +489,7 @@
       "description": "Customization creates unique branded products with familiar patterns and accessible interactions",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/customization",
-      "updated": "2026-07-17T04:59:31.042Z",
+      "updated": "2026-07-17T04:59:25.540Z",
       "pageCanonId": "d82ab2cd-75e3-4cd0-8117-ff5ccbc8de85",
       "headerImage": "skills/material-design/assets/images/ee22fcad-mrodkoqp-customizing-material.webp",
       "tabs": [
@@ -514,7 +514,7 @@
       "description": "Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code.",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/design-tokens",
-      "updated": "2026-07-17T05:01:46.434Z",
+      "updated": "2026-07-17T05:00:37.465Z",
       "pageCanonId": "abae98fd-d828-44f8-bb66-9ee8746f6073",
       "headerImage": "skills/material-design/assets/images/bb661d10-mrodm4ea-design-tokens.webp",
       "tabs": [
@@ -538,6 +538,52 @@
       "hidden": false
     },
     {
+      "slug": "foundations/desktop",
+      "carbonPath": "m3/pages/desktop",
+      "fileId": "26e4a646-c6c2-4d82-9be7-6bff035b0006.json",
+      "title": "Design for desktop",
+      "headerTitle": "Design for desktop",
+      "description": "Create desktop experiences with adaptive layouts and multiple inputs",
+      "section": "foundations",
+      "sourceUrl": "https://m3.material.io/foundations/desktop",
+      "updated": "2026-11-16T07:26:16.407Z",
+      "pageCanonId": "26e4a646-c6c2-4d82-9be7-6bff035b0006",
+      "headerImage": "skills/material-design/assets/images/268d31af-mwixvvcf-foundations.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/foundations/desktop/overview.md",
+          "sourceUrl": "https://m3.material.io/foundations/desktop/overview"
+        },
+        {
+          "label": "Layout",
+          "slug": "layout",
+          "file": "skills/material-design/references/foundations/desktop/layout.md",
+          "sourceUrl": "https://m3.material.io/foundations/desktop/layout"
+        },
+        {
+          "label": "Components",
+          "slug": "components",
+          "file": "skills/material-design/references/foundations/desktop/components.md",
+          "sourceUrl": "https://m3.material.io/foundations/desktop/components"
+        },
+        {
+          "label": "Interaction",
+          "slug": "interaction",
+          "file": "skills/material-design/references/foundations/desktop/interaction.md",
+          "sourceUrl": "https://m3.material.io/foundations/desktop/interaction"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/foundations/desktop/overview.md",
+        "skills/material-design/references/foundations/desktop/layout.md",
+        "skills/material-design/references/foundations/desktop/components.md",
+        "skills/material-design/references/foundations/desktop/interaction.md"
+      ],
+      "hidden": false
+    },
+    {
       "slug": "foundations/watches",
       "carbonPath": "m3/pages/watches",
       "fileId": "ece8884d-3ef7-4f41-af54-9a402b3bd527.json",
@@ -546,7 +592,7 @@
       "description": "Watches have special design considerations and interaction patterns",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/watches",
-      "updated": "2026-07-17T05:36:36.316Z",
+      "updated": "2026-07-17T05:36:26.485Z",
       "pageCanonId": "ece8884d-3ef7-4f41-af54-9a402b3bd527",
       "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
       "tabs": [
@@ -592,7 +638,7 @@
       "description": "Resources and guidance for immersive extended reality (XR) devices",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/xr/design",
-      "updated": "2026-07-17T07:32:25.090Z",
+      "updated": "2026-07-17T07:32:19.166Z",
       "pageCanonId": "95a7d4f6-3a81-47b3-9e99-083b5daf66be",
       "headerImage": "skills/material-design/assets/images/d24f9b3f-mrombasj-hero-image.webp",
       "tabs": [
@@ -638,7 +684,7 @@
       "description": "Learn how Material 3 Expressive components adapt to extended reality devices",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/xr/components",
-      "updated": "2026-07-17T07:32:25.430Z",
+      "updated": "2026-07-17T07:32:19.166Z",
       "pageCanonId": "eef0dedf-83d1-41d0-a4b0-7072b620e5ac",
       "headerImage": "skills/material-design/assets/images/d24f9b3f-mrombasj-hero-image.webp",
       "tabs": [
@@ -698,7 +744,7 @@
       "description": "Layout is the visual and strategic arrangement of elements on a screen",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/layout/layout-overview",
-      "updated": "2026-08-18T21:59:38.343Z",
+      "updated": "2026-08-18T21:59:31.203Z",
       "pageCanonId": "a12b2de7-b2c4-4a79-8503-d3b1e8d4d601",
       "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
       "tabs": [
@@ -737,7 +783,7 @@
       "description": "Breakpoints ensure layouts work across a wide range of devices",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/layout/breakpoints",
-      "updated": "2026-07-17T04:55:59.912Z",
+      "updated": "2026-12-15T19:11:27.711Z",
       "pageCanonId": "16281dc1-7630-4e78-abaf-c9bc8be69663",
       "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
       "tabs": [
@@ -790,7 +836,7 @@
       "description": "Canonical layout examples are designs for common screen layouts across all breakpoints",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/layout/canonical-examples",
-      "updated": "2026-07-17T04:57:39.159Z",
+      "updated": "2026-07-17T04:57:22.302Z",
       "pageCanonId": "23b84814-755b-469b-83a9-771fe027b0c0",
       "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
       "tabs": [
@@ -836,7 +882,7 @@
       "description": "A fundamental UI design structure that provides a standard platform for assembling key components",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/layout/scaffold",
-      "updated": "2026-07-17T05:27:27.930Z",
+      "updated": "2026-07-17T05:27:18.520Z",
       "pageCanonId": "7490d3ef-a222-47be-870a-3050bfcc5c59",
       "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
       "tabs": [
@@ -882,7 +928,7 @@
       "description": "Grids and spacing organize content and actions for any layout",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/layout/grids-spacing",
-      "updated": "2026-07-17T05:07:21.447Z",
+      "updated": "2026-12-14T16:57:21.448Z",
       "pageCanonId": "b375cd8c-5506-4ce1-8caa-9cc23eb2d996",
       "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
       "tabs": [
@@ -928,7 +974,7 @@
       "description": "Design products that adapt to languages that read right-to-left (RTL)",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/layout/bidirectionality-rtl",
-      "updated": "2026-08-05T08:56:11.377Z",
+      "updated": "2026-08-05T08:56:06.988Z",
       "pageCanonId": "35f8449d-9b29-4224-95ac-65a0708c8722",
       "headerImage": "skills/material-design/assets/images/acd43809-mrodw83s-understanding-layout.webp",
       "tabs": [
@@ -953,7 +999,7 @@
       "description": "Gestures are all the ways people interact with UI elements using touch",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/interaction/gestures",
-      "updated": "2026-07-17T05:06:24.826Z",
+      "updated": "2026-07-17T05:05:15.470Z",
       "pageCanonId": "0f6a68e6-a217-4f0e-8a7e-3f292c84a230",
       "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
       "tabs": [
@@ -978,7 +1024,7 @@
       "description": "Inputs are devices that provide interactive control of an app. Common inputs include a mouse, keyboard, or touchpad.",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/interaction/inputs",
-      "updated": "2026-07-17T05:07:20.540Z",
+      "updated": "2026-12-01T23:43:01.155Z",
       "pageCanonId": "e82cd926-292d-409b-892a-1553f01be9a8",
       "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
       "tabs": [
@@ -1003,7 +1049,7 @@
       "description": "Selection is how people interact with UI elements or choose which items to act on",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/interaction/selection",
-      "updated": "2026-07-17T05:28:53.854Z",
+      "updated": "2026-11-30T22:14:35.585Z",
       "pageCanonId": "0dfa5930-0695-4d99-a58a-2a7705c79d66",
       "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
       "tabs": [
@@ -1028,7 +1074,7 @@
       "description": "States show the interaction status of a component or UI element",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/interaction/states",
-      "updated": "2026-07-17T05:30:22.307Z",
+      "updated": "2026-07-17T05:30:14.238Z",
       "pageCanonId": "b3339b30-4a6d-49b6-9a8b-8e581b2b1204",
       "headerImage": "skills/material-design/assets/images/5ed4705d-mrodtmx2-gestures.webp",
       "tabs": [
@@ -1067,7 +1113,7 @@
       "description": "Usability focuses on making products intuitive and easy to understand for everyone",
       "section": "foundations",
       "sourceUrl": "https://m3.material.io/foundations/usability",
-      "updated": "2026-07-17T05:36:34.121Z",
+      "updated": "2026-07-17T05:36:26.485Z",
       "pageCanonId": "a6c4f773-9a84-4c74-aeed-7c915916827d",
       "headerImage": "skills/material-design/assets/images/729910f3-mroczzd8-foundations.webp",
       "tabs": [
@@ -1099,7 +1145,7 @@
       "description": "Styles are the visual aspects of a UI that give it a distinct look and feel. They can be customized by changing your Material theme.",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles",
-      "updated": "2026-07-17T05:32:35.561Z",
+      "updated": "2026-07-17T05:32:30.021Z",
       "pageCanonId": "fb17261d-e51b-4919-951b-1ac53484b19e",
       "headerImage": "skills/material-design/assets/images/f92492c6-mrod6ghd-styles-overview.webp",
       "tabs": [
@@ -1124,7 +1170,7 @@
       "description": "Create accessible, personal color schemes communicating your product's hierarchy, state, and brand",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/system",
-      "updated": "2026-07-23T20:32:56.894Z",
+      "updated": "2026-09-25T15:27:44.928Z",
       "pageCanonId": "89e1e9ce-0d9c-4391-9182-818434527cda",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1156,7 +1202,7 @@
       "description": "There are 26 standard color roles organized into six groups: primary, secondary, tertiary, error, surface, and outline",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/roles",
-      "updated": "2026-07-27T13:48:22.900Z",
+      "updated": "2026-07-27T13:48:17.896Z",
       "pageCanonId": "ced25aa3-a367-44c6-a47e-439bc9e59d68",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1181,7 +1227,7 @@
       "description": "Static color schemes emphasize brand and uniformity, while dynamic schemes emphasize content or user settings to make products feel more personal",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/choosing-a-scheme",
-      "updated": "2026-07-17T04:58:33.154Z",
+      "updated": "2026-07-17T04:58:21.083Z",
       "pageCanonId": "a4aa0cf5-4017-4dea-ae51-edb8e950bd2c",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1206,7 +1252,7 @@
       "description": "Static color schemes are ideal for branded products that should have a consistent, uniform design",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/static",
-      "updated": "2026-07-17T05:32:35.739Z",
+      "updated": "2026-12-03T21:57:00.602Z",
       "pageCanonId": "247d635f-924c-4e83-8383-94965fe769e2",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1238,7 +1284,7 @@
       "description": "Dynamic color can change a color palette to match user settings, like wallpapers, or in-product content",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/dynamic",
-      "updated": "2026-07-17T05:04:01.999Z",
+      "updated": "2026-12-08T13:01:13.599Z",
       "pageCanonId": "03571013-d450-49cc-8300-4c7ee70bb4ca",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1277,7 +1323,7 @@
       "description": "Apply, define, or adjust colors to create a fine-tuned, unique color experience",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/advanced",
-      "updated": "2026-07-17T04:53:46.229Z",
+      "updated": "2026-12-02T18:21:46.882Z",
       "pageCanonId": "eee5a035-c309-4c67-afb5-6b4c6dd8ec4e",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1323,7 +1369,7 @@
       "description": "Use color tools and tutorials to quickly create and apply color palettes",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/color/resources",
-      "updated": "2026-07-17T04:58:29.062Z",
+      "updated": "2026-07-17T04:58:21.083Z",
       "pageCanonId": "e5cd1701-c004-498e-a4ec-620446227c51",
       "headerImage": "skills/material-design/assets/images/c104f12e-mroe1r89-color.webp",
       "tabs": [
@@ -1348,7 +1394,7 @@
       "description": "Icons are small symbols to easily identify actions and categories",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/icons",
-      "updated": "2026-07-17T05:07:23.551Z",
+      "updated": "2026-07-17T05:07:13.788Z",
       "pageCanonId": "17aed561-a58a-44d4-852e-1e5be253a641",
       "headerImage": "skills/material-design/assets/images/511d9036-mroe74iw-customizing-material.webp",
       "tabs": [
@@ -1387,7 +1433,7 @@
       "description": "The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/shape",
-      "updated": "2026-07-17T05:28:54.725Z",
+      "updated": "2026-07-17T05:28:47.757Z",
       "pageCanonId": "5e04e8f6-7da6-475e-a1b0-3818021c0cea",
       "headerImage": "skills/material-design/assets/images/cda400b1-mroeagzl-shape.webp",
       "tabs": [
@@ -1426,7 +1472,7 @@
       "description": "Spacing is the distance around and between component and layout elements",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/spacing",
-      "updated": "2026-07-17T05:30:24.800Z",
+      "updated": "2026-07-17T05:30:14.238Z",
       "pageCanonId": "36e81931-9b87-406f-9ec5-c0cc049564d8",
       "headerImage": "skills/material-design/assets/images/8d52b9aa-mroeb49a-spacing.webp",
       "tabs": [
@@ -1465,7 +1511,7 @@
       "description": "Use typography to make content readable and beautiful",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/typography",
-      "updated": "2026-08-28T15:09:40.768Z",
+      "updated": "2026-11-23T18:36:53.462Z",
       "pageCanonId": "f6a1d89a-1bbf-46d1-a177-f13b074897a5",
       "headerImage": "skills/material-design/assets/images/d80420f7-mroebtvb-typography.webp",
       "tabs": [
@@ -1518,7 +1564,7 @@
       "description": "Elevation is the distance between two surfaces on the z-axis",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/elevation",
-      "updated": "2026-07-17T05:03:59.318Z",
+      "updated": "2026-12-01T21:06:02.547Z",
       "pageCanonId": "38354be9-206b-4988-96a8-0f2a88074511",
       "headerImage": "skills/material-design/assets/images/861cb0a4-mroe5jof-elevation.webp",
       "tabs": [
@@ -1557,7 +1603,7 @@
       "description": "The motion physics system makes a UI expressive and easy to use",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/motion/overview",
-      "updated": "2026-07-17T05:25:55.367Z",
+      "updated": "2026-07-17T05:24:35.674Z",
       "pageCanonId": "ccf2c3e9-82b5-4c4a-9570-b0d08d95c0c1",
       "headerImage": "skills/material-design/assets/images/61e083a5-mroe7x9e-motion.webp",
       "tabs": [
@@ -1589,15 +1635,15 @@
       "description": "Easing and duration create responsive and expressive motion",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/motion/easing-and-duration",
-      "updated": "2026-07-17T05:03:58.337Z",
+      "updated": "2026-12-09T15:45:45.506Z",
       "pageCanonId": "1d658c3f-ba19-48be-9b71-872c72c7166e",
       "headerImage": "skills/material-design/assets/images/61e083a5-mroe7x9e-motion.webp",
       "tabs": [
         {
-          "label": "Applying easing and duration",
-          "slug": "applying-easing-and-duration",
-          "file": "skills/material-design/references/styles/motion/easing-and-duration/applying-easing-and-duration.md",
-          "sourceUrl": "https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration"
+          "label": "Applying easing & duration",
+          "slug": "applying-easing-duration",
+          "file": "skills/material-design/references/styles/motion/easing-and-duration/applying-easing-duration.md",
+          "sourceUrl": "https://m3.material.io/styles/motion/easing-and-duration/applying-easing-duration"
         },
         {
           "label": "Tokens & specs",
@@ -1607,7 +1653,7 @@
         }
       ],
       "files": [
-        "skills/material-design/references/styles/motion/easing-and-duration/applying-easing-and-duration.md",
+        "skills/material-design/references/styles/motion/easing-and-duration/applying-easing-duration.md",
         "skills/material-design/references/styles/motion/easing-and-duration/tokens-specs.md"
       ],
       "hidden": false
@@ -1621,7 +1667,7 @@
       "description": "Transitions help guide people as they navigate an app",
       "section": "styles",
       "sourceUrl": "https://m3.material.io/styles/motion/transitions",
-      "updated": "2026-07-17T05:34:42.925Z",
+      "updated": "2026-07-17T05:33:47.203Z",
       "pageCanonId": "2b9bdc79-df8e-4ad2-bdca-e0a3f083cd33",
       "headerImage": "skills/material-design/assets/images/61e083a5-mroe7x9e-motion.webp",
       "tabs": [
@@ -1647,14 +1693,14 @@
     {
       "slug": "components",
       "carbonPath": "m3/pages/components",
-      "fileId": "1624d6a1-96ea-437d-b846-dc6f00ebb49c.json",
+      "fileId": "763ccaaf-ec58-403b-b025-a10cd080fd97.json",
       "title": "Components",
       "headerTitle": "Components",
       "description": "Components are interactive building blocks for creating a user interface. They can be organized into categories based on their purpose: Action, containment, communication, navigation, selection, and text input.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components",
-      "updated": "2026-09-01T07:50:47.382Z",
-      "pageCanonId": "1624d6a1-96ea-437d-b846-dc6f00ebb49c",
+      "updated": "2026-11-17T00:43:22.935Z",
+      "pageCanonId": "763ccaaf-ec58-403b-b025-a10cd080fd97",
       "headerImage": "skills/material-design/assets/images/41ad0990-mroehtir-component-overview.webp",
       "tabs": [
         {
@@ -1678,7 +1724,7 @@
       "description": "When choosing the right button for an action, consider the level of emphasis each button type provides",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/all-buttons",
-      "updated": "2026-07-17T06:58:41.575Z",
+      "updated": "2026-11-17T21:47:49.162Z",
       "pageCanonId": "276f1bd7-d048-49fd-8483-f267f2ece13d",
       "headerImage": "skills/material-design/assets/images/48ca741b-mrokrjo9-all-buttons.webp",
       "tabs": [
@@ -1703,7 +1749,7 @@
       "description": "Buttons help people take action, such as sending an email, sharing a document, or liking a comment. Common buttons prompt most actions in a UI.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/buttons",
-      "updated": "2026-07-24T06:19:49.216Z",
+      "updated": "2026-12-08T15:10:05.334Z",
       "pageCanonId": "e31df68a-59d4-41dc-8743-8c48b476d4f8",
       "headerImage": "skills/material-design/assets/images/26e051f0-mrokw4sd-buttons.webp",
       "tabs": [
@@ -1749,7 +1795,7 @@
       "description": "Button groups organize buttons and add interactions between them",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/button-groups",
-      "updated": "2026-09-16T18:25:16.117Z",
+      "updated": "2026-09-16T18:22:44.866Z",
       "pageCanonId": "93a2bf4e-18ac-49a4-8560-8d2a7dffc678",
       "headerImage": "skills/material-design/assets/images/7472eaec-mrokt52j-button-groups.webp",
       "tabs": [
@@ -1795,7 +1841,7 @@
       "description": "Floating action buttons (FABs) help people take primary actions. They’re used to represent the most important action on a screen, such as Create or Reply.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/floating-action-button",
-      "updated": "2026-07-27T13:59:42.096Z",
+      "updated": "2026-12-02T22:38:27.797Z",
       "pageCanonId": "1e52f150-575c-45fa-8f5f-75868c5ab068",
       "headerImage": "skills/material-design/assets/images/5e6c8131-mrol052s-fab.webp",
       "tabs": [
@@ -1841,7 +1887,7 @@
       "description": "Extended floating action buttons (extended FABs) help people take primary actions, just like FABs. They’re wider than FABs and include a text label, providing more detail and a larger target surface.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/extended-fab",
-      "updated": "2026-07-27T13:55:35.429Z",
+      "updated": "2026-07-27T13:55:30.401Z",
       "pageCanonId": "94487cf5-eb79-43b1-b6b1-470512cfcc88",
       "headerImage": "skills/material-design/assets/images/887b4662-mrokxauh-exfab.webp",
       "tabs": [
@@ -1887,7 +1933,7 @@
       "description": "The floating action button (FAB) menu opens from a FAB to display multiple related actions",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/fab-menu",
-      "updated": "2026-07-17T06:58:41.835Z",
+      "updated": "2026-07-17T06:58:33.953Z",
       "pageCanonId": "f00af5db-3477-49da-bae5-44b90b3dd7ba",
       "headerImage": "skills/material-design/assets/images/951102e8-mrokyk8h-fab_menu.webp",
       "tabs": [
@@ -1933,7 +1979,7 @@
       "description": "Icon buttons help people take supplementary actions with a single tap.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/icon-buttons",
-      "updated": "2026-07-17T07:05:22.141Z",
+      "updated": "2026-07-17T07:05:03.790Z",
       "pageCanonId": "71391cd0-92f8-4a8e-a625-828f5413a221",
       "headerImage": "skills/material-design/assets/images/72ddaf8e-mrol32vl-icons-buttons.webp",
       "tabs": [
@@ -1979,7 +2025,7 @@
       "description": "Segmented buttons help people select options, switch views, or sort elements.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/segmented-buttons",
-      "updated": "2026-09-16T18:18:17.328Z",
+      "updated": "2026-09-16T18:16:25.985Z",
       "pageCanonId": "409b50be-403a-4846-932c-706a9b2137dd",
       "headerImage": "skills/material-design/assets/images/92787107-mrol3xad-seg-buttons.webp",
       "tabs": [
@@ -2025,7 +2071,7 @@
       "description": "Split buttons combine a primary action with a secondary action in a single component.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/split-button",
-      "updated": "2026-09-08T09:29:46.314Z",
+      "updated": "2026-09-08T09:29:35.572Z",
       "pageCanonId": "1341051a-3131-40d4-abbf-69e37b307651",
       "headerImage": "skills/material-design/assets/images/46f7ba45-mrol53tq-split-buttons.webp",
       "tabs": [
@@ -2071,7 +2117,7 @@
       "description": "Toolbars display frequently used actions relevant to the current page.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/toolbars",
-      "updated": "2026-07-28T08:14:45.120Z",
+      "updated": "2026-07-28T08:14:38.340Z",
       "pageCanonId": "4dc1681d-978a-4927-9ffa-8e2bd3796f64",
       "headerImage": "skills/material-design/assets/images/9649b7c4-mrokzcly-toolbar.webp",
       "tabs": [
@@ -2117,7 +2163,7 @@
       "description": "Bottom sheets are surfaces containing supplementary content, anchored to the bottom of the screen.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/bottom-sheets",
-      "updated": "2026-07-28T07:45:12.661Z",
+      "updated": "2026-12-03T19:30:55.621Z",
       "pageCanonId": "aa6f9af2-d539-4b22-9af5-838e7cfc4a85",
       "headerImage": "skills/material-design/assets/images/6c46e006-mrolk9tf-bottom-sheet.webp",
       "tabs": [
@@ -2163,7 +2209,7 @@
       "description": "Cards display content and actions about a single subject.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/cards",
-      "updated": "2026-07-24T06:14:10.548Z",
+      "updated": "2026-07-24T06:14:05.288Z",
       "pageCanonId": "1a23fbe7-0474-444c-abfb-717bb148d3a8",
       "headerImage": "skills/material-design/assets/images/e6cac4be-mrol77ga-card.webp",
       "tabs": [
@@ -2209,7 +2255,7 @@
       "description": "Carousels show a collection of items that can be scrolled on and off the screen. Contain visual items like images or video, along with optional label text.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/carousel",
-      "updated": "2026-08-18T17:48:11.944Z",
+      "updated": "2026-11-23T18:36:53.462Z",
       "pageCanonId": "b0726223-2639-4157-84ae-cb84c07ee2e5",
       "headerImage": "skills/material-design/assets/images/02bf71b0-mrol8uqv-carousel.webp",
       "tabs": [
@@ -2255,9 +2301,9 @@
       "description": "Chips help people enter information, make selections, filter content, or trigger actions. Use chips to show options for a specific context.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/chips",
-      "updated": "2026-07-17T07:05:14.328Z",
+      "updated": "2026-12-08T06:58:08.043Z",
       "pageCanonId": "592d28d0-0c82-4642-a203-556b1e0581b0",
-      "headerImage": "skills/material-design/assets/images/a66e46c5-mrolc0c0-chips.webp",
+      "headerImage": "skills/material-design/assets/images/d521ba5d-mx80y2e4-hero-1x1.webp",
       "tabs": [
         {
           "label": "Overview",
@@ -2301,7 +2347,7 @@
       "description": "Dialogs provide important prompts in a user flow. Use dialogs to make sure users act on information",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/dialogs",
-      "updated": "2026-07-28T07:11:33.307Z",
+      "updated": "2026-07-28T07:11:26.061Z",
       "pageCanonId": "79c01ab5-d09a-4f6c-9aca-f76d310583bc",
       "headerImage": "skills/material-design/assets/images/982ed86e-mrolg618-dialog.webp",
       "tabs": [
@@ -2347,7 +2393,7 @@
       "description": "A divider is a thin line that groups content in lists and containers.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/divider",
-      "updated": "2026-07-17T07:13:07.955Z",
+      "updated": "2026-12-03T16:23:15.925Z",
       "pageCanonId": "843ffaa9-e73e-45a7-bff7-f198cac0a7c8",
       "headerImage": "skills/material-design/assets/images/a7c150fd-mrolhaoy-divider.webp",
       "tabs": [
@@ -2393,7 +2439,7 @@
       "description": "Menus display a list of choices on a temporary surface. Menus can open from a variety of components, including icon buttons and text fields.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/menus",
-      "updated": "2026-07-28T07:32:19.493Z",
+      "updated": "2026-11-23T18:36:53.462Z",
       "pageCanonId": "24b60c3f-1ec7-48df-b175-0d8e011a8106",
       "headerImage": "skills/material-design/assets/images/28de6038-mrolo9uj-menu.webp",
       "tabs": [
@@ -2439,7 +2485,7 @@
       "description": "Navigation bars let people switch between UI views on smaller devices. They’re a common navigation component on handheld screens.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/navigation-bar",
-      "updated": "2026-07-28T07:36:27.700Z",
+      "updated": "2026-08-18T05:24:51.350Z",
       "pageCanonId": "9e4cdffa-f7fd-425f-9915-867aafbcc7d6",
       "headerImage": "skills/material-design/assets/images/ed5a347d-mrolprcj-nav-bar.webp",
       "tabs": [
@@ -2485,7 +2531,7 @@
       "description": "Navigation drawers let people switch between UI views on larger devices. Navigation drawers provide access to destinations in your app.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/navigation-drawer",
-      "updated": "2026-07-30T05:22:52.002Z",
+      "updated": "2026-07-30T07:35:20.442Z",
       "pageCanonId": "d2a1a290-0db4-4622-8a4b-bd11b6a4ec8d",
       "headerImage": "skills/material-design/assets/images/d8c55002-mrolqnn9-nav-drawer.webp",
       "tabs": [
@@ -2531,7 +2577,7 @@
       "description": "Navigation rails let people switch between UI views on mid-sized devices. They can contain 3-7 destinations plus an optional FAB.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/navigation-rail",
-      "updated": "2026-07-24T07:30:37.949Z",
+      "updated": "2026-07-24T07:30:32.348Z",
       "pageCanonId": "98fe42bd-9bb1-4307-9e92-e61e57c3e9da",
       "headerImage": "skills/material-design/assets/images/8152bf64-mrols341-nav-rail.webp",
       "tabs": [
@@ -2577,7 +2623,7 @@
       "description": "Loading indicators show the progress of a process for a short wait time",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/loading-indicator",
-      "updated": "2026-07-29T13:35:08.589Z",
+      "updated": "2026-07-29T13:35:03.854Z",
       "pageCanonId": "eb6cf431-55ab-4d41-b3c5-cf4da1bae66f",
       "headerImage": "skills/material-design/assets/images/9db90a3a-mroll4xd-loading-indicator.webp",
       "tabs": [
@@ -2623,7 +2669,7 @@
       "description": "Progress indicators inform users about the status of ongoing processes, such as loading an app. It show the status of a process in real time.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/progress-indicators",
-      "updated": "2026-07-29T13:37:52.778Z",
+      "updated": "2026-07-29T13:37:47.883Z",
       "pageCanonId": "9a92bb46-ccc8-4752-a144-b770d47fe1dd",
       "headerImage": "skills/material-design/assets/images/b98c24cf-mrolmmmc-progress-indicator.webp",
       "tabs": [
@@ -2669,7 +2715,7 @@
       "description": "Radio buttons allow users to select one option from a set.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/radio-button",
-      "updated": "2026-07-17T07:17:47.331Z",
+      "updated": "2026-08-04T10:48:45.543Z",
       "pageCanonId": "091d4b7c-1ab2-4050-963a-4e2558ee5d08",
       "headerImage": "skills/material-design/assets/images/4f5493ed-mrolqz3g-radio-button.webp",
       "tabs": [
@@ -2707,6 +2753,52 @@
       "hidden": false
     },
     {
+      "slug": "components/scroll-fields",
+      "carbonPath": "m3/pages/scroll-fields",
+      "fileId": "1624d6a1-96ea-437d-b846-dc6f00ebb49c.json",
+      "title": "Scroll fields",
+      "headerTitle": "Scroll fields",
+      "description": "Scroll fields select different units of measurement",
+      "section": "components",
+      "sourceUrl": "https://m3.material.io/components/scroll-fields",
+      "updated": "2026-11-17T22:18:50.735Z",
+      "pageCanonId": "1624d6a1-96ea-437d-b846-dc6f00ebb49c",
+      "headerImage": "skills/material-design/assets/images/a872af55-mwbr0x5f-scroll-field.webp",
+      "tabs": [
+        {
+          "label": "Overview",
+          "slug": "overview",
+          "file": "skills/material-design/references/components/scroll-fields/overview.md",
+          "sourceUrl": "https://m3.material.io/components/scroll-fields/overview"
+        },
+        {
+          "label": "Specs",
+          "slug": "specs",
+          "file": "skills/material-design/references/components/scroll-fields/specs.md",
+          "sourceUrl": "https://m3.material.io/components/scroll-fields/specs"
+        },
+        {
+          "label": "Guidelines",
+          "slug": "guidelines",
+          "file": "skills/material-design/references/components/scroll-fields/guidelines.md",
+          "sourceUrl": "https://m3.material.io/components/scroll-fields/guidelines"
+        },
+        {
+          "label": "Accessibility",
+          "slug": "accessibility",
+          "file": "skills/material-design/references/components/scroll-fields/accessibility.md",
+          "sourceUrl": "https://m3.material.io/components/scroll-fields/accessibility"
+        }
+      ],
+      "files": [
+        "skills/material-design/references/components/scroll-fields/overview.md",
+        "skills/material-design/references/components/scroll-fields/specs.md",
+        "skills/material-design/references/components/scroll-fields/guidelines.md",
+        "skills/material-design/references/components/scroll-fields/accessibility.md"
+      ],
+      "hidden": false
+    },
+    {
       "slug": "components/search",
       "carbonPath": "m3/pages/search",
       "fileId": "22081e54-b56a-47b2-b137-9ba82953f05e.json",
@@ -2715,7 +2807,7 @@
       "description": "Search lets people enter a keyword or phrase to get relevant information. Search bars can display suggested keywords or phrases as the user types.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/search",
-      "updated": "2026-07-27T04:04:05.736Z",
+      "updated": "2026-12-14T10:24:23.906Z",
       "pageCanonId": "22081e54-b56a-47b2-b137-9ba82953f05e",
       "headerImage": "skills/material-design/assets/images/6aa7eaea-mrolplrw-search-bar.webp",
       "tabs": [
@@ -2761,7 +2853,7 @@
       "description": "Side sheets are surfaces containing supplementary content or actions to support tasks as part of a flow.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/side-sheets",
-      "updated": "2026-07-28T07:57:48.089Z",
+      "updated": "2026-07-28T07:57:43.329Z",
       "pageCanonId": "040dabe3-ed0f-4759-824d-812224e78af3",
       "headerImage": "skills/material-design/assets/images/8356bb92-mrogenhe-hero-1x1.webp",
       "tabs": [
@@ -2807,7 +2899,7 @@
       "description": "Sliders let users make selections from a range of values. There are four configurations: continuous, discrete, centered, range selection.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/sliders",
-      "updated": "2026-07-17T07:13:18.037Z",
+      "updated": "2026-07-17T07:12:59.594Z",
       "pageCanonId": "4d160e88-c954-4614-8d11-4ec3ed399c92",
       "headerImage": "skills/material-design/assets/images/df25d8e8-mroleghn-slider.webp",
       "tabs": [
@@ -2853,7 +2945,7 @@
       "description": "Switches toggle the selection of an item on or off. Switches are the best way to let users adjust settings.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/switch",
-      "updated": "2026-07-17T07:03:01.922Z",
+      "updated": "2026-07-17T07:02:52.596Z",
       "pageCanonId": "a4ad43f1-5c39-44b2-ae15-a7110bdf4fa6",
       "headerImage": "skills/material-design/assets/images/78ac94dc-mrol9oru-switch.webp",
       "tabs": [
@@ -2899,9 +2991,9 @@
       "description": "Text fields let users enter text into a UI. They typically appear in forms and dialogs.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/text-fields",
-      "updated": "2026-09-08T08:21:17.878Z",
+      "updated": "2026-12-09T22:00:41.776Z",
       "pageCanonId": "8741ef66-1a80-4b39-adb1-66bea5e6992f",
-      "headerImage": "skills/material-design/assets/images/d5f29b17-mrol2zzv-textfields.webp",
+      "headerImage": "skills/material-design/assets/images/5eb7d58a-mxdnze3k-hero-1x1.webp",
       "tabs": [
         {
           "label": "Overview",
@@ -2945,7 +3037,7 @@
       "description": "Tooltips display brief labels or messages. Tooltips are informative, specific, and action-oriented text labels that provide contextual support",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/tooltips",
-      "updated": "2026-07-17T07:03:02.412Z",
+      "updated": "2026-12-03T22:59:37.700Z",
       "pageCanonId": "cb07b841-eae0-4959-bbab-25b1971714ca",
       "headerImage": "skills/material-design/assets/images/85dcf0fb-mrokvaf6-tooltips.webp",
       "tabs": [
@@ -2991,7 +3083,7 @@
       "description": "Top app bars display navigation, actions, and text at the top of a screen. They contain a title and actions related to the current screen.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/app-bars",
-      "updated": "2026-07-24T06:22:06.561Z",
+      "updated": "2026-07-24T06:22:00.032Z",
       "pageCanonId": "4135ef28-314c-44dc-b829-6e94a36b69f2",
       "headerImage": "skills/material-design/assets/images/e7ae438b-mroev7y0-hero-1x1-light.webp",
       "tabs": [
@@ -3037,7 +3129,7 @@
       "description": "Lists are continuous, vertical indexes of text or images.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/lists",
-      "updated": "2026-08-06T17:09:16.197Z",
+      "updated": "2026-12-08T13:03:06.128Z",
       "pageCanonId": "6d4033c2-f92c-4c43-b585-b3bce8468d48",
       "headerImage": "skills/material-design/assets/images/5ecbc028-mrolj0m0-list.webp",
       "tabs": [
@@ -3083,7 +3175,7 @@
       "description": "Badges are used as indicators to convey dynamic information, such as counts or status. A badge can include labels or numbers.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/badges",
-      "updated": "2026-07-17T06:58:42.753Z",
+      "updated": "2026-07-17T06:58:33.953Z",
       "pageCanonId": "e18a73ff-b00d-46e7-af20-ab9dd24bf579",
       "headerImage": "skills/material-design/assets/images/2f85757a-mrokq7vv-badge.webp",
       "tabs": [
@@ -3129,7 +3221,7 @@
       "description": "Tabs organize content across different screens, data sets, and other interactions.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/tabs",
-      "updated": "2026-07-17T07:03:01.541Z",
+      "updated": "2026-12-02T21:09:34.091Z",
       "pageCanonId": "f37f47ba-8e67-4f1e-98a3-3bea94879e52",
       "headerImage": "skills/material-design/assets/images/2b3549ca-mrol7c2h-tabs.webp",
       "tabs": [
@@ -3175,7 +3267,7 @@
       "description": "Checkboxes allow users to select one or more items from a set. Checkboxes can turn an option on or off.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/checkbox",
-      "updated": "2026-08-12T09:53:04.800Z",
+      "updated": "2026-08-12T09:52:55.631Z",
       "pageCanonId": "c0332583-8417-4b80-a0a1-e283781d31c6",
       "headerImage": "skills/material-design/assets/images/004cd063-mrolb4sl-checkbox.webp",
       "tabs": [
@@ -3221,7 +3313,7 @@
       "description": "Date pickers let people select a date, or a range of dates. Date pickers can display past, present, or future dates.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/date-pickers",
-      "updated": "2026-07-27T14:12:27.562Z",
+      "updated": "2026-10-22T09:39:07.139Z",
       "pageCanonId": "523144a0-9184-44bd-93f0-5b4c7355f421",
       "headerImage": "skills/material-design/assets/images/f7780654-mrolej37-date-picker.webp",
       "tabs": [
@@ -3267,9 +3359,9 @@
       "description": "Time pickers help users select and set a specific time. There are two types of time pickers: dial and input.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/time-pickers",
-      "updated": "2026-07-17T07:13:07.343Z",
+      "updated": "2026-11-23T18:36:53.462Z",
       "pageCanonId": "ec8e6da4-b726-403d-bab7-3fb660b6ef86",
-      "headerImage": "skills/material-design/assets/images/f1088cc3-mrolf3da-time-picker.webp",
+      "headerImage": "skills/material-design/assets/images/6a357959-mwbqx8uz-time-pickers.webp",
       "tabs": [
         {
           "label": "Overview",
@@ -3313,7 +3405,7 @@
       "description": "Snackbars provide brief messages about app processes at the bottom of the screen.",
       "section": "components",
       "sourceUrl": "https://m3.material.io/components/snackbar",
-      "updated": "2026-07-28T08:03:08.607Z",
+      "updated": "2026-11-23T18:36:53.462Z",
       "pageCanonId": "26cf2750-80f7-43f8-a155-834aa01276df",
       "headerImage": "skills/material-design/assets/images/80fde276-mrolbxf9-snack-bars.webp",
       "tabs": [

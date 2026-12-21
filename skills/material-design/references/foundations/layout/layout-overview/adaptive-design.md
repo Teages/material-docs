@@ -3,7 +3,7 @@ title: Layout overview
 slug: foundations/layout/layout-overview/adaptive-design
 section: foundations
 source: https://m3.material.io/foundations/layout/layout-overview/adaptive-design
-updated: 2026-08-18T21:59:38.343Z
+updated: 2026-08-18T21:59:31.203Z
 tab: Adaptive design
 description: Layout is the visual and strategic arrangement of elements on a screen
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp

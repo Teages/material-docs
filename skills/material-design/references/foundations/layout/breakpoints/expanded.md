@@ -3,7 +3,7 @@ title: Breakpoints
 slug: foundations/layout/breakpoints/expanded
 section: foundations
 source: https://m3.material.io/foundations/layout/breakpoints/expanded
-updated: 2026-07-17T04:55:59.912Z
+updated: 2026-12-15T19:11:27.711Z
 tab: Expanded
 description: Breakpoints ensure layouts work across a wide range of devices
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp
@@ -17,7 +17,7 @@ Breakpoints ensure layouts work across a wide range of devices
 
 Layouts for expanded [breakpoints](overview.md "Breakpoints are opinionated window sizes where a layout changes to match available space, device conventions, and ergonomics (previously window size classes).") are for **screen widths from 840dp to 1199dp.**
 
-![Supporting pane layout of a video app. The large, primary pane has the video, title, and actions. The secondary pane has queued videos.](../../../../assets/images/56833250-mp41hvbo-01.webp)
+![Supporting pane layout of a video app. The large, primary pane has the video, title, and actions. The secondary pane has queued videos.](../../../../assets/images/2182cf34-mxngl37q-01.webp)
 
 Two-pane layouts are often best for expanded breakpoints
 
@@ -44,15 +44,15 @@ A two-pane layout is often best for expanded breakpoints. However, a single-pane
 
 At an expanded breakpoint, reserve single-pane layouts for information-dense content
 
-When using a [fixed-and-flexible](../scaffold/panes.md#92371c3b-587d-4c6f-8105-05b69dcec81a) layout, the fixed pane should have a width of 360dp by default.
+When using a [fixed-and-flexible](https://carbon.corp.google.com/m3/pages/scaffold/panes#92371c3b-587d-4c6f-8105-05b69dcec81a) layout, the fixed pane should have a width of 360dp by default.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmp41knzh-GM3_Applaying%20Layout_Understanding_Part_10_IA_v01.mp4?alt=media" aria-label="A 2-pane layout at an expanded breakpoint. The fixed pane starts at 360dp, then expands to a single-pane layout."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxngqmjk-GM3%20-%20Applaying%20Layout%20-%20Undestanding%20Part%2010%20-%20v02%20(1).mp4?alt=media" aria-label="A 2-pane layout at an expanded breakpoint. The fixed pane starts at 360dp, then expands to a single-pane layout."></video>
 
 In a fixed-and-flexible layout, the fixed pane is 360dp by default
 
 A [split-pane layout](../scaffold/panes.md#dc7982b7-754c-410a-9e88-18a54557c87b) uses two flexible panes and visually centers the spacer by default.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmp41lyj0-ly7433ph-GM3-Styles-Foundations-Layout-ApplyingLayout-2-v01.mp4?alt=media" aria-label="A nav rail and a pane fill 50% of the window. A second pane fills the remaining 50%."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxngtcqo-ly7433ph-GM3-Styles-Foundations-Layout-ApplyingLayout-2-v01%20(1).mp4?alt=media" aria-label="A nav rail and a pane fill 50% of the window. A second pane fills the remaining 50%."></video>
 
 The navigation and first pane are 50% of the window width to keep the spacer visually centered
 
@@ -76,6 +76,6 @@ An expanded layout will need to transition dynamically to a compact or medium la
 - Multi-window mode is initiated
 - A free-form window is resized
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmp41ofdd-GM3_Applaying%20Layout_Expanded_07_IA_v01.mp4?alt=media" aria-label="Email app moves from 2-pane expanded layout to medium to 1-pane small layout."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxngwyz6-GM3_Applaying%20Layout_Expanded_07_IA_v01%20(2).mp4?alt=media" aria-label="Email app moves from 2-pane expanded layout to medium to 1-pane small layout."></video>
 
 Consider how an expanded layout should change at medium and compact breakpoints

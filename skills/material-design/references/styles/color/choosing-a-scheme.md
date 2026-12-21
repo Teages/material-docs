@@ -3,7 +3,7 @@ title: Choosing a scheme
 slug: styles/color/choosing-a-scheme
 section: styles
 source: https://m3.material.io/styles/color/choosing-a-scheme
-updated: 2026-07-17T04:58:33.154Z
+updated: 2026-07-17T04:58:21.083Z
 description: Static color schemes emphasize brand and uniformity, while dynamic schemes emphasize content or user settings to make products feel more personal
 header_image: ../../../assets/images/c104f12e-mroe1r89-color.webp
 ---

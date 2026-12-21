@@ -3,7 +3,7 @@ title: Button groups
 slug: components/button-groups/overview
 section: components
 source: https://m3.material.io/components/button-groups/overview
-updated: 2026-09-16T18:25:16.117Z
+updated: 2026-09-16T18:22:44.866Z
 tab: Overview
 description: Button groups organize buttons and add interactions between them
 header_image: ../../../assets/images/7472eaec-mrokt52j-button-groups.webp

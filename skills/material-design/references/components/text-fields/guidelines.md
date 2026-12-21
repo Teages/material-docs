@@ -3,10 +3,10 @@ title: Text fields
 slug: components/text-fields/guidelines
 section: components
 source: https://m3.material.io/components/text-fields/guidelines
-updated: 2026-09-08T08:21:17.878Z
+updated: 2026-12-09T22:00:41.776Z
 tab: Guidelines
 description: Text fields let users enter text into a UI. They typically appear in forms and dialogs.
-header_image: ../../../assets/images/d5f29b17-mrol2zzv-textfields.webp
+header_image: ../../../assets/images/5eb7d58a-mxdnze3k-hero-1x1.webp
 ---
 
 # Text fields
@@ -15,336 +15,290 @@ Text fields let users enter text into a UI. They typically appear in forms and d
 
 [Overview](overview.md) · [Specs](specs.md) · **Guidelines** · [Accessibility](accessibility.md)
 
-![A side by side view of a filled and a outlined text field.](../../../assets/images/a3280ea0-lyqb5o7k-1-1.webp)
+![2 UIs showing forms with expressive filled text fields in connected and standard arrangements.](../../../assets/images/d23ff15f-mvujxlqf-01.webp)
 
-Filled and outlined text fields
+Text fields can be standalone or grouped depending on the complexity of the page
 
 ## Usage
 
-Use a text field when someone needs to enter text into a UI, such as filling in contact or payment information.
+Use a text field for entering text into a UI, such as contact or payment information.<br><br>Ideal text field width will vary depending on window size. They should only span full-width on compact windows. Use multiple panes on large and extra-large windows to shorten the fields.
 
-![Mobile UI of contact form with several text fields.](../../../assets/images/74271ca5-lx31ssyn-1.webp)
+![Mobile UI of contact form with several text fields.](../../../assets/images/ea3aad3f-mvujzpn0-02.webp)
 
-Contact form using outlined text fields
+A text field can be used to enter personal information in a contact form
 
-There are two variants of text fields:
+Filled has a container fill. Outlined has no container fill.<br><br>Filled text fields should be used by default. Only use outlined text fields when filled text fields have low contrast.<br><br>Use only one kind of text field variant per form.
 
-1. Filled text fields
-2. Outlined text fields
+![Side by side view of a populated and unpopulated filled text field.](../../../assets/images/ca7806cc-mvuk27qf-03.webp)
 
-Both variants of text fields use a container to provide a visual cue for interaction and provide the same functionality.
+Filled text fields have a set container color
 
-![Side by side view of a populated and unpopulated filled text field.](../../../assets/images/35feef88-lx31t4yp-2.webp)
+![Side by side view of a populated and unpopulated outlined text field.](../../../assets/images/969f5db8-mvuk30xg-04.webp)
 
-Filled text field
+Outlined text fields have no fill color
 
-![Side by side view of a populated and unpopulated outlined text field.](../../../assets/images/59cebd42-lx31tc9a-3.webp)
+::: danger Don't
+![Filled text field with insufficient contrast with container.](../../../assets/images/4e4e6fdd-mwlcwnih-05_dont.webp)
 
-Outlined text field
-
-### Outlined text fields
-
-Outlined text fields have less visual emphasis than filled text fields. When they appear in places like forms (where many text fields are placed together), their reduced emphasis helps simplify the [layout](../../foundations/layout/layout-overview/overview.md "Layout is the visual arrangement of elements on the screen.").
-
-![App screen with 1 focused and 1 unfocused outlined text field.](../../../assets/images/8a5e4a07-lx31u7r0-4.webp)
-
-Login screen with outlined text fields
-
-## Choosing text fields
-
-### Choosing text fields
-
-Both variants of text field provide the same functionality. The variant of text field used can depend on style alone.
-
-Choose the variant that:
-
-- Works best with an app’s visual style
-- Best accommodates the UI's goals
-- Is most distinct from other components (like [buttons](../buttons/overview.md "Buttons let people take action and make choices with one tap.")) and surrounding content
-
-![Mobile UI of a contact form with several filled text fields.](../../../assets/images/7914501f-lx31v0nn-5.webp)
-
-Mobile form using filled text fields
-
-![Mobile UI of a contact form with several outlined text fields.](../../../assets/images/56b15a16-lx31vds5-6.webp)
-
-The same mobile form using outlined text fields
-
-### Using both text field variants on the same screen
-
-If both variants of text field are used in a UI, they should be used consistently within different sections, and not intermixed within the same region. 
-
-For example, use outlined text fields in one section and filled text fields in another.
+Don’t use a filled text field when the background surface is too similar to the container
+:::
 
 ::: tip Do
-![Mobile UI of a contact form with several filled text fields, and an open dialog on top using an outlined text field.](../../../assets/images/e59ac35e-lx31vnye-7_do.webp)
+![Outlined text field that gives correct contrast with container.](../../../assets/images/5db21f86-mwlcxkds-06_dont.webp)
 
-When using both variants of text fields in a UI, separate them by region
+Use an outlined text field when sharper contrast is needed
 :::
 
 ::: danger Don't
-![Mobile UI of a contact form with a mix of outlined and filled text fields.](../../../assets/images/be0f160c-lx31vw2z-8_dont.webp)
+![Filled text fields with one outlined text field on the same form.](../../../assets/images/dd21cf0c-mvukj4ub-07_dont.webp)
 
-When using both variants of text fields, don't use both next to each other or within the same form
+Don’t use a mix of filled and outlined text fields in the same page
 :::
 
-## Anatomy
+## Layout
 
-### Filled text field
+A text field can display input text in different layouts:
 
-![Diagram of filled text field indicating the 10 parts of its anatomy.](../../../assets/images/980a4147-m2j3kn4a-9.webp)
+- **Single-line text** scrolls horizontally as text reaches the edge. Don't use when a long response is needed.
+- **Multi-line text** grows vertically as text is entered. Use to keep initial layouts compact while adapting to changing size.
+- **Fixed-height text** maintains an expanded vertical length. On web, use instead of multi-line fields to encourage longer responses.
 
-1. Container
-2. Leading icon (optional)
-3. Label text in empty field
-4. Label text in populated field
-5. Trailing icon (optional)
-6. Focused active Indicator
-7. Caret
-8. Input text
-9. Supporting text (optional)
-10. Enabled active Indicator
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmwbcilzf-GM3%20-%20Text%20fields%20-%20Guidelines%2019%20-%20v1%20(1).mp4?alt=media" aria-label="Text field with very long input text that scrolls sideways."></video>
 
-### Outlined text field
+**Single-line** allows the text string to continue horizontally without adding vertical length
 
-![Diagram of an outlined text field indicating the 9 parts of its anatomy.](../../../assets/images/741a91cc-m2j3kqed-10.webp)
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmwbciz64-GM3%20-%20Text%20fields%20-%20Guidelines%2020%20-%20v1.mp4?alt=media" aria-label="Text field with very long input text that wraps into a second line, expanding the text field container."></video>
 
-1. Enabled container outline
-2. Label text in empty field
-3. Leading icon (optional)
-4. Label text in populated field
-5. Trailing icon (optional)
-6. Focused container outline
-7. Caret
-8. Input text
-9. Supporting text (optional)
+**Multi-line** adds vertical length as needed
 
-### Containers
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmwbcj9mg-GM3%20-%20Text%20fields%20-%20Guidelines%2021%20-%20v1.mp4?alt=media" aria-label="Text area with enough space to allow a very long input text to wrap into a second line without the need to expand the container."></video>
 
-Containers improve the discoverability of text fields by creating contrast between the text field and surrounding content.
+**Fixed height** maintains longer vertical length, and scrolls as needed
 
-**Fill and stroke**<br>A text field container has a fill and a stroke either around the entire container, or just the bottom edge. The color and thickness of a stroke can change to indicate when the text field is active. 
+### Space for text between standard fields
 
-**Rounded corners**<br>The container of an outlined text field has rounded corners, while the container of a filled text field has rounded top corners and square bottom corners.
+Spacing between standard text fields should be consistent and balanced. The minimum space of 20dp allows for error messages and supporting text without shifting surrounding content.
 
-![Side by side view of the containers of a filled and outlined text field.](../../../assets/images/6c35aa29-lx31y44j-11.webp)
+![Standard text fields with 20dp spacing between each field.](../../../assets/images/1d18fec0-mvukrq5x-11.webp)
 
-Text field containers
+The 20dp space between fields leaves room for necessary text
 
 ### Label text
 
-Label text tells people what information is requested. Every text field should have a label.
+Text fields need label text to inform people what information is requested. Don’t truncate label text or wrap it to multiple lines.<br><br>Label text should:
 
-Label text should be aligned with the input text, and always visible. It can be placed in the middle of a text field, or rest near the top of the container.
+- Always be visible
+- Align with the input text
+- Be short and clear
+- Sit vertically centered
+- Move to the top of the container when focused or filled
 
-Label text shouldn't be truncated or take up multiple lines. Keep it short, clear, and fully visible.
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmwbckf3s-GM3%20-%20Text%20fields%20-%20Guidelines%2013%20-%20v1.mp4?alt=media" aria-label="Animation of 2 text fields’ label text changing position when empty and populated."></video>
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flx32tcjs-GM3-Components-TextFields-Guidelines-1-v01.mp4?alt=media" aria-label="Animation of 2 text field’s label text changing position when empty and populated."></video>
-
-Label text should always be visible. When the field is selected, the label text moves from the middle of the text field to the top.
+Label text should always be visible. When the field is selected, the label text moves from the middle of the text field to the top on both filled and outlined.
 
 ::: danger Don't
-![Text field with very long label text, too long to display fully display inside the text field container.](../../../assets/images/39a29952-lx31ykco-13_dont.webp)
+![Text field label text that’s too long to fully display inside the text field container.](../../../assets/images/819d4634-mvuli8q2-13_dont.webp)
 
 Don’t truncate label text. Keep it short, clear, and fully visible.
 :::
 
 ::: danger Don't
-![Text field with very long label text split into 2 lines.](../../../assets/images/0372fea9-lx320mke-14_dont.webp)
+![Text field with very long label text split into 2 lines.](../../../assets/images/1a4a6c4f-mvuljl3g-14_dont.webp)
 
-Label text shouldn’t take up multiple lines
+Don’t allow label text to extend multiple lines
 :::
 
-### Adjacent label
+### Indicating required text fields
 
-A text field doesn't require a label if the field's purpose is indicated by a separate, adjacent label. 
+All required fields must be clearly identified. This can be accomplished by:
 
-Adjacent labels should be aligned to the leading edge of the text field container.
+- A note explaining all fields are required or optional
+- "Required" or “Optional” as supporting text
+- Adding an asterisk to required fields, and an explanation of the asterisk, ideally in the same color
 
-![Mobile UI of a contact form with label texts placed outside and on top of the text fields.](../../../assets/images/c4dabdb3-lx32132w-15.webp)
+![Mobile UI of a contact form showing supporting text below the text field, indicating an input is required.](../../../assets/images/7a61ba8f-mvuloarg-15.webp)
 
-Text fields with adjacent labels
+When most text fields in a form are required, indicate optional fields using supporting text
 
-### Required text indicator
+![A text field listing apartment or suite as required through use of supporting text.](../../../assets/images/d11f5656-mvulpe60-16.webp)
 
-To show a field is required, display an asterisk (\*) next to the label text, and explain that asterisks indicate required fields in one of two ways:
+Supporting text can mark required fields
 
-- Supporting text
-- A single note at the beginning of the form
+### Prefix & suffix text
 
-Additional best practices include:<br>
+Use prefix and suffix text to show entry limits and what kind of information is required. Input text can be right aligned when using a suffix.
 
-- Indicate all required fields
-- If required text has a particular color, use the same color for the asterisk
+![Text field with a currency prefix before the input text.](../../../assets/images/43c7a6eb-mvultvey-17.webp)
 
-![Mobile UI of a contact form showing supporting text below the text field, indicating an input is required.](../../../assets/images/115c54b3-lx322ilp-16.webp)
+Prefix text can include icons, like a currency symbol
 
-Asterisk with required supporting text
+![Text field with a suffix after the input text indicating a maximum input of 100.](../../../assets/images/b28045a6-mvulup06-18.webp)
 
-### Input text
+Suffix text can show units of measure, like a maximum allowable amount
 
-Input text is text a person has entered into a text field.
+![Text field with a suffix after the input text indicating an email address.](../../../assets/images/d159f88c-mvulvoot-19.webp)
 
-Text fields can display input text in the following ways:
+Suffix text can display fixed details after input text, like an email domain
 
-- **Single line** text fields display only one line of text
-- **Multi-line** text fields grow to accommodate multiple lines of text
-- **Text areas** are fixed-height fields
+### Supporting text & counters
 
-![Text field with populated input text.](../../../assets/images/e4dbc9e0-lx322ww5-17.webp)
+Supporting text should ideally be one line, but can wrap to multiple lines. It should always be visible.<br><br>Use character or word counters when text fields have length limits.
 
-Input text in a filled text field
+![A text field with supporting text on the leading edge and a character counter aligned on the trailing edge.](../../../assets/images/2777bc53-mvulz603-20.webp)
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flx32tu4z-GM3-Components-TextFields-Guidelines-2-1-v01.mp4?alt=media" aria-label="Text field with very long input text that scrolls sideways."></video>
+Length limits should appear as character or word counters
 
-In **single-line** fields, as the cursor reaches the right field edge, text longer than the input line automatically scrolls left. Single-line fields are not suitable for collecting long responses; use a multi-line text field or text area instead.
+### Read-only fields
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flx32uir5-GM3-Components-TextFields-Guidelines-2-2-v01.mp4?alt=media" aria-label="Text field with very long input text that wraps into a second line, expanding the text field container."></video>
+Read-only text fields display pre-filled text that can’t be edited.<br><br>Use supporting text to mark as read-only.
 
-In **multi-line** fields, overflow text causes the text field to expand, shifting screen elements downward and text wraps onto a new line. These fields initially appear as single-line fields, which is useful for compact layouts that need to accommodate large amounts of text.
+![Read-only filled text field.](../../../assets/images/6f321059-mvum6ghu-21.webp)
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flx32usx4-GM3-Components-TextFields-Guidelines-2-3-v01.mp4?alt=media" aria-label="Text area with enough space to allow a very long input text to wrap into a second line without the need to expand the container."></video>
-
-**Text areas** are taller than text fields and wrap overflow text onto a new line. They are a fixed height and scroll vertically when the cursor reaches the bottom of the field. The large initial size indicates that longer responses are possible and encouraged. These should be used instead of multi-line fields on the web. Ensure the height of a text area fits within mobile screen sizes.
-
-### Prefix text
-
-Text fields can contain prefix text such as currency symbol.
-
-![Text field with a currency prefix before the input text.](../../../assets/images/2e738707-lx323bkz-21.webp)
-
-A text field with a currency symbol text prefix
-
-### Suffix text
-
-Text fields can contain suffix text such as unit of measurement or email domain.
-
-![Text field with a suffix after the input text indicating a maximum input of 100.](../../../assets/images/b4319744-lx323jpq-22.webp)
-
-A text field with a grading scale as suffix
-
-![Text field with a suffix after the input text indicating an email address.](../../../assets/images/b46d3c36-lx3246iw-23.webp)
-
-A text field with an email domain suffix
-
-### Supporting text & character counter
-
-Supporting text conveys additional information about the input field, such as how it will be used. It should ideally be one line, though may wrap to multiple lines if required. It can be either persistently visible or visible only on focus.
-
-If there is a character or word limit, include a character or word counter. They display the ratio of characters used and the total character limit.
-
-![A side by side view of a text field with supporting text aligned with the trailing side, and a character counter aligned with the trailing side.](../../../assets/images/7946c67c-lx324ofo-24.webp)
-
-1. Supporting text
-2. Character counter
+A read-only text field can’t be altered
 
 ### Error text
 
-For text fields that validate their content such as passwords, replace supporting text with error text. Swapping supporting text with error text prevents new lines of text from bumping content and changing the layout.
+Replace supporting text with error text when a text field is invalid. This maintains layout height without pushing content down.<br><br>When adding error text:
 
-- If only one error is possible, error text should describe how to avoid the error
-- If multiple errors are possible, error text should describe how to avoid the most likely error
+- If only one error is possible, error text should describe how to fix it
+- If multiple errors are possible in the same field, error text should describe how to fix the most likely error
 
-::: tip Do
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flx32v93h-GM3-Components-TextFields-Guidelines-3-1-v01.mp4?alt=media" aria-label="Mobile UI of a sign up form indicating a invalid entry, and a hint on how to resolve as supporting text below the container."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmwbclree-GM3%20-%20Text%20fields%20-%20Guidelines%2026%20-%20v1.mp4?alt=media" aria-label="Mobile UI of a sign up form indicating an invalid entry, and a hint on how to resolve appearing as supporting text below the container."></video>
 
-Swap supporting text with error text
-:::
+Error text replaces supporting text, explaining how to fix the entry
 
 ::: danger Don't
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flx32vmu8-GM3-Components-TextFields-Guidelines-3-2-v01.mp4?alt=media" aria-label="Mobile UI of a sign up form with an invalid text field entry. The regular supporting text remains above the error message."></video>
+![Mobile UI of a sign up form with an invalid text field entry. The regular supporting text remains above the error message.](../../../assets/images/bef6ac2e-mvunfk3x-23_dont.webp)
 
-Don't add error text in addition to supporting text, as their appearance will shift content
+Don't add error text in addition to supporting text, as it shifts content
 :::
 
 ::: warning Caution
-![Mobile UI of a sign up form with an invalid text field entry. The error message wraps to 2 lines.](../../../assets/images/3628ef4d-lx325xha-27_caution.webp)
+![Mobile UI of a sign up form with an invalid text field entry. The error message wraps to 2 lines.](../../../assets/images/a2d74703-mvungpa4-24_caution.webp)
 
-Long errors can wrap to multiple lines if there isn't enough space to clearly describe the error. In this case, ensure padding between text fields is sufficient to prevent multi-lined errors from bumping layout content.
+Longer errors can wrap to multiple lines as long as spacing between fields adjusts automatically. Avoid very long errors.
 :::
 
 ### Error icon
 
-It’s strongly recommended to show an error icon when the text field is in the error state. 
+Use an error icon when showing an error state. This provides an additional indicator.
 
-This highlights the error for people with visual impairments, and provides an additional sensory indicator.
+![Filled text field with error message and trailing error icon.](../../../assets/images/1fbbc876-mvunl78v-25.webp)
 
-![2 text fields with error messages. The active text field has a thicker border. Both text fields have a trailing error icon.](../../../assets/images/a096a92b-m5vj8xje-28.webp)
-
-The error icon is an important second visual indicator that a text field has an error
+The error icon can serve as a second visual indicator for errors
 
 <a id="5c8a5f07-b1a5-455f-bf76-7ff0d724f6b0"></a>
 
 ### Icons & images
 
-Icons in text fields are optional. Text field icons can: 
+Icons, buttons, and images can be added to text fields. Common use cases:
 
-- Describe valid input methods such as a microphone icon
-- Provide affordances to access additional functionality such as clearing the content of a field
-- Express an error
+1. **Icon button**
 
-Leading and trailing icons change their position based on LTR or RTL contexts.
+   Text fields can have nested icon buttons for actions like date pickers or microphone input. Make sure the button and text field both meet minimum tap targets. 
 
-Images that are 24dp in height can be placed inside of text fields. This image height allows for optimal top and bottom padding within the field and is consistent with icon size recommendations.
+2. **Success and error icons** 
 
-1. **Icon signifier <br>**&#x49;con signifiers can describe the type of input a text field requires, and be touch targets for nested components. For example, a calendar icon may be tapped to reveal a [date picker](../date-pickers/overview.md "Date pickers let people select a date, or a range of dates.").
-2. **Valid or error icon<br>**&#x49;conography can indicate both valid and invalid inputs, making error states clear for colorblind users. 
-3. **Clear icon<br>**&#x43;lear icons let a person clear an entire input field. They appear only when input text is present.
-4. **Voice input icon<br>**&#x41; microphone icon signifies that people can input characters using voice. 
-5. **Dropdown icon<br>**&#x41; dropdown arrow indicates that a text field has a nested [selection](../../foundations/interaction/selection.md "Selection lets users choose specific items to act on.") component.
-6. **Image<br>**&#x41;n image can help contextualize the required input text such as a credit card number.
+3. **Clear text**
 
-![Side by side view of text fields with different icons and images as trailing elements within the container.](../../../assets/images/96aec9bb-lx3270td-28.webp)
+   A clear icon button is part of the text field by default. 
+
+4. **Start voice input**
+
+   A microphone icon indicates voice input is available.  
+
+5. **Dropdown arrow for a menu**
+
+   A dropdown arrow indicates that a text field has a nested [selection](../../foundations/interaction/selection.md "Selection lets users choose specific items to act on.") menu.
+
+6. **Image**
+
+   An image can help contextualize the required input, such as a credit card type. Images must be 24dp in height, allowing for optimal top and bottom padding within the field.
+
+![Side by side view of text fields with different icons and images as leading and trailing elements within the container.](../../../assets/images/4fa4b759-mvunrb1d-26.webp)
 
 1. Icon signifier
-2. Valid or error icon 
+2. Success or error icon 
 3. Clear icon 
 4. Voice input icon
-5. Dropdown icon
+5. Dropdown arrow icon
 6. Image
-
-### Read-only fields
-
-Read-only text fields display pre-filled text that people cannot edit. 
-
-A read-only text field is styled the same as a regular text field and is clearly labeled as read-only.
-
-![Read only filled text field.](../../../assets/images/13b4c7da-lx32b33u-29.webp)
-
-A filled read-only text field
-
-![Read only outlined text field.](../../../assets/images/6f7ccb8a-lx32b91b-30.webp)
-
-An outlined read-only text field
 
 ## Adaptive design
 
-As layouts adapt to larger screens and different [breakpoints](../../foundations/layout/breakpoints/overview.md "Breakpoints are opinionated window sizes where a layout changes to match available space, device conventions, and ergonomics (previously window size classes)."), apply flexible container dimensions to text fields. Set minimum and maximum values for [margins](../../foundations/layout/layout-overview/overview.md#38a538d7-991f-4c39-8449-195d32caf397 "Margins are the spaces between the edge of a nested element and its parent element, such as the space between a button's label text and the edge of its container."), padding, and container dimensions as layouts scale so that typography adjusts for better reading experiences.
+### Large screen layouts
 
-![UI for creating a new album in a side by side view on mobile and tablet.](../../../assets/images/ec852d69-lx32c2h0-full-to-max-1p.webp)
-
-For compact breakpoints, text fields can span the full width of the display. For medium and expanded breakpoints, text fields should be bound by flexible margins or other containers.
-
-As text fields expand in fluid layouts, avoid maintaining fixed margins and typography properties. This can lead to extra long text fields. 
-
-For example, text fields should not span the full width of a large screen.
+Text fields shouldn’t span the full width of expanded, large, or extra-large breakpoints, as it impacts readability.<br><br>Instead, consider using columns, multi-pane layouts, or containers to limit the maximum width of the text field.
 
 ::: danger Don't
-![Tablet UI with text fields spanning the complete width of the screen.](../../../assets/images/cd03ce37-lx32d5ny-responsive-layout-dont.webp)
+![Large breakpoint with text fields spanning the complete width of the screen.](../../../assets/images/daa15416-mvuo0uqk-27-dont.webp)
 
-Don’t use fixed text field margins on large devices. Text fields shouldn’t span the full width of a large screen.
+At expanded or larger breakpoints, avoid long, full-width text fields
 :::
 
-### Density
+::: tip Do
+![Compact UI for creating a new album with text fields spanning the entire width.](../../../assets/images/798a9d9c-mvuo52mk-28_do.webp)
 
-Dense text fields enable people to scan and take action on large amounts of information.
+At compact breakpoints, text fields can span the full width of a window
+:::
 
-![Tablet UI with desne text field as part of event creation form.](../../../assets/images/963aa9a3-lx32dfqc-31.webp)
+::: tip Do
+![Larger breakpoint showing text fields bordered by image to contain width.](../../../assets/images/c9573467-mvuo6fuy-29_do.webp)
 
-A form with dense text fields
+For medium and expanded breakpoints, text fields should be bound by flexible margins, containers, or placed alongside other elements
+:::
 
-#### **Avoid applying density by default**
+### RTL languages
 
-Don't apply density to text fields by default. This lowers their targets below the recommended 48x48 CSS pixels. Instead, give people a way to choose a higher density, like selecting a denser layout or changing the theme.
+All elements of the text field, including text entry and icon placement, should be reversed in right-to-left (RTL) languages.<br><br>Only reverse icon symbols according to the [bidirectionality & RTL guidelines](../../foundations/layout/bidirectionality-rtl.md).
 
-To ensure this density setting can be easily reverted when it's active, keep all the targets to change it at a minimum of 48x48 CSS pixels each.
+![A RTL text field with icon and supporting text flipped in position.](../../../assets/images/2008aa03-mvuo9g06-30.webp)
+
+In RTL languages, text should input from the right, and icon placement should be flipped. Shown in English as an example.
+
+## Connected text fields
+
+Text fields can be customized to group a small number of related text fields together, making content easier to digest.
+
+Note: This behavior is not built into the component itself. It must be set for each use.
+
+![2 UIs showing sign-in and account creation forms using connected text fields to group personal information.](../../../assets/images/bb07dfe2-mvuodieu-31.webp)
+
+Connected fields create relationships between similar kinds of content
+
+Only group three text fields or fewer. If more fields are needed, use drop down fields for additional options.
+
+::: tip Do
+![3 connected text fields with related information.](../../../assets/images/a86f42be-mvuonqk1-32_do.webp)
+
+Group three or fewer text fields together
+:::
+
+::: danger Don't
+![A contact form with 5 connected text fields.](../../../assets/images/04e6d6ae-mvuooqun-33_dont.webp)
+
+Avoid grouping more than three text fields
+:::
+
+### Don’t group error text for multiple connected fields
+
+Error text on connected fields should appear below the impacted text field, pushing down the next connected field.
+
+Once the error is resolved, the text fields should reconnect.
+
+![Connected text fields with error text pushing apart two rows of fields.](../../../assets/images/7de3ad4b-mvuotlxe-34.webp)
+
+Errors in connected fields still appear beneath each field
+
+### Connected text fields only have one line of error text
+
+Error text on connected text fields must be one line only.  
+
+If the error text looks like it may wrap to a second line, use standard text fields instead.
+
+::: danger Don't
+![Error text on a connected field incorrectly wraps to a second line.](../../../assets/images/b62d0270-mvuowe98-35-dont.webp)
+
+If a second line of error text is needed, don’t connect the text fields
+:::

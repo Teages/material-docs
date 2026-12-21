@@ -3,7 +3,7 @@ title: Toolbars
 slug: components/toolbars/specs
 section: components
 source: https://m3.material.io/components/toolbars/specs
-updated: 2026-07-28T08:14:45.120Z
+updated: 2026-07-28T08:14:38.340Z
 tab: Specs
 description: Toolbars display frequently used actions relevant to the current page.
 header_image: ../../../assets/images/9649b7c4-mrokzcly-toolbar.webp
@@ -68,7 +68,7 @@ Browse the component elements, attributes, tokens, and their values. [Jump to ba
 **Toolbars tokens** · 5 token sets · 106 tokens · [live token table](https://m3.material.io/components/toolbars/specs) · [full token data](../../../tokens/raws/toolbars.json) · DSDB `TOKEN_TABLE.2956a7939bf0879c`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -307,7 +307,7 @@ Bottom app bar tokens are in one token set.
 **Toolbars tokens** · 6 token sets · 112 tokens · [live token table](https://m3.material.io/components/toolbars/specs) · [full token data](../../../tokens/raws/toolbars-2.json) · DSDB `TOKEN_TABLE.2956a7939bf0879c`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Bottom app bar (baseline)** · `md.comp.bottom-app-bar` · 6 tokens

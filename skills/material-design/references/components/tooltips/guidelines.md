@@ -3,7 +3,7 @@ title: Tooltips
 slug: components/tooltips/guidelines
 section: components
 source: https://m3.material.io/components/tooltips/guidelines
-updated: 2026-07-17T07:03:02.412Z
+updated: 2026-12-03T22:59:37.700Z
 tab: Guidelines
 description: Tooltips display brief labels or messages. Tooltips are informative, specific, and action-oriented text labels that provide contextual support
 header_image: ../../../assets/images/85dcf0fb-mrokvaf6-tooltips.webp
@@ -83,7 +83,7 @@ Avoid wrapping text to multiple lines or including many pieces of information
 
 ### Rich tooltip
 
-![4 elements of a rich tooltip.](../../../assets/images/62ae771b-mk6kierd-10.webp)
+![4 elements of a rich tooltip.](../../../assets/images/c22d2694-mx850yfa-10.webp)
 
 1. Subhead (optional)
 2. Container
@@ -157,7 +157,7 @@ Both plain and rich tooltips disappear 1.5 seconds after navigating away from th
 
 Triggering a new tooltip immediately closes any other open tooltip.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flwj9io0m-GM3-Components-ToolTips-Guidelines-1-v01.mp4?alt=media" aria-label="Hovering and moving from a button with a plain tooltip."></video>
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmx854eqx-GM3%20-%20Tooltips%20-%20v1.mp4?alt=media" aria-label="Hovering and moving from a button with a plain tooltip."></video>
 
 Tooltips disappear after a 1.5 second delay when no other element is hovered
 

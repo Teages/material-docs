@@ -3,7 +3,7 @@ title: Building for all
 slug: foundations/building-for-all/user-needs
 section: foundations
 source: https://m3.material.io/foundations/building-for-all/user-needs
-updated: 2026-07-17T04:57:38.755Z
+updated: 2026-07-17T04:57:22.302Z
 tab: User needs
 description: Building for everyone with everyone
 header_image: ../../../assets/images/729910f3-mroczzd8-foundations.webp

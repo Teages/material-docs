@@ -3,7 +3,7 @@ title: Toolbars
 slug: components/toolbars/overview
 section: components
 source: https://m3.material.io/components/toolbars/overview
-updated: 2026-07-28T08:14:45.120Z
+updated: 2026-07-28T08:14:38.340Z
 tab: Overview
 description: Toolbars display frequently used actions relevant to the current page.
 header_image: ../../../assets/images/9649b7c4-mrokzcly-toolbar.webp

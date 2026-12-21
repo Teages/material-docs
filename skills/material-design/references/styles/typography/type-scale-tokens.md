@@ -3,7 +3,7 @@ title: Typography
 slug: styles/typography/type-scale-tokens
 section: styles
 source: https://m3.material.io/styles/typography/type-scale-tokens
-updated: 2026-08-28T15:09:40.768Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Type scale & tokens
 description: Use typography to make content readable and beautiful
 header_image: ../../../assets/images/d80420f7-mroebtvb-typography.webp
@@ -41,7 +41,7 @@ Each of the 30 styles has a single [token](../../foundations/design-tokens/overv
 **Typography tokens** · 1 token set · 228 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
-- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Type scale** · `md.sys.typescale` · 228 tokens
@@ -292,7 +292,7 @@ The M3 type scale has 15 emphasized type styles. Use both baseline and emphasize
 **Typography tokens** · 1 token set · 225 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale-2.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
-- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Type scale - Emphasized** · `md.sys.typescale.emphasized` · 225 tokens
@@ -582,7 +582,7 @@ Roboto can be replaced with another font, like Roboto Flex
 **Typography tokens** · 1 token set · 28 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale-3.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static
-- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Fonts & weights** · `md.ref.typeface` · 28 tokens
@@ -655,7 +655,7 @@ To view the language height tokens:
 **Typography tokens** · 1 token set · 28 tokens · [live token table](https://m3.material.io/styles/typography/type-scale-tokens) · [full token data](../../../tokens/raws/typography-type-scale-4.json) · DSDB `TYPOGRAPHY.20543ce18892f7d9`
 
 - Default context: Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS weight setting: Default · Language height: Small
-- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · iOS dark theme elevation: None
+- Not configurable here (group default used): Theme: Light · Motion scheme: Standard · iOS dark theme elevation: None · Device: Mobile
 - Other contexts: Language height: Medium, Large, Extra large. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

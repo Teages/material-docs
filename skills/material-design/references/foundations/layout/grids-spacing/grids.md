@@ -3,7 +3,7 @@ title: Grids & spacing
 slug: foundations/layout/grids-spacing/grids
 section: foundations
 source: https://m3.material.io/foundations/layout/grids-spacing/grids
-updated: 2026-07-17T05:07:21.447Z
+updated: 2026-12-14T16:57:21.448Z
 tab: Grids
 description: Grids and spacing organize content and actions for any layout
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp
@@ -97,7 +97,7 @@ Bar and safety rulers align to the edges of a screen’s usable space, providing
 
 The title ruler creates consistency for the screen’s title, aligning the text, icons, and other components in an app bar.
 
-![1 mobile and 1 desktop UI showing title rulers.](../../../../assets/images/9a5d157a-mp574ab3-11-key02-to-publish.webp)
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxnidymt-Gm3%20-%20Layout%20-%20Grid%20%26%20Spacing%2011%20-%20IA%20-v01.mp4?alt=media" aria-label="1 mobile and 1 desktop UI showing title rulers."></video>
 
 The title ruler aligns with the title in an app bar
 
@@ -108,7 +108,7 @@ Use content rulers to align and anchor key content, such as headlines and [carou
 - First content ruler: Emphasizes major blocks like hero images, headlines, or primary components
 - Secondary rulers: Determine where supplementary text or actions begin
 
-![1 mobile and 1 desktop UI showing content rulers.](../../../../assets/images/84f7cef9-mp575wo3-12-key02-to-publish.webp)
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxnifjnf-Gm3%20-%20Layout%20-%20Grid%20%26%20Spacing%2012%20-%20IA%20-v02.mp4?alt=media" aria-label="1 mobile and 1 desktop UI showing content rulers."></video>
 
 Content rulers offer flexible alignment options to help create a consistent layout across a product
 

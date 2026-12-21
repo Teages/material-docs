@@ -3,7 +3,7 @@ title: Notifications
 slug: foundations/content-design/notifications
 section: foundations
 source: https://m3.material.io/foundations/content-design/notifications
-updated: 2026-07-17T05:27:27.225Z
+updated: 2026-07-17T05:27:18.520Z
 description: Notifications help people see information they need or want at the right time
 header_image: ../../../assets/images/fa64e927-mrodh0vv-content-design.webp
 ---

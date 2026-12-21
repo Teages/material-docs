@@ -3,7 +3,7 @@ title: App bars
 slug: components/app-bars/guidelines
 section: components
 source: https://m3.material.io/components/app-bars/guidelines
-updated: 2026-07-24T06:22:06.561Z
+updated: 2026-07-24T06:22:00.032Z
 tab: Guidelines
 description: Top app bars display navigation, actions, and text at the top of a screen. They contain a title and actions related to the current screen.
 header_image: ../../../assets/images/e7ae438b-mroev7y0-hero-1x1-light.webp

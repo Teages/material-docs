@@ -3,7 +3,7 @@ title: Tabs
 slug: components/tabs/overview
 section: components
 source: https://m3.material.io/components/tabs/overview
-updated: 2026-07-17T07:03:01.541Z
+updated: 2026-12-02T21:09:34.091Z
 tab: Overview
 description: Tabs organize content across different screens, data sets, and other interactions.
 header_image: ../../../assets/images/2b3549ca-mrol7c2h-tabs.webp
@@ -22,7 +22,7 @@ Tabs organize content across different screens, data sets, and other interaction
 - Tabs can horizontally scroll, so a UI can have as many tabs as needed
 - Place tabs next to each other as peers
 
-![A bar of primary tabs with destinations labeled Flights, Trips, and Explore. And a bar of secondary tabs with destinations labeled Overview and Specifications](../../../assets/images/f90817ab-m2kfqg9k-1.webp)
+![A bar of primary tabs with destinations labeled Flights, Trips, and Explore. And a bar of secondary tabs with destinations labeled Overview and Specifications.](../../../assets/images/c1cdb7e7-mlamg4dj-01.webp)
 
 1. Primary tabs
 2. Secondary tabs
@@ -42,6 +42,6 @@ Tabs organize content across different screens, data sets, and other interaction
 - Color: New color mappings and compatibility with [dynamic color](../../styles/color/dynamic/choosing-a-source.md "Dynamic color takes a single color from a user's wallpaper or in-app content and creates an accessible color scheme assigned to elements in the UI.")
 - Layout: Icons and labels are now vertically centered within the container
 
-![Bar of primary tabs with destinations labeled Flights, Trips, and Explore](../../../assets/images/61b678a8-m2k3okei-2.webp)
+![Bar of primary tabs with destinations labeled Flights, Trips, and Explore](../../../assets/images/9912f017-mpcofhv1-02.webp)
 
 Tab icons and labels are positioned in the vertical center of the container

@@ -3,7 +3,7 @@ title: Switch
 slug: components/switch/accessibility
 section: components
 source: https://m3.material.io/components/switch/accessibility
-updated: 2026-07-17T07:03:01.922Z
+updated: 2026-07-17T07:02:52.596Z
 tab: Accessibility
 description: Switches toggle the selection of an item on or off. Switches are the best way to let users adjust settings.
 header_image: ../../../assets/images/78ac94dc-mrol9oru-switch.webp

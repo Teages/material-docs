@@ -3,7 +3,7 @@ title: Breakpoints
 slug: foundations/layout/breakpoints/compact
 section: foundations
 source: https://m3.material.io/foundations/layout/breakpoints/compact
-updated: 2026-07-17T04:55:59.912Z
+updated: 2026-12-15T19:11:27.711Z
 tab: Compact
 description: Breakpoints ensure layouts work across a wide range of devices
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp

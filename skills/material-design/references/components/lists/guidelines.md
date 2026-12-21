@@ -3,7 +3,7 @@ title: Lists
 slug: components/lists/guidelines
 section: components
 source: https://m3.material.io/components/lists/guidelines
-updated: 2026-08-06T17:09:16.197Z
+updated: 2026-12-08T13:03:06.128Z
 tab: Guidelines
 description: Lists are continuous, vertical indexes of text or images.
 header_image: ../../../assets/images/5ecbc028-mrolj0m0-list.webp
@@ -109,12 +109,14 @@ Limit supporting text to one to three lines
 
 **Leading icon**<br>A leading icon should provide a quick visual cue that relates to the item's label text, helping people scan the list.
 
-**Trailing icon**<br>A trailing icon is often used to communicate status or indicate an action, like **Show more**.
+**Trailing icon**<br>A trailing icon shows an item's status, like locked or pinned. It isn't interactive.
 
-![Leading icons should relate to the label text A list of items with leading and trailing icons on a mobile device.](../../../assets/images/44b28ae5-miexc5t2-9.webp)
+To add a trailing action, use an [icon button](../icon-buttons/overview.md "Icon buttons help people take minor actions with one tap.") instead. Use [selection controls](#b40fa0fa-91da-4dd0-baa4-fe4010a7b53c) to let people select an item or turn a setting on or off.
 
-1. Leading icons should relate to the label text
-2. Trailing icons can communicate an action
+![A list of items with leading and trailing icons on a mobile device.](../../../assets/images/10f9ed9b-mwv61rbb-9.webp)
+
+1. A leading icon should relate to the label text
+2. A trailing icon shows status, like a locked or pinned state
 
 ### Leading media
 
@@ -144,11 +146,11 @@ Use square or rectangular images for other content, such as products or videos.
 
 Use an expressive, circular avatar to represent a person or entity
 
-#### Primary & secondary actions
+#### Primary & secondary action areas
 
-Use spacing to draw attention to the most important aspect of the list item, usually the primary action area or key content.
+Use size and color to draw attention to the most important aspect of the list item, usually the primary action area or key content.<br><br>[More on multi-action lists](#db85439b-0e67-43b0-a2dc-61395738af64)
 
-![A folder icon in the primary action area takes up the full height of the list item.](../../../assets/images/53d9ad7f-miexnuvs-13.webp)
+![A folder icon in the primary action area takes up the full height of the list item.](../../../assets/images/d7f23fe6-mwv7rea2-13.webp)
 
 The primary action takes up more space:
 
@@ -156,7 +158,7 @@ The primary action takes up more space:
 
 2\. Secondary action area
 
-![A list item has an avatar in the more distinguishing content position on the left, and “15 min” trailing text on the right.](../../../assets/images/deb7bc91-miexoaw7-14.webp)
+![A list item has an avatar in the more distinguishing content position on the left, and “15 mins” trailing text on the right.](../../../assets/images/dcb83c37-mwv7sa2t-14.webp)
 
 Align content by importance:
 
@@ -171,6 +173,8 @@ Trailing text can provide additional meta-information about a list item, such as
 ![The date “Nov 17” as trailing text in a concert ticket list item.](../../../assets/images/c5d73ff2-miextt91-15.webp)
 
 Use trailing text for supplemental details, like a price, count, or date
+
+<a id="b40fa0fa-91da-4dd0-baa4-fe4010a7b53c"></a>
 
 ### Selection controls
 
@@ -354,13 +358,13 @@ Multi-action lists can support multiple nested actions within a list item.
 
 The primary action should take up the majority of the space in the leading and content positions.
 
-Place supplementary actions, like a bookmark or menu, in the trailing position.  
+Place secondary actions, like a bookmark or menu, in the trailing position.<br><br>Limit trailing actions to two or three.
 
 [More on multi-action accessibility](accessibility.md#b69b89a9-7ca0-4249-b25b-2d0c85a41dc0)
 
-![A 3-item song list where each item has 2 trailing icons: a bookmark and overflow menu.](../../../assets/images/af018400-miem2107-32.webp)
+![A 3-item song list where each item has 2 trailing icon buttons: a bookmark and overflow menu.](../../../assets/images/af018400-miem2107-32.webp)
 
-Place supplementary actions in the trailing position of a list item
+Place secondary actions in the trailing position of a list item
 
 #### Non-interactive
 

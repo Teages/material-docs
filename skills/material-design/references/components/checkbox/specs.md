@@ -3,7 +3,7 @@ title: Checkbox
 slug: components/checkbox/specs
 section: components
 source: https://m3.material.io/components/checkbox/specs
-updated: 2026-08-12T09:53:04.800Z
+updated: 2026-08-12T09:52:55.631Z
 tab: Specs
 description: Checkboxes allow users to select one or more items from a set. Checkboxes can turn an option on or off.
 header_image: ../../../assets/images/004cd063-mrolb4sl-checkbox.webp
@@ -23,7 +23,7 @@ Browse the component elements, attributes, tokens, and their values.
 **Checkbox tokens** · 1 token set · 81 tokens · [live token table](https://m3.material.io/components/checkbox/specs) · [full token data](../../../tokens/raws/checkbox.json) · DSDB `TOKEN_TABLE.31f16b44fe03b0c0`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

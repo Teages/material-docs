@@ -3,7 +3,7 @@ title: Shape
 slug: styles/shape/corner-radius-scale
 section: styles
 source: https://m3.material.io/styles/shape/corner-radius-scale
-updated: 2026-07-17T05:28:54.725Z
+updated: 2026-07-17T05:28:47.757Z
 tab: Corner radius scale
 description: The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing
 header_image: ../../../assets/images/cda400b1-mroeagzl-shape.webp
@@ -31,7 +31,7 @@ Material has shape corner tokens to define all corners, and corner-value tokens 
 **Shape tokens** · 1 token set · 24 tokens · [live token table](https://m3.material.io/styles/shape/corner-radius-scale) · [full token data](../../../tokens/raws/shape-corner-radius-scale.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Shape** · `md.sys.shape` · 24 tokens

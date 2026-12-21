@@ -3,7 +3,7 @@ title: Button groups
 slug: components/button-groups/specs
 section: components
 source: https://m3.material.io/components/button-groups/specs
-updated: 2026-09-16T18:25:16.117Z
+updated: 2026-09-16T18:22:44.866Z
 tab: Specs
 description: Button groups organize buttons and add interactions between them
 header_image: ../../../assets/images/7472eaec-mrokt52j-button-groups.webp
@@ -55,7 +55,7 @@ Standard and connected button group tokens are organized by size. Select the var
 **Button groups tokens** · 10 token sets · 55 tokens · [live token table](https://m3.material.io/components/button-groups/specs) · [full token data](../../../tokens/raws/button-groups.json) · DSDB `TOKEN_TABLE.082d7fd6e058b011`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Button group standard - Size - Xsmall** · `md.comp.button-group.standard.xsmall` · 5 tokens

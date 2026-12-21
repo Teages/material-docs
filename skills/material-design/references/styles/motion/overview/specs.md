@@ -3,7 +3,7 @@ title: Motion physics system
 slug: styles/motion/overview/specs
 section: styles
 source: https://m3.material.io/styles/motion/overview/specs
-updated: 2026-07-17T05:25:55.367Z
+updated: 2026-07-17T05:24:35.674Z
 tab: Specs
 description: The motion physics system makes a UI expressive and easy to use
 header_image: ../../../../assets/images/61e083a5-mroe7x9e-motion.webp
@@ -33,7 +33,7 @@ The **spring composite&#xA0;**&#x74;okens are used in the motion physics system.
 **Motion tokens** · 1 token set · 45 tokens · [live token table](https://m3.material.io/styles/motion/overview/specs) · [full token data](../../../../tokens/raws/motion-overview.json) · DSDB `TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9`
 
 - Default context: Platform: Android · Motion scheme: Standard
-- Not configurable here (group default used): Theme: Light · Audience: 1P Baseline · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Audience: 1P Baseline · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Other contexts: Platform: Web, Compose · Motion scheme: Expressive. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -111,4 +111,4 @@ For all motion. Includes spring tokens (physics system), and legacy easing and d
 
 ## Easing and duration
 
-The original easing and duration tokens are still available to use as a fallback, and are currently used for animating transitions. [View easing and duration system](../easing-and-duration/applying-easing-and-duration.md)
+The original easing and duration tokens are still available to use as a fallback, and are currently used for animating transitions. [View easing and duration system](../easing-and-duration/applying-easing-duration.md)

@@ -3,7 +3,7 @@ title: Spacing
 slug: styles/spacing/overview
 section: styles
 source: https://m3.material.io/styles/spacing/overview
-updated: 2026-07-17T05:30:24.800Z
+updated: 2026-07-17T05:30:14.238Z
 tab: Overview
 description: Spacing is the distance around and between component and layout elements
 header_image: ../../../assets/images/8d52b9aa-mroeb49a-spacing.webp

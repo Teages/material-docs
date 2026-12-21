@@ -3,7 +3,7 @@ title: Material A-Z
 slug: foundations/glossary
 section: foundations
 source: https://m3.material.io/foundations/glossary
-updated: 2026-09-28T10:25:36.597Z
+updated: 2026-09-28T10:00:22.719Z
 description: Get to know the key terms and concepts behind Material, from A to Z
 header_image: ../../assets/images/8b39c4b9-mroe0hmh-material-a-z.webp
 ---

@@ -3,7 +3,7 @@ title: Split buttons
 slug: components/split-button/guidelines
 section: components
 source: https://m3.material.io/components/split-button/guidelines
-updated: 2026-09-08T09:29:46.314Z
+updated: 2026-09-08T09:29:35.572Z
 tab: Guidelines
 description: Split buttons combine a primary action with a secondary action in a single component.
 header_image: ../../../assets/images/46f7ba45-mrol53tq-split-buttons.webp

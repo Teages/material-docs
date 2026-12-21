@@ -3,7 +3,7 @@ title: Cards
 slug: components/cards/specs
 section: components
 source: https://m3.material.io/components/cards/specs
-updated: 2026-07-24T06:14:10.548Z
+updated: 2026-07-24T06:14:05.288Z
 tab: Specs
 description: Cards display content and actions about a single subject.
 header_image: ../../../assets/images/e6cac4be-mrol77ga-card.webp
@@ -23,7 +23,7 @@ Select a component variant below to see its elements, attributes, tokens, and th
 **Cards tokens** · 3 token sets · 81 tokens · [live token table](https://m3.material.io/components/cards/specs) · [full token data](../../../tokens/raws/cards.json) · DSDB `TOKEN_TABLE.100ebfb4332adab1`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

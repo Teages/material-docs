@@ -3,7 +3,7 @@ title: Progress indicators
 slug: components/progress-indicators/overview
 section: components
 source: https://m3.material.io/components/progress-indicators/overview
-updated: 2026-07-29T13:37:52.778Z
+updated: 2026-07-29T13:37:47.883Z
 tab: Overview
 description: Progress indicators inform users about the status of ongoing processes, such as loading an app. It show the status of a process in real time.
 header_image: ../../../assets/images/b98c24cf-mrolmmmc-progress-indicator.webp

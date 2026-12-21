@@ -3,7 +3,7 @@ title: XR components
 slug: foundations/xr/components/nav-bar
 section: foundations
 source: https://m3.material.io/foundations/xr/components/nav-bar
-updated: 2026-07-17T07:32:25.430Z
+updated: 2026-07-17T07:32:19.166Z
 tab: Nav bar
 description: Learn how Material 3 Expressive components adapt to extended reality devices
 header_image: ../../../../assets/images/d24f9b3f-mrombasj-hero-image.webp

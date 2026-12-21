@@ -3,7 +3,7 @@ title: Search
 slug: components/search/overview
 section: components
 source: https://m3.material.io/components/search/overview
-updated: 2026-07-27T04:04:05.736Z
+updated: 2026-12-14T10:24:23.906Z
 tab: Overview
 description: Search lets people enter a keyword or phrase to get relevant information. Search bars can display suggested keywords or phrases as the user types.
 header_image: ../../../assets/images/6aa7eaea-mrolplrw-search-bar.webp

@@ -2,8 +2,8 @@
 
 An unofficial offline mirror of [m3.material.io](https://m3.material.io), built from the site's Carbon content API.
 
-- Content version: `2026-10-13_06-10-19`
-- Pages: 86 (257 tab pages)
+- Content version: `2026-12-17_12-20-16`
+- Pages: 88 (265 tab pages)
 
 > [!NOTE]
 > Material 3 content, guidelines, imagery, and resources are available from Google under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html) or [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. See [ATTRIBUTION.md](./ATTRIBUTION.md).
@@ -36,6 +36,8 @@ An unofficial offline mirror of [m3.material.io](https://m3.material.io), built 
 - [Customizing Material](./foundations/customization.md) — Customization creates unique branded products with familiar patterns and accessible interactions
 - [Design tokens](./foundations/design-tokens/overview.md) — Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code.
   - [Overview](./foundations/design-tokens/overview.md) · [How to use tokens](./foundations/design-tokens/how-to-use-tokens.md)
+- [Design for desktop](./foundations/desktop/overview.md) — Create desktop experiences with adaptive layouts and multiple inputs
+  - [Overview](./foundations/desktop/overview.md) · [Layout](./foundations/desktop/layout.md) · [Components](./foundations/desktop/components.md) · [Interaction](./foundations/desktop/interaction.md)
 - [Design for watches](./foundations/watches/overview.md) — Watches have special design considerations and interaction patterns
   - [Overview](./foundations/watches/overview.md) · [Foundations](./foundations/watches/foundations.md) · [Styles](./foundations/watches/styles.md) · [Layout](./foundations/watches/layout.md)
 - [Design for immersive XR](./foundations/xr/design/overview.md) — Resources and guidance for immersive extended reality (XR) devices
@@ -87,8 +89,8 @@ An unofficial offline mirror of [m3.material.io](https://m3.material.io), built 
   - [Overview](./styles/elevation/overview.md) · [Applying elevation](./styles/elevation/applying-elevation.md) · [Tokens](./styles/elevation/tokens.md)
 - [Motion physics system](./styles/motion/overview/how-it-works.md) — The motion physics system makes a UI expressive and easy to use
   - [How it works](./styles/motion/overview/how-it-works.md) · [Specs](./styles/motion/overview/specs.md)
-- [Easing and duration](./styles/motion/easing-and-duration/applying-easing-and-duration.md) — Easing and duration create responsive and expressive motion
-  - [Applying easing and duration](./styles/motion/easing-and-duration/applying-easing-and-duration.md) · [Tokens & specs](./styles/motion/easing-and-duration/tokens-specs.md)
+- [Easing and duration](./styles/motion/easing-and-duration/applying-easing-duration.md) — Easing and duration create responsive and expressive motion
+  - [Applying easing & duration](./styles/motion/easing-and-duration/applying-easing-duration.md) · [Tokens & specs](./styles/motion/easing-and-duration/tokens-specs.md)
 - [Transitions](./styles/motion/transitions/transition-patterns.md) — Transitions help guide people as they navigate an app
   - [Transition patterns](./styles/motion/transitions/transition-patterns.md) · [Applying transitions](./styles/motion/transitions/applying-transitions.md)
 
@@ -140,6 +142,8 @@ An unofficial offline mirror of [m3.material.io](https://m3.material.io), built 
   - [Overview](./components/progress-indicators/overview.md) · [Specs](./components/progress-indicators/specs.md) · [Guidelines](./components/progress-indicators/guidelines.md) · [Accessibility](./components/progress-indicators/accessibility.md)
 - [Radio button](./components/radio-button/overview.md) — Radio buttons allow users to select one option from a set.
   - [Overview](./components/radio-button/overview.md) · [Specs](./components/radio-button/specs.md) · [Guidelines](./components/radio-button/guidelines.md) · [Accessibility](./components/radio-button/accessibility.md)
+- [Scroll fields](./components/scroll-fields/overview.md) — Scroll fields select different units of measurement
+  - [Overview](./components/scroll-fields/overview.md) · [Specs](./components/scroll-fields/specs.md) · [Guidelines](./components/scroll-fields/guidelines.md) · [Accessibility](./components/scroll-fields/accessibility.md)
 - [Search](./components/search/overview.md) — Search lets people enter a keyword or phrase to get relevant information. Search bars can display suggested keywords or phrases as the user types.
   - [Overview](./components/search/overview.md) · [Specs](./components/search/specs.md) · [Guidelines](./components/search/guidelines.md) · [Accessibility](./components/search/accessibility.md)
 - [Side sheets](./components/side-sheets/overview.md) — Side sheets are surfaces containing supplementary content or actions to support tasks as part of a flow.

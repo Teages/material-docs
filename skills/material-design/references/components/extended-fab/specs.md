@@ -3,7 +3,7 @@ title: Extended FABs
 slug: components/extended-fab/specs
 section: components
 source: https://m3.material.io/components/extended-fab/specs
-updated: 2026-07-27T13:55:35.429Z
+updated: 2026-07-27T13:55:30.401Z
 tab: Specs
 description: Extended floating action buttons (extended FABs) help people take primary actions, just like FABs. They’re wider than FABs and include a text label, providing more detail and a larger target surface.
 header_image: ../../../assets/images/887b4662-mrokxauh-exfab.webp
@@ -46,7 +46,7 @@ Use the table's menu to select a token set. Extended FAB tokens are organized by
 **Extended FAB tokens** · 9 token sets · 219 tokens · [live token table](https://m3.material.io/components/extended-fab/specs) · [full token data](../../../tokens/raws/extended-fab.json) · DSDB `TOKEN_TABLE.36500f77b86d20a5`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -419,7 +419,7 @@ Use the table's menu to select a token set. The baseline extended FAB token sets
 **Extended FAB tokens** · 12 token sets · 298 tokens · [live token table](https://m3.material.io/components/extended-fab/specs) · [full token data](../../../tokens/raws/extended-fab-2.json) · DSDB `TOKEN_TABLE.36500f77b86d20a5`
 
 - Default context: none
-- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small
+- Not configurable here (group default used): Theme: Light · Platform: Android · Audience: 1P Baseline · Motion scheme: Standard · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default · Language height: Small · Device: Mobile
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
 **Extended FAB - Color - Tonal primary** · `md.comp.extended-fab.primary-container` · 20 tokens

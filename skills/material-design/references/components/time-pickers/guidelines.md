@@ -3,10 +3,10 @@ title: Time pickers
 slug: components/time-pickers/guidelines
 section: components
 source: https://m3.material.io/components/time-pickers/guidelines
-updated: 2026-07-17T07:13:07.343Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Guidelines
 description: "Time pickers help users select and set a specific time. There are two types of time pickers: dial and input."
-header_image: ../../../assets/images/f1088cc3-mrolf3da-time-picker.webp
+header_image: ../../../assets/images/6a357959-mwbqx8uz-time-pickers.webp
 ---
 
 # Time pickers
@@ -15,200 +15,237 @@ Time pickers help users select and set a specific time. There are two types of t
 
 [Overview](overview.md) · [Specs](specs.md) · **Guidelines** · [Accessibility](accessibility.md)
 
-![Time picker. It has a dial and keyboard input for hours and minutes, and a setting for AM or PM.](../../../assets/images/c5280335-md2pwu0i-01.webp)
+![Full-scale presentation of three time picker variants: scroll, input, and dial.](../../../assets/images/aff60db5-murj5247-01.webp)
 
-Dial selector time picker for a 12-hour clock
+Use the time picker that best complements the available space and existing interaction patterns:
+
+1. Scroll time picker
+2. Input time picker
+3. Dial input picker
 
 ## Usage
 
-Time pickers allow people to enter a specific time value. They’re displayed in [dialogs](../dialogs/overview.md "Dialogs provide important prompts in a user flow.") and can be used to select hours, minutes, or periods of time.
+Time pickers are used to enter a specific time value, usually hours and minutes. They can be placed inline with other content, on surfaces like [bottom sheets](../bottom-sheets/overview.md "Bottom sheets show secondary content anchored to the bottom of the screen."), [side sheets](../side-sheets/overview.md "Side sheets show secondary content anchored to the side of the screen."), [menus](../menus/overview.md "Menus display a list of choices on a temporary surface."), or in modal [dialogs](../dialogs/overview.md "Dialogs provide important prompts in a user flow."). Whenever possible, place time pickers inline so surrounding content remains visible.
 
-They can be used for a wide range of scenarios. Common use cases include:
+Time pickers can be used for a wide range of use cases, like:
 
 - Setting an alarm
 - Scheduling a meeting
+- Choosing a time range
 
-Time pickers are not ideal for nuanced or granular time [selection](../../foundations/interaction/selection.md "Selection lets users choose specific items to act on."), such as milliseconds for a stopwatch application.
+There are three time pickers: **scroll**, **input**, and **dial**.
 
-::: tip Do
-![Time picker with dial input selecting hour 7.](../../../assets/images/f748f010-md2q22nz-02.webp)
+![Scroll time picker setting an alert with an option for recurring alert and additional fields for day of week and AM or PM.](../../../assets/images/00bbc7f3-mukwm4vp-02.webp)
 
-Hour selection in a mobile calendar picker
-:::
+A scroll time picker can be used inline to set an alert
 
-### Time input picker
+### Scroll time picker
 
-Time input pickers allow people to specify a time using keyboard numbers. This input option should be accessible from any other mobile time picker interface by tapping the keyboard icon.
+The scroll time picker is a compact way to select time. It’s best placed inline with other content, but can also be used on surfaces like a sheet, menu, or modal dialog.
 
-![Input time picker with keyboard active for the hour.](../../../assets/images/a31c0306-md2q5unb-03.webp)
+Use **scroll** time pickers instead of **dial** pickers when you want people to see surrounding content.
 
-Hour input with keyboard entry
+**Scroll** time pickers can toggle to **input** time pickers.
+
+![Scroll time picker for a 12-hour clock, with AM/PM selector visible.](../../../assets/images/55ac01c5-mukwr3dh-03-vqa.webp)
+
+A scroll time picker for a 12-hour clock, with AM/PM selector visible
+
+### Input time picker
+
+The input time picker uses keyboard entry to input time. Similar to scroll time picker, it can be used inline or modal, on any kind of surface.
+
+Both the **dial** and **scroll** time pickers are built to toggle to **input** time pickers to ensure accessible time entry.
+
+![Input time picker for a 12-hour clock with the hour field active and highlighted and AM/PM selector visible.](../../../assets/images/c59dfbe1-mukwux7f-04.webp)
+
+Input selector for a 12-hour clock, with AM/PM selector
+
+### Dial time picker
+
+Dial time pickers are the most engaging way to select time, but they take up the most space, and are only available in modal dialogs, not inline.
+
+Avoid using dial time pickers for granular time selection, such as milliseconds for a stopwatch application.
+
+**Dial** time pickers can toggle to **input** time pickers.
+
+![Dial time picker for a 12-hour clock with hour 7 selected.](../../../assets/images/3eea8497-mukx1dy5-05.webp)
+
+When using a 12-hour clock for dial select, numbers only appear in the outer ring
+
+### Toggling to input selector
+
+The input selector can be toggled from either the dial or scroll selector using the keyboard icon button.
+
+Toggle back to dial picker with a clock icon. Toggle back to scroll picker with a swipe icon.
+
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmukx8qrj-Gm3%20-%20Time%20Pickers%20-%20Guidelines%2006%20-IA%20-v01.mp4?alt=media" aria-label="Dial time picker with keyboard icon button for toggling to input."></video>
+
+Selecting the keyboard icon switches to direct input. Selecting the dial icon switches back to dial input.
 
 ### 24-hour time selection
 
-The dial view can be changed to reflect time [selection](../../foundations/interaction/selection.md "Selection lets users choose specific items to act on.") across 24 hours. This option is set outside of the time picker component, typically through system settings.
+The time picker should auto-adjust to 24-hour time settings, removing the AM and PM buttons, and adding the inner dial. For dial picker, time moves from 0-11 on the outer dial, switches to 12-23 on the inner dial, and returns to 00 on the outer dial for the 24th hour.
 
-![Time picker with dial input selecting hour 20. Hours 0–11 use an outer dial, hours 12–23 use an inner dial.](../../../assets/images/5262849c-md2q7fdq-04.webp)
+![Time picker with scroll input, with the hour field set to 18 and the minute field set to 30.](../../../assets/images/db49acc5-mukxgdhf-07.webp)
 
-24-hour dial view
+24-hour scroll and input time pickers have no AM and PM buttons
 
-## Anatomy
+![Time picker with dial input selecting hour 20. Hours 0–11 use an outer dial, while hours 13–24 use an inner dial.](../../../assets/images/75f80531-mukxhknr-08.webp)
 
-![17 elements of a dial time picker.](../../../assets/images/1f00a86b-md2u47yh-05.webp)
+24-hour dial time picker has no AM and PM buttons, and has an inner dial
 
-1. Label (headline)
-2. Time selector separator
-3. Input field
-4. Input text 
-5. Period selector (selected)
-6. Period selector text (selected)
-7. Container
-8. Period selector outline
-9. Period selector text
-10. Dial selector track
-11. Dial label (selected)
-12. Text buttons
-13. Icon button
-14. Dial label (unselected)
-15. Clock dial
-16. Input text (selected)
-17. Input field (selected)
+### Alternate time selection components
 
-<br>
+Only use time pickers when any time can be chosen, down to the minute. If people only need to choose from preset times or intervals, consider using a simpler, smaller component like a [button group](../button-groups/overview.md "Button groups organize buttons and add interactions between them."), [menu](../menus/overview.md "Menus display a list of choices on a temporary surface."), or combo box.
 
-![13 elements of an input time picker.](../../../assets/images/23753cba-md2u4xoe-06.webp)
+::: tip Do
+![Button groups listing multiple reservation times, with some missing.](../../../assets/images/72b48690-mukxojjq-09-do.webp)
 
-1. Label (headline)
-2. Time selector separator
-3. Input field
-4. Input text 
-5. Period selector (selected)
-6. Period selector text (selected)
-7. Container
-8. Period selector outline
-9. Period selector text (unselected)
-10. Text buttons
-11. Icon button
-12. Input text (selected)
-13. Input field (selected)
+Use button groups when certain time options are unavailable
+:::
 
-### Container
+::: tip Do
+![A calendar app showing multiple times for a meeting, in 15-minute increments.](../../../assets/images/5121c77d-mukxqalv-10-do.webp)
 
-Like [dialogs](../dialogs/overview.md "Dialogs provide important prompts in a user flow."), the container should appear above other screen elements. To focus attention, surfaces behind the container have a temporary scrim overlay to make them less prominent.
+Use menus or combo boxes when time options are limited and part of a range
+:::
 
-![Time picker container, all elements inside.](../../../assets/images/e6913851-md2u8t61-07.webp)
+## Customization
 
-The container includes all time picker elements
+### Text & containers
 
-### Input selector
+Typography can be customized for more expressive time selection experiences, such as stretching, narrowing, and rounding the text.
 
-The input selector is a unique kind of [text field](../text-fields/overview.md "Text fields let users enter text into a UI.") input. It differs from typical text field inputs in that it has:
+When using narrower and larger typography, use taller scroll field heights so the surrounding options are at least half-visible.
 
-- An added highlight to call attention to the selected field
-- A larger shape, size, and font
-- A label below the field
+![Scroll time picker with large, bold, and narrow numerals.](../../../assets/images/f671be30-mukxv7vt-11.webp)
 
-Hours and minutes should have separate inputs. For people using a 12-hour clock, an AM/PM selector appears to the right of minutes. For people using a 24-hour clock, the AM/PM selector shouldn’t appear.
+Adjust scroll field container height when increasing size of typography
 
-![Input time picker with the hour field active, and so highlighted.](../../../assets/images/9a6b623c-md2ugmkj-08.webp)
+### Color
 
-Input selector for a 12-hour clock
+When customizing color, make sure both active and inactive values maintain the required [contrast ratio](../../foundations/designing/color-contrast.md#ccf80af1-c775-4fac-8d26-0e10766c074d "Contrast ratios represent how different one color is from another color, commonly written as 1:1 or 21:1. The greater the difference is between the two numbers in the ratio, the greater the difference in relative luminance between the colors.") with the scroll field background.
 
-### Dial selector
+![Scroll time picker with custom colors applied.](../../../assets/images/d2d6bf61-mukxzmuq-12.webp)
 
-Dial selectors always mimic a round watch face. Hours and minutes can be selected by tapping a number or dragging the dial selector track.
+When customizing color, maintain proper contrast between the numerals and scroll field
 
-When representing a 12-hour dial, all numbers appear in the outer ring. When representing a 24-hour dial, even numbers appear in an inner ring, and odd numbers appear in an outer ring.
+### Container (modal)
 
-![Dial time picker with hour 7 selected.](../../../assets/images/0e7e67b0-md2uji74-09.webp)
+When in a modal [dialog](../dialogs/overview.md "Dialogs provide important prompts in a user flow."), the time picker container should always be visible, appearing above other screen elements in front of a scrim.
 
-Dial selector for a 12-hour clock
+The container usually isn’t needed when inline with other content.
 
-### Text & icon buttons
+![2 input time pickers, with and without containers.](../../../assets/images/bdaf0f53-muky2avc-13.webp)
 
-[Icon buttons](../icon-buttons/overview.md "Icon buttons help people take minor actions with one tap.") are used to switch between the input selector, represented by a keyboard, and the dial selector, represented by a clock.
+1. Input time picker modal (with a container)
+2. Input time picker inline (without a container)
 
-[Text buttons](../buttons/overview.md "Buttons let people take action and make choices with one tap.") are used to exit the [dialog](../dialogs/overview.md "Dialogs provide important prompts in a user flow.") (**Cancel**) and save the selector input (**OK**).
+### Input toggle button
 
-![Time picker buttons.](../../../assets/images/b27054f8-md2uqf01-10.webp)
+An [icon button](../icon-buttons/overview.md "Icon buttons help people take minor actions with one tap.") must be present to toggle from a dial or scroll time picker to an input time picker.
 
-The keyboard icon allows people to switch between the dial selector (pictured) and the input selector
+If not using the built-in toggle, make sure a toggle is placed nearby.
 
-### Landscape orientation
+::: danger Don't
+![Cropped portion of dial selector without keyboard icon, removing path to input selector.](../../../assets/images/29cc8e8a-muky4v6z-14-dont.webp)
 
-The clock dial interface adapts to a device’s orientation. In landscape mode, the stacked input and selection options are positioned side-by-side.
-
-![Time picker in landscape orientation on mobile.](../../../assets/images/31816ad8-md2wil5z-11.webp)
-
-On mobile, the time picker can adapt to landscape orientation
+Don’t remove the built-in toggle button from dial or scroll time pickers without providing another way to toggle
+:::
 
 ## Placement
 
-Time pickers shouldn’t be obscured by other elements.  
+### Inline
 
-Time pickers should change orientation or variant to ensure they aren't cropped by the edge of the screen.<br><br>Time pickers are modal windows above a scrim. This puts the time pickers at the forefront of a person's view, calling attention to make a [selection](../../foundations/interaction/selection.md "Selection lets users choose specific items to act on.") of time.
+Whenever possible, place time pickers inline with content, rather than as a modal dialog. This makes it much easier for people to reference other content on the page when making their decision.
 
-![Input time picker in landscape orientation on mobile. It's fully visible despite the limited device height.](../../../assets/images/bcfb7fd4-lw7tgqq3-12.webp)
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmukygx94-Gm3%20-%20Time%20Pickers%20-%20Guidelines%2016%20-IA%20-v02.mp4?alt=media" aria-label="A UI displaying a scroll time picker for the specific time of an event, surrounded by fields for date and setting time zone."></video>
 
-The time picker should change to fit the size of the screen so the time picker is always fully visible
+Inline time pickers can be shown and hidden to preserve space when not in use
+
+### Menus
+
+On touch devices, when time pickers can't be placed inline, consider using a scroll time picker in a menu.
+
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmukyl4kd-GM3%20-%20Time%20Pickers%20-%20Guidelines%2017%20-%20IA%20-%20v01.mp4?alt=media" aria-label="Scroll time picker displayed in a menu."></video>
+
+If inline layout is not possible, use a menu to fully display the time picker
+
+### Modals
+
+Time pickers can be in modal dialogs above a scrim. However, modals should be used rarely, when the UI is too cluttered for more components.
+
+Dial time pickers are only available in modals.
+
+![A modal showing input time picker above a UI filled with fields for event details.](../../../assets/images/c95b44c4-mukyo1bf-17.webp)
+
+Modals block all other actions when active, though can save space in a busy UI
 
 ## Adaptive design
 
-Time pickers can swap between orientation or variant depending on device orientation and viewport constraints. 
+Scroll and input time pickers can resize to fit the container they’re placed in. Each field should resize evenly.
 
-For example, the time picker can change to landscape orientation on larger breakpoints or when viewport height is limited, to avoid scrolling the dial presentation. 
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmukyuab1-GM3%20-%20Time%20Picker%20-%20Guidelines%2018%20-%20IA%20-%20v02.mp4?alt=media" aria-label="A calendar app using inline scroll time picker that expands when moving from compact to larger breakpoints."></video>
 
-Time pickers can fallback to the input time picker when there isn’t enough vertical real estate to present the landscape orientation without scrolling.
+Scroll fields should expand in larger panes to allow for larger tap targets
 
-![Dial time picker in portrait orientation on mobile.](../../../assets/images/1d71ba52-md2uzinf-13.webp)
+Dial time pickers should swap orientation or variant depending on the [breakpoint](../../foundations/layout/breakpoints/overview.md "Breakpoints are opinionated window sizes where a layout changes to match available space, device conventions, and ergonomics (previously window size classes).") and available vertical space. Avoid adding scrolling to dial time pickers.
 
-High-density time picker displayed on mobile
+For example:
 
-### Density
-
-Don’t apply density to the time picker dial when the viewport is constrained. Instead, use an input picker.
+- At larger breakpoints with more space, swap from the vertical to horizontal dial time picker
+- When vertical space is reduced, like rotating a phone, swap to the landscape dial picker to avoid scrolling or cutting off the dial
+- When vertical space is very limited, or the interface is zoomed in, swap from dial to a scroll or input time picker
 
 ::: danger Don't
-![Dial time picker in portrait orientation, too tall to fully fit on a mobile device in landscape mode.](../../../assets/images/9ac313c6-md2v1wt2-14_dont.webp)
+![A dial time picker in vertical configuration, which is too tall for mobile in landscape mode.](../../../assets/images/e4a620c1-mukyxufn-19_dont.webp)
 
-Don’t apply density to the time picker dial when the viewport is constrained. Instead, use an input picker.
+Don’t cut off the dial time picker. Instead, swap to horizontal orientation, or to another time picker.
 :::
 
 ## Behavior
 
-There are two primary methods for selecting time with the mobile time picker. People can:
+### Scroll time pickers
 
-- Type in a specific value in the hour and minute fields
-- Select the hour or minute field from the text input and adjust the clock dial to simultaneously change the corresponding time field above
+Swipe the scroll fields to select a time value. Values snap into place when released.
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flw8wa0wg-GM3-Components-TimePickers-Guidelines-1-v01.mp4?alt=media" aria-label="Dial time picker possible interactions. Dial selector adjusts to match manual input."></video>
+Tap the inactive value above or below to navigate to it.
 
-The dial time picker supports both manual and dial input
+The keyboard icon swaps the component to an input time picker.
 
-### Appearing & disappearing
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmul1fz56-GM3%20-%20Time%20Picker%20-%20Guidelines%2019%20-%20IA%20-%20v01.mp4?alt=media" aria-label="Scroll time picker with options to swipe and tap, or select the keyboard icon for direct input."></video>
 
-Like other kinds of [dialogs](../dialogs/overview.md "Dialogs provide important prompts in a user flow."), time pickers use an enter and exit transition pattern to appear on the screen.
+The scroll time picker supports both scrolling and direct input
 
-To exit a time picker, the input can either be confirmed (**OK**) or dismissed (**Cancel**). Interacting outside of the dialog will also dismiss the time picker. Unless one of these actions is taken, a time picker will continue to retain focus.
+### Dial time pickers
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flw8waqdc-GM3-Components-TimePickers-Guidelines-2-v01.mp4?alt=media" aria-label="Time picker enter and exit transitions."></video>
+When the dial time picker is opened, the hour field is selected by default. Once hour is selected by dial, the minutes field will activate to then select minutes by dial.
 
-**OK** confirms the entry and closes the dialog
+Selecting either field will reactivate the corresponding dial to select another option.
 
-### Toggle between dial & input
+The keyboard icon swaps the component to an input time picker.
 
-Tapping the keyboard icon on a mobile time picker switches the view to the input picker.
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmul1ikkm-GMe-%20Time%20Pickers%20-%20Guidelines%2021%20-%20IA%20-v02.mp4?alt=media" aria-label="Dial time picker with hour field selected, and keyboard icon to access direct input."></video>
 
-<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Flw8wbaye-GM3-Components-TimePickers-Guidelines-3-v01.mp4?alt=media" aria-label="Time picker transitioning between dial and input selectors."></video>
+The dial time picker supports both direct and dial input
 
-The keyboard icon in the lower left toggles between the input picker and the dial picker
+### Input time picker
 
-### Scrolling
+Select a text field to activate the keyboard entry and input a time value.
 
-Time pickers should avoid scrolling, and swap component orientation or variant based on device orientation or viewport size. 
+Errors should appear below the time picker, and highlight the invalid field with an error color scheme.
 
-Time pickers don’t scroll with elements outside of the modal window, such as the background.
+![Input time picker with swiping icon to access scroll selector.](../../../assets/images/a5afd8e0-mul1msdq-22-vqa.webp)
 
-![Input time picker in landscape orientation to fit a mobile device in landscape mode.](../../../assets/images/2c6d30a5-md2v8xeq-18.webp)
+The swipe icon allows the input selector to switch to scroll selector
 
-Time pickers shouldn’t scroll
+### Modals & motion
+
+When appearing in a modal, time pickers use [appearing and disappearing transitions](../dialogs/guidelines.md#71058dbd-d228-4cd5-95e6-eb39761f4c29) similar to dialogs.
+
+The **OK** button confirms the selection and closes the modal. The **Cancel** button, and interacting on the scrim, dismisses the changes and closes the modal.
+
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmul1scnh-GM3-%20Time%20Pickers%20-%20Guidelines%2023%20-%20IA-%20v02.mp4?alt=media" aria-label="Time picker enter and exit transitions based on dialogs."></video>
+
+**OK** or **Cancel** closes the modal

@@ -3,7 +3,7 @@ title: Customizing Material
 slug: foundations/customization
 section: foundations
 source: https://m3.material.io/foundations/customization
-updated: 2026-07-17T04:59:31.042Z
+updated: 2026-07-17T04:59:25.540Z
 description: Customization creates unique branded products with familiar patterns and accessible interactions
 header_image: ../../assets/images/ee22fcad-mrodkoqp-customizing-material.webp
 ---

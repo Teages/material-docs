@@ -3,7 +3,7 @@ title: Date pickers
 slug: components/date-pickers/specs
 section: components
 source: https://m3.material.io/components/date-pickers/specs
-updated: 2026-07-27T14:12:27.562Z
+updated: 2026-10-22T09:39:07.139Z
 tab: Specs
 description: Date pickers let people select a date, or a range of dates. Date pickers can display past, present, or future dates.
 header_image: ../../../assets/images/f7780654-mrolej37-date-picker.webp
@@ -23,7 +23,7 @@ Select a component variant below to see its elements, attributes, [tokens](../..
 **Date pickers tokens** · 3 token sets · 229 tokens · [live token table](https://m3.material.io/components/date-pickers/specs) · [full token data](../../../tokens/raws/date-pickers.json) · DSDB `TOKEN_TABLE.01c5310367774eb8`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

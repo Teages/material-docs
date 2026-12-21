@@ -3,7 +3,7 @@ title: Sliders
 slug: components/sliders/guidelines
 section: components
 source: https://m3.material.io/components/sliders/guidelines
-updated: 2026-07-17T07:13:18.037Z
+updated: 2026-07-17T07:12:59.594Z
 tab: Guidelines
 description: "Sliders let users make selections from a range of values. There are four configurations: continuous, discrete, centered, range selection."
 header_image: ../../../assets/images/df25d8e8-mroleghn-slider.webp

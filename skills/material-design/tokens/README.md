@@ -12,7 +12,7 @@ Tables whose sets are all deprecated or baseline are omitted from `data/` (they 
 
 The Markdown tables in `../references/` show the default context plus values that change when a single context differs. Use these files for the full matrix.
 
-Tables: 54 · Tokens: 5005
+Tables: 58 · Tokens: 5581
 
 | Table | Tokens | Contexts | Page | Source |
 | --- | ---: | ---: | --- | --- |
@@ -24,7 +24,8 @@ Tables: 54 · Tokens: 5005
 | [Cards](data/cards.json) | 78 | 6 | [page](../references/components/cards/specs.md) | [source](https://m3.material.io/components/cards/specs) |
 | [Carousel](data/carousel.json) | 26 | 6 | [page](../references/components/carousel/specs.md) | [source](https://m3.material.io/components/carousel/specs) |
 | [Checkbox](data/checkbox.json) | 65 | 6 | [page](../references/components/checkbox/specs.md) | [source](https://m3.material.io/components/checkbox/specs) |
-| [Chips](data/chips.json) | 270 | 6 | [page](../references/components/chips/specs.md) | [source](https://m3.material.io/components/chips/specs) |
+| [Chips](data/chips.json) | 58 | 288 | [page](../references/components/chips/specs.md) | [source](https://m3.material.io/components/chips/specs) |
+| [Chips](data/chips-2.json) | 270 | 6 | [page](../references/components/chips/specs.md) | [source](https://m3.material.io/components/chips/specs) |
 | [Color](data/color-static-baseline.json) | 287 | 6 | [page](../references/styles/color/static/baseline.md) | [source](https://m3.material.io/styles/color/static/baseline) |
 | [Date pickers](data/date-pickers.json) | 223 | 6 | [page](../references/components/date-pickers/specs.md) | [source](https://m3.material.io/components/date-pickers/specs) |
 | [Dialogs](data/dialogs.json) | 68 | 6 | [page](../references/components/dialogs/specs.md) | [source](https://m3.material.io/components/dialogs/specs) |
@@ -49,6 +50,7 @@ Tables: 54 · Tokens: 5005
 | [Navigation rail](data/navigation-rail-2.json) | 51 | 1 | [page](../references/components/navigation-rail/specs.md) | [source](https://m3.material.io/components/navigation-rail/specs) |
 | [Progress indicators](data/progress-indicators.json) | 23 | 6 | [page](../references/components/progress-indicators/specs.md) | [source](https://m3.material.io/components/progress-indicators/specs) |
 | [Radio button](data/radio-button.json) | 26 | 6 | [page](../references/components/radio-button/specs.md) | [source](https://m3.material.io/components/radio-button/specs) |
+| [Scroll fields](data/scroll-fields.json) | 28 | 72 | [page](../references/components/scroll-fields/specs.md) | [source](https://m3.material.io/components/scroll-fields/specs) |
 | [Search](data/app-bars-2.json) | 83 | 6 | [page](../references/components/app-bars/specs.md) | [source](https://m3.material.io/components/app-bars/specs) |
 | [Search](data/search.json) | 83 | 18 | [page](../references/components/search/specs.md) | [source](https://m3.material.io/components/search/specs) |
 | [Segmented buttons](data/segmented-buttons.json) | 46 | 6 | [page](../references/components/segmented-buttons/specs.md) | [source](https://m3.material.io/components/segmented-buttons/specs) |
@@ -61,11 +63,13 @@ Tables: 54 · Tokens: 5005
 | [State opacities](data/interaction-states-state-layers.json) | 5 | 1 | [page](../references/foundations/interaction/states/state-layers.md) | [source](https://m3.material.io/foundations/interaction/states/state-layers) |
 | [Switch](data/switch.json) | 72 | 6 | [page](../references/components/switch/specs.md) | [source](https://m3.material.io/components/switch/specs) |
 | [Tabs](data/tabs.json) | 79 | 6 | [page](../references/components/tabs/specs.md) | [source](https://m3.material.io/components/tabs/specs) |
-| [Text fields](data/text-fields.json) | 168 | 6 | [page](../references/components/text-fields/specs.md) | [source](https://m3.material.io/components/text-fields/specs) |
-| [Time pickers](data/time-pickers.json) | 170 | 6 | [page](../references/components/time-pickers/specs.md) | [source](https://m3.material.io/components/time-pickers/specs) |
+| [Text fields](data/text-fields.json) | 50 | 4608 | [page](../references/components/text-fields/specs.md) | [source](https://m3.material.io/components/text-fields/specs) |
+| [Text fields](data/text-fields-2.json) | 550 | 6 | [page](../references/components/text-fields/specs.md) | [source](https://m3.material.io/components/text-fields/specs) |
+| [Time pickers](data/time-pickers.json) | 56 | 72 | [page](../references/components/time-pickers/specs.md) | [source](https://m3.material.io/components/time-pickers/specs) |
+| [Time pickers](data/time-pickers-2.json) | 170 | 24 | [page](../references/components/time-pickers/specs.md) | [source](https://m3.material.io/components/time-pickers/specs) |
 | [Toolbars](data/toolbars.json) | 96 | 6 | [page](../references/components/toolbars/specs.md) | [source](https://m3.material.io/components/toolbars/specs) |
 | [Toolbars](data/toolbars-2.json) | 96 | 1 | [page](../references/components/toolbars/specs.md) | [source](https://m3.material.io/components/toolbars/specs) |
-| [Tooltips](data/tooltips.json) | 43 | 6 | [page](../references/components/tooltips/specs.md) | [source](https://m3.material.io/components/tooltips/specs) |
+| [Tooltips](data/tooltips.json) | 45 | 6 | [page](../references/components/tooltips/specs.md) | [source](https://m3.material.io/components/tooltips/specs) |
 | [Typography](data/typography-type-scale.json) | 225 | 1 | [page](../references/styles/typography/type-scale-tokens.md) | [source](https://m3.material.io/styles/typography/type-scale-tokens) |
 | [Typography](data/typography-type-scale-2.json) | 225 | 1 | [page](../references/styles/typography/type-scale-tokens.md) | [source](https://m3.material.io/styles/typography/type-scale-tokens) |
 | [Typography](data/typography-type-scale-3.json) | 28 | 1 | [page](../references/styles/typography/type-scale-tokens.md) | [source](https://m3.material.io/styles/typography/type-scale-tokens) |

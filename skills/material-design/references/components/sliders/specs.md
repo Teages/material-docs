@@ -3,7 +3,7 @@ title: Sliders
 slug: components/sliders/specs
 section: components
 source: https://m3.material.io/components/sliders/specs
-updated: 2026-07-17T07:13:18.037Z
+updated: 2026-07-17T07:12:59.594Z
 tab: Specs
 description: "Sliders let users make selections from a range of values. There are four configurations: continuous, discrete, centered, range selection."
 header_image: ../../../assets/images/df25d8e8-mroleghn-slider.webp
@@ -64,7 +64,7 @@ Slider tokens are organized into a common token set, and token sets for each siz
 **Sliders tokens** · 6 token sets · 127 tokens · [live token table](https://m3.material.io/components/sliders/specs) · [full token data](../../../tokens/raws/sliders.json) · DSDB `TOKEN_TABLE.0045edb815f2325e`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -205,7 +205,7 @@ For expressive medium sliders.
 | Active track | `md.comp.slider.medium.active.track.height` | Length | — | `40dp` | — |
 | Inactive track | `md.comp.slider.medium.inactive.track.shape.trailing` | Length | — | `12dp` | — |
 | Inactive track | `md.comp.slider.medium.inactive.track.height` | Length | — | `40dp` | — |
-| Handle | `md.comp.slider.medium.active.handle.height` | Length | — | `44dp` | — |
+| Handle | `md.comp.slider.medium.active.handle.height` | Length | — | `52dp` | — |
 | Icon | `md.comp.slider.medium.icon.padding` | Length | — | `6dp` | — |
 | Icon | `md.comp.slider.medium.icon.size` | Length | — | `24dp` | — |
 

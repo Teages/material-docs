@@ -3,7 +3,7 @@ title: Icon buttons
 slug: components/icon-buttons/accessibility
 section: components
 source: https://m3.material.io/components/icon-buttons/accessibility
-updated: 2026-07-17T07:05:22.141Z
+updated: 2026-07-17T07:05:03.790Z
 tab: Accessibility
 description: Icon buttons help people take supplementary actions with a single tap.
 header_image: ../../../assets/images/72ddaf8e-mrol32vl-icons-buttons.webp

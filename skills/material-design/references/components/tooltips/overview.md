@@ -3,7 +3,7 @@ title: Tooltips
 slug: components/tooltips/overview
 section: components
 source: https://m3.material.io/components/tooltips/overview
-updated: 2026-07-17T07:03:02.412Z
+updated: 2026-12-03T22:59:37.700Z
 tab: Overview
 description: Tooltips display brief labels or messages. Tooltips are informative, specific, and action-oriented text labels that provide contextual support
 header_image: ../../../assets/images/85dcf0fb-mrokvaf6-tooltips.webp
@@ -43,10 +43,10 @@ Tooltips display brief labels or messages. Tooltips are informative, specific, a
 - **Color**: New color mappings and compatibility with [dynamic color](../../styles/color/dynamic/choosing-a-source.md "Dynamic color takes a single color from a user's wallpaper or in-app content and creates an accessible color scheme assigned to elements in the UI.")
 - **Shape**: Rich tooltips have more rounded corners
 
-![GM2 rich tooltip.](../../../assets/images/9721c1fd-mjh9u4lo-02.webp)
+![M2 rich tooltip.](../../../assets/images/9721c1fd-mjh9u4lo-02.webp)
 
 M2: Rich tooltips have slightly rounded corners
 
-![GM3 rich tooltip.](../../../assets/images/878ef7aa-me6q4dmm-03.webp)
+![M3 rich tooltip.](../../../assets/images/878ef7aa-me6q4dmm-03.webp)
 
 M3: Rich tooltips have more rounded corners and support dynamic color

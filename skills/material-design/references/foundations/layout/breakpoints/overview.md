@@ -3,7 +3,7 @@ title: Breakpoints
 slug: foundations/layout/breakpoints/overview
 section: foundations
 source: https://m3.material.io/foundations/layout/breakpoints/overview
-updated: 2026-07-17T04:55:59.912Z
+updated: 2026-12-15T19:11:27.711Z
 tab: Overview
 description: Breakpoints ensure layouts work across a wide range of devices
 header_image: ../../../../assets/images/acd43809-mrodw83s-understanding-layout.webp
@@ -69,11 +69,11 @@ On Android, compact, medium, and expanded breakpoints are also available for [h
 
 ## Designing across breakpoints
 
-![An email app shown at 3 breakpoints: compact, medium, and expanded.](../../../../assets/images/9b4796a8-mp3znkbk-03-a-use-as-static-asset.webp)
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxng2dgy-GM3_Applaying%20Layout_Expanded_07_IA_v01%20(1).mp4?alt=media" aria-label="An email app shown at 3 breakpoints: compact, medium, and expanded."></video>
 
 Products should automatically adapt to any breakpoint
 
-![2 screens at large and extra-large breakpoints.](../../../../assets/images/32572123-mp3zoh5f-04-a.webp)
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmxng82ex-GM3%20-%20Layout%20-%20Breaking%20Point%202%20-%20IA%20-%20v01%20%20(1).mp4?alt=media" aria-label="2 screens at large and extra-large breakpoints."></video>
 
 A product’s layout should adjust to fit each breakpoint. For example, a large window can have two panes, while an extra-large window can have three.
 
@@ -126,11 +126,11 @@ At medium breakpoints, two panes are useful when they contain low-density conten
 
 Don’t use two panes in medium layouts with high information density, as it can reduce usability.
 
-![Medium window with 2 panes with low-density content: an email setting menu and a list of setting switches.](../../../../assets/images/e18529f0-mp5k02j7-08.webp)
+![Medium window with 2 panes with low-density content: an email setting menu and a list of setting switches.](../../../../assets/images/08039c0d-mwl650ga-08.webp)
 
 A settings view with low-density content and quick actions is a good use of two panes in a medium layout
 
-![Video app in a medium window has 1 pane in portrait layout and 2 in landscape.](../../../../assets/images/61729d6c-mp400qwl-09.webp)
+![Video app in a medium window has 1 pane in portrait layout and 2 in landscape.](../../../../assets/images/9d6fc826-mwl67fop-09.webp)
 
 Rotating a device often changes the breakpoint. A layout can have two panes in landscape orientation, and one pane in portrait.
 

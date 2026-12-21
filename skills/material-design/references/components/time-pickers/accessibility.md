@@ -3,10 +3,10 @@ title: Time pickers
 slug: components/time-pickers/accessibility
 section: components
 source: https://m3.material.io/components/time-pickers/accessibility
-updated: 2026-07-17T07:13:07.343Z
+updated: 2026-11-23T18:36:53.462Z
 tab: Accessibility
 description: "Time pickers help users select and set a specific time. There are two types of time pickers: dial and input."
-header_image: ../../../assets/images/f1088cc3-mrolf3da-time-picker.webp
+header_image: ../../../assets/images/6a357959-mwbqx8uz-time-pickers.webp
 ---
 
 # Time pickers
@@ -17,71 +17,111 @@ Time pickers help users select and set a specific time. There are two types of t
 
 ## Use cases
 
-People should be able to use assistive technology to: 
+People should be able to use assistive technology to:
 
-- Select or enter hours/minutes, and in some cases, seconds/milliseconds
-- Choose from multiple time formats, including 24-hour clock view and AM/PM
-- Enter time selection manually using input fields
+- Select or enter hours, minutes, seconds, or milliseconds
+- Choose between 12-hour or 24-hour clock format
+- Enter time selection directly using input fields
 
 ## Interaction & style
 
-Time pickers should allow manual time entry through text input, rather than exclusively through the dial selector. This makes it easier for those using keyboard inputs rather than touchscreens. 
+Material requires time pickers to allow direct time entry through text input in addition to the scroll and dial selector. This toggle is built into the component by default.
 
-If a screen is not large enough to display the dial selector, consider displaying the input selector alone. Currently for Android Views, the dial selector is always visible.
+Allowing text input makes it easier for those using keyboard [inputs](../../foundations/interaction/inputs.md "Device inputs provide interactive control of an app. Common inputs include a mouse, keyboard, and touchpad.") rather than touch screens.
 
-The input selector should be accessible from the dial selector via the keyboard icon. This interaction allows multiple input methods and makes the time picker accessible for assistive technology users.
+![Time picker with active manual text input for hours.](../../../assets/images/b8dcad68-mul2bxcw-01.webp)
 
-![Time picker with active manual text input for hours.](../../../assets/images/c70210aa-md2w3xxn-01.webp)
-
-For time selection that doesn’t require a dial view, make a time input picker the default option
+Text input is available for both dial and scroll time pickers
 
 ### Targets
 
-Targets for dial selectors should be 48x48dp.
+Targets for a scroll field’s inactive values need to be at least 48dp high.
 
-![Time picker dial selector specs, selecting hour 7.](../../../assets/images/1c6e7d9c-md2w61b9-02.webp)
+The tap targets for the AM/PM button and input toggle need to be at least 48x48dp.
 
-Dial selector targets should be 48x48dp
+![Diagram showing scroll fields' target sizes.](../../../assets/images/a753f3e4-mul2f323-02.webp)
+
+Scroll fields, whether active or inactive, must be at least 48dp high
+
+Targets for each dial item need to be at least 48x48dp.
+
+![Dial time picker selector specs, selecting hour 7.](../../../assets/images/e0235146-mul2ijk3-03.webp)
+
+Dial targets should be a minimum of 48x48dp
 
 ## Keyboard navigation
 
-| Keys                   | Actions                                 |
-| ---------------------- | --------------------------------------- |
-| **Tab**                | Focus lands on (non-disabled) time slot |
-| **Space** or **Enter** | Activates the (non-disabled) time slot  |
+| **Keys**               | **Actions**                                                                                                                                                                                                         |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Tab**                | Focus lands on (non-disabled) time slot, and moves to the next element                                                                                                                                              |
+| **Shift** + **Tab**    | Focus moves to the previous element                                                                                                                                                                                 |
+| **Arrow keys**         | Focus moves between hours or minutes, once hour or minute field is selected.<br>When AM/PM radio group is focused, selection moves between AM and PM.<br>Up / down moves to previous / next option in scroll field. |
+| **Space** or **Enter** | Activates the (non-disabled) time slot or button.<br>Allows direct entry of numbers in input.<br>Confirms hour and minute for dial, input, and scroll.                                                              |
 
 ## Labeling elements
 
-If the input text is correctly linked, assistive tech like a screenreader will read the component’s role first, then the UI text.
+The hour and minute fields have different roles depending on the type of time picker.
 
-![Accessibility tags on the time picker's hour input field.](../../../assets/images/0ad12378-md2w8i4o-03.webp)
+![Accessibility tag on a dial time picker's hour field lists “Toggle” for the element.](../../../assets/images/eab21ce7-mwds4viy-04.webp)
 
-The hour and minute fields have the text input role
+On dial time pickers, the fields are toggles, not directly editable text fields
 
-The dial selector will read a selection of total hours, such as **Hour 7 of 12**.
+![Accessibility tag on an input time picker's hour field lists “Text input” for role.](../../../assets/images/dbeff277-mwds50lv-05.webp)
 
-![Accessibility tag on the time picker's dial selector.](../../../assets/images/bdb658a0-md2w9ugu-04.webp)
+On input time pickers, the fields are text inputs
 
-A screen reader reads the text label of a dial selector
+![Accessibility tag on a scroll time picker's hour field lists “Rotor” for element.](../../../assets/images/e1c4dfd9-mwds55qr-06.webp)
 
-### Dial selector
+On scroll time pickers, the fields are rotors
 
-| Element                                   | Accessibility label                 | Role (Wiz and Jetpack Compose) | Role (Android Views) |
-| ----------------------------------------- | ----------------------------------- | ------------------------------ | -------------------- |
-| Hour input (input picker)                 | Hour                                | Text input                     | -                    |
-| Minutes input                             | Minute                              | Text input                     | -                    |
-| AM/PM selection                           | AM or PM                            | Radio button (in list)         | Checkbox (in list)   |
-| Keyboard button                           | Toggle input picker                 | Button                         | Button               |
-| Cancel button                             | Cancel                              | Button                         | Button               |
-| OK button                                 | OK                                  | Button                         | Button               |
-| Clock dial time selection (dial selector) | {Value} Hours or minutes of {Total} | Button                         | -                    |
+The AM/PM buttons use a **radio group** role, as only one can be selected at a time.
 
-### Input selector
+![Accessibility tag on the AM button lists “Label: AM, Role: Button.”](../../../assets/images/773b70af-mwds2ksd-07.webp)
 
-| Element                   | Accessibility label | Role (Wiz and Jetpack Compose) | Role (Android Views) |
-| ------------------------- | ------------------- | ------------------------------ | -------------------- |
-| Hour input (input picker) | Hour                | Text input                     | -                    |
-| Minutes input             | Minute              | Text input                     | -                    |
-| Clock button              | Toggle dial picker  | Button                         | Button               |
-| Cancel button             | Cancel              | Button                         | Button               |
-| OK button                 | OK                  | Button                         | Button               |
+The AM/PM buttons are **radio group**. Selecting one unselects the other.
+
+Each hour on the dial input is listed out of 12 for a 12-hour dial. Minutes are listed out of 60. Examples:
+
+- “Hour 7 of 12”
+- “Hour 23”
+- “Minute 24 of 60”
+
+![Accessibility tag on the time picker's dial selector lists "Hour 7 of 12.”](../../../assets/images/a2dc2696-mul346rr-08.webp)
+
+The label on a dial time picker shows the hour out of 12, on a 12-hour dial
+
+| **Element**               | **Accessibility label**                                                               | **Role (Wiz and Jetpack Compose)** | **Role (Android Views)** |
+| ------------------------- | ------------------------------------------------------------------------------------- | :--------------------------------: | :----------------------: |
+| Hour input                | Hour                                                                                  |             Text input             |        Text input        |
+| Hour scroll               | Hour                                                                                  |           Rotor (element)          |      Rotor (element)     |
+| Hour dial                 | Hour                                                                                  |          Toggle (element)          |     Toggle (element)     |
+| Minute input              | Minute                                                                                |             Text input             |        Text input        |
+| Minute dial               | Minute                                                                                |           Rotor (element)          |      Rotor (element)     |
+| Minute toggle             | Minute                                                                                |          Toggle (element)          |     Toggle (element)     |
+| AM/PM selection           | AM<br>PM                                                                              |             Radio group            |        Radio group       |
+| Picker toggle button      | Toggle input picker<br>Toggle dial picker<br>Toggle scroll picker                     |               Button               |          Button          |
+| Cancel button             | Cancel                                                                                |               Button               |          Button          |
+| OK button                 | OK                                                                                    |               Button               |          Button          |
+| Clock dial time selection | 12-hour: Hour {Value} of 12<br>24-hour: Hour {Value}<br>Minutes: Minute {Value} of 60 |               Button               |          Button          |
+
+## Navigation
+
+### Initial focus
+
+Initial focus lands on the hour field.
+
+![Dial time picker with hour in focus.](../../../assets/images/8e992ba9-mwds3l1s-09.webp)
+
+The hour field is focused first
+
+### Dial navigation
+
+**Tab** to move through the hour, minute, and AM/PM options. Use arrow keys to toggle between AM and PM, and **Enter** to select.
+
+**Enter** on the hour or minute field will allow selection of specific numbers. Once focus moves to the dial, it begins on minute 0 or hour 12. **Right** or **Down** will move through hours or minutes clockwise. **Left** or **Up** will move counter-clockwise.
+
+Selecting **Enter** will confirm hour or minute.
+
+<video controls src="https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgoogle-material-3%2Fimages%2Fmul49fpq-GMe-%20Time%20Pickers%20-%20Accessibility%2010%20-%20IA%20-%20V01.mp4?alt=media" aria-label="A dial time picker with Tab and Left key moving the dial selector clockwise."></video>
+
+**Right** or **Down** moves the dial clockwise. **Left** or **Up** moves the dial counter-clockwise.

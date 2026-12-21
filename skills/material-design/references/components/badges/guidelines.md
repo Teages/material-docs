@@ -3,7 +3,7 @@ title: Badges
 slug: components/badges/guidelines
 section: components
 source: https://m3.material.io/components/badges/guidelines
-updated: 2026-07-17T06:58:42.753Z
+updated: 2026-07-17T06:58:33.953Z
 tab: Guidelines
 description: Badges are used as indicators to convey dynamic information, such as counts or status. A badge can include labels or numbers.
 header_image: ../../../assets/images/2f85757a-mrokq7vv-badge.webp

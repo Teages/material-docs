@@ -3,7 +3,7 @@ title: Split buttons
 slug: components/split-button/specs
 section: components
 source: https://m3.material.io/components/split-button/specs
-updated: 2026-09-08T09:29:46.314Z
+updated: 2026-09-08T09:29:35.572Z
 tab: Specs
 description: Split buttons combine a primary action with a secondary action in a single component.
 header_image: ../../../assets/images/46f7ba45-mrol53tq-split-buttons.webp
@@ -45,7 +45,7 @@ Use the table's menu to select a token set. Split button token sets are organize
 **Split buttons tokens** · 5 token sets · 61 tokens · [live token table](https://m3.material.io/components/split-button/specs) · [full token data](../../../tokens/raws/split-button.json) · DSDB `TOKEN_TABLE.624e8f2da4007fc8`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Platform: Web, Compose · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 
@@ -184,7 +184,7 @@ A: Unselected, B: Selected trailing icon<br>
 **Split buttons tokens** · 4 token sets · 205 tokens · [live token table](https://m3.material.io/components/split-button/specs) · [full token data](../../../tokens/raws/split-button-2.json) · DSDB `TOKEN_TABLE.624e8f2da4007fc8`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

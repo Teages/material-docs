@@ -3,7 +3,7 @@ title: FAB menu
 slug: components/fab-menu/accessibility
 section: components
 source: https://m3.material.io/components/fab-menu/accessibility
-updated: 2026-07-17T06:58:41.835Z
+updated: 2026-07-17T06:58:33.953Z
 tab: Accessibility
 description: The floating action button (FAB) menu opens from a FAB to display multiple related actions
 header_image: ../../../assets/images/951102e8-mrokyk8h-fab_menu.webp

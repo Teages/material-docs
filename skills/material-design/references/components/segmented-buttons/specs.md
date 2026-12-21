@@ -3,7 +3,7 @@ title: Segmented buttons
 slug: components/segmented-buttons/specs
 section: components
 source: https://m3.material.io/components/segmented-buttons/specs
-updated: 2026-09-16T18:18:17.328Z
+updated: 2026-09-16T18:16:25.985Z
 tab: Specs
 description: Segmented buttons help people select options, switch views, or sort elements.
 header_image: ../../../assets/images/92787107-mrol3xad-seg-buttons.webp
@@ -33,7 +33,7 @@ Browse the component elements, attributes, tokens, and their values. [Learn more
 **Segmented buttons tokens** · 1 token set · 46 tokens · [live token table](https://m3.material.io/components/segmented-buttons/specs) · [full token data](../../../tokens/raws/segmented-buttons.json) · DSDB `TOKEN_TABLE.67e2613d87ca6f98`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Font: Static · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

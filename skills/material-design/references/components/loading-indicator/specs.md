@@ -3,7 +3,7 @@ title: Loading indicator
 slug: components/loading-indicator/specs
 section: components
 source: https://m3.material.io/components/loading-indicator/specs
-updated: 2026-07-29T13:35:08.589Z
+updated: 2026-07-29T13:35:03.854Z
 tab: Specs
 description: Loading indicators show the progress of a process for a short wait time
 header_image: ../../../assets/images/9db90a3a-mroll4xd-loading-indicator.webp
@@ -45,7 +45,7 @@ Loading indicators have a single token set.
 **Loading indicator tokens** · 1 token set · 8 tokens · [live token table](https://m3.material.io/components/loading-indicator/specs) · [full token data](../../../tokens/raws/loading-indicator.json) · DSDB `TOKEN_TABLE.68895be451a51c31`
 
 - Default context: Theme: Light · Platform: Android · Audience: 3P · Contrast: Default · iOS dark theme elevation: None · iOS weight setting: Default
-- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small
+- Not configurable here (group default used): Motion scheme: Standard · Font: Static · Language height: Small · Device: Mobile
 - Other contexts: Theme: Dark · Contrast: Medium contrast, High contrast. "Other contexts" lists values that differ from the default when only that one context changes.
 - Reference chain: aliases from the token to its source value (`token → alias → … → value`). "—" means the token holds a literal value.
 

@@ -3,7 +3,7 @@ title: Writing and text
 slug: foundations/writing/text-resizing
 section: foundations
 source: https://m3.material.io/foundations/writing/text-resizing
-updated: 2026-07-17T05:36:35.129Z
+updated: 2026-07-17T05:36:26.485Z
 tab: Text resizing
 description: Ensure text is helpful, clear, and resilient to change
 header_image: ../../../assets/images/5f73260c-mrodc2bu-accessibility.webp

@@ -3,7 +3,7 @@ title: FABs
 slug: components/floating-action-button/accessibility
 section: components
 source: https://m3.material.io/components/floating-action-button/accessibility
-updated: 2026-07-27T13:59:42.096Z
+updated: 2026-12-02T22:38:27.797Z
 tab: Accessibility
 description: Floating action buttons (FABs) help people take primary actions. They’re used to represent the most important action on a screen, such as Create or Reply.
 header_image: ../../../assets/images/5e6c8131-mrol052s-fab.webp

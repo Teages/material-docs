@@ -154,6 +154,21 @@
         "skills/material-design/references/components/chips/specs.md"
       ],
       "sets": [
+        "md.comp.chips"
+      ],
+      "tokens": 58,
+      "contexts": 288
+    },
+    {
+      "id": "chips-2",
+      "title": "Chips",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/chips/specs",
+      "dataKey": "TOKEN_TABLE.484a63be03b01a17",
+      "pages": [
+        "skills/material-design/references/components/chips/specs.md"
+      ],
+      "sets": [
         "md.comp.assist-chip",
         "md.comp.filter-chip",
         "md.comp.input-chip",
@@ -586,6 +601,21 @@
       "contexts": 6
     },
     {
+      "id": "scroll-fields",
+      "title": "Scroll fields",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/scroll-fields/specs",
+      "dataKey": "TOKEN_TABLE.42f95ef205743188",
+      "pages": [
+        "skills/material-design/references/components/scroll-fields/specs.md"
+      ],
+      "sets": [
+        "md.comp.scroll-field"
+      ],
+      "tokens": 28,
+      "contexts": 72
+    },
+    {
       "id": "app-bars-2",
       "title": "Search",
       "moduleType": "TOKEN_TABLE",
@@ -790,10 +820,29 @@
         "skills/material-design/references/components/text-fields/specs.md"
       ],
       "sets": [
-        "md.comp.filled-text-field",
-        "md.comp.outlined-text-field"
+        "md.comp.text-fields"
       ],
-      "tokens": 168,
+      "tokens": 50,
+      "contexts": 4608
+    },
+    {
+      "id": "text-fields-2",
+      "title": "Text fields",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/text-fields/specs",
+      "dataKey": "TOKEN_TABLE.60990dd98dea0998",
+      "pages": [
+        "skills/material-design/references/components/text-fields/specs.md"
+      ],
+      "sets": [
+        "md.comp.outlined-text-field",
+        "md.comp.filled-text-field",
+        "md.comp.outlined-select",
+        "md.comp.filled-select",
+        "md.comp.filled-autocomplete",
+        "md.comp.outlined-autocomplete"
+      ],
+      "tokens": 550,
       "contexts": 6
     },
     {
@@ -806,11 +855,26 @@
         "skills/material-design/references/components/time-pickers/specs.md"
       ],
       "sets": [
-        "md.comp.time-picker",
-        "md.comp.time-input"
+        "md.comp.time-pickers"
+      ],
+      "tokens": 56,
+      "contexts": 72
+    },
+    {
+      "id": "time-pickers-2",
+      "title": "Time pickers",
+      "moduleType": "TOKEN_TABLE",
+      "source": "https://m3.material.io/components/time-pickers/specs",
+      "dataKey": "TOKEN_TABLE.39f4b152dd9bd292",
+      "pages": [
+        "skills/material-design/references/components/time-pickers/specs.md"
+      ],
+      "sets": [
+        "md.comp.time-input",
+        "md.comp.time-picker"
       ],
       "tokens": 170,
-      "contexts": 6
+      "contexts": 24
     },
     {
       "id": "toolbars",
@@ -863,7 +927,7 @@
         "md.comp.plain-tooltip",
         "md.comp.rich-tooltip"
       ],
-      "tokens": 43,
+      "tokens": 45,
       "contexts": 6
     },
     {

@@ -3,7 +3,7 @@ title: Foundations
 slug: foundations
 section: foundations
 source: https://m3.material.io/foundations
-updated: 2026-07-17T05:06:20.337Z
+updated: 2026-07-17T05:05:15.470Z
 description: Foundations inform the basis of any great user interface, from accessibility standards to essential patterns for layout and interaction.
 header_image: ../assets/images/729910f3-mroczzd8-foundations.webp
 ---

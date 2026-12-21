@@ -3,7 +3,7 @@ title: Dynamic color schemes
 slug: styles/color/dynamic/user-generated-source
 section: styles
 source: https://m3.material.io/styles/color/dynamic/user-generated-source
-updated: 2026-07-17T05:04:01.999Z
+updated: 2026-12-08T13:01:13.599Z
 tab: User-generated source
 description: Dynamic color can change a color palette to match user settings, like wallpapers, or in-product content
 header_image: ../../../../assets/images/c104f12e-mroe1r89-color.webp

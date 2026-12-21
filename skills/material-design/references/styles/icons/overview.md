@@ -3,7 +3,7 @@ title: Icons
 slug: styles/icons/overview
 section: styles
 source: https://m3.material.io/styles/icons/overview
-updated: 2026-07-17T05:07:23.551Z
+updated: 2026-07-17T05:07:13.788Z
 tab: Overview
 description: Icons are small symbols to easily identify actions and categories
 header_image: ../../../assets/images/511d9036-mroe74iw-customizing-material.webp
