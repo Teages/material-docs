@@ -22,11 +22,11 @@ The crawl starts from the home page and Angular's `main.<hash>.js`:
 
 1. `GET https://m3.material.io/` → find `main.<hash>.js` in `<script src>`
 2. `GET main.<hash>.js` → extract:
-   - `environment.carbonVersion` (currently `2026-10-13_06-10-19`)
+   - `environment.carbonVersion` (currently `2026-12-17_12-20-16`)
    - `environment.dataModuleVersion`
    - page route array: `[{"slug":"components/buttons","exportedCarbonFileId":"...","carbonPath":"m3/pages/common-buttons","tabs":[...]}]`
    - route metadata JSON (`description` / `share_title` / `share_image` / `keywords` in `JSON.parse('[...]')`)
-3. `GET /sitemap.xml` → use the 375 page URLs as a coverage check and confirm the kebab-case tab URLs (for example `Large & extra-large` → `large-extra-large`)
+3. `GET /sitemap.xml` → use the sitemap URLs as a coverage check and confirm the kebab-case tab URLs (for example `Large & extra-large` → `large-extra-large`)
 
 > The route list and metadata are JSON literals inside the frontend bundle. `scripts/crawl/discover.ts` extracts them with a bracket- and string-aware scanner rather than fragile regex truncation. This is the most likely point to break when the site changes; the command fails loudly instead of silently producing empty documents.
 
@@ -100,7 +100,7 @@ The `resourceKey` rules are:
 | `TOKEN_TABLE` | `designSystems/20543ce18892f7d9/components/1c4257f8804f9478` | `TOKEN_TABLE.1c4257f8804f9478` |
 | `TYPOGRAPHY` | `designSystems/20543ce18892f7d9` | `TYPOGRAPHY.20543ce18892f7d9` |
 
-Note: status-table URLs have **no** `STATUS_TABLE.` prefix; other modules do. Status tables are small (a few KB) and are fetched and converted to GFM tables. Token-table files are 5–20 MB design-system dumps (Buttons is about 19 MB, Typography about 7 MB). They are downloaded on demand only when a visible tab references them; conversion is described in 4.5.
+Note: status-table URLs have **no** `STATUS_TABLE.` prefix; other modules do. Status tables are small (a few KB) and are fetched and converted to GFM tables. Token-table files are multi-megabyte design-system dumps (the largest are about 24 MB; Buttons is about 20 MB, Typography about 8 MB). They are downloaded on demand only when a visible tab references them; conversion is described in 4.5.
 
 ## 2. Cache strategy (raw layer)
 
@@ -128,7 +128,7 @@ Why `cache/html/` exists:
 Incremental behavior:
 
 - Content JSON and status tables implement `ETag` / `If-None-Match` and `If-Modified-Since` conditional requests; if the server returns validators, a 304 reuses the cache.
-- The current Carbon JSON endpoint returns no `ETag`/`Last-Modified`, so every `sync` still refetches the 86 page JSONs (about 9 MB, roughly a minute); media is not downloaded again.
+- The current Carbon JSON endpoint returns no `ETag`/`Last-Modified`, so every `sync` still refetches the page JSONs (about 10 MB, roughly a minute); media is not downloaded again.
 - `state.json` records the sha256 for each URL, media shas, and fetch times.
 - Token data modules (`TOKEN_TABLE.*` / `TYPOGRAPHY.*`, etc.) are **cache-first**: their URLs include `carbonVersion` and are treated as immutable snapshots. If the cache exists, they are not requested again. To force a refresh, delete `cache/dsdb/<version>/<key>.json`.
 - When `carbonVersion` changes, content-cache paths switch to the new version automatically; old versions remain (and can be cleaned up manually).
@@ -165,7 +165,7 @@ download original → sha256 → cache/media/<sha>.<ext>
 - Default `--videos=link`: Markdown keeps a remote `<video controls src="...">`; nothing is downloaded.
 - `--videos=download`: download through the same hash flow into `skills/material-design/assets/videos/` and reference the local file from Markdown.
 - `--videos=skip`: emit only a `[Video: alt](url)` text link.
-- Why not download by default: 522 videos are about 2 GB, while images carry most of the reading value. Download only when full offline use is needed.
+- Why not download by default: the content references hundreds of videos (about 2 GB in total), while images carry most of the reading value. Download only when full offline use is needed.
 
 ## 4. Markdown conversion
 
@@ -337,7 +337,7 @@ Resolution rules (`scripts/crawl/tokens.ts`):
 - The `::: token-table` header line also links to the table's JSON (`full token data`), using a path relative to the current page. Because `tokens/` sits outside VitePress's `srcDir`, `.vitepress/tokens.ts` serves it at `/tokens/*` in dev and copies it into `dist/` in `buildEnd`; `.vitepress/llms.ts` rewrites the link to `/tokens/raws/<id>.json` in generated Markdown and `llms-full.txt`.
 - Interactive view: token-set picker (including "All token sets"), filter by name/alias/value, context segmented controls (radio buttons, keyboard accessible), fixed-context chips; each token row shows a preview (color swatch/opacity/shape/font `Aa`/elevation shadow), name, token name, alias chain, and current context value. Expanding a row shows every value → alias chain → applicable contexts plus composite fields. On narrow screens the value moves to a second line.
 
-**Why the data files are committed**: `skills/material-design/tokens/raws/<id>.json` is compact normalized data (the main Buttons table is about 190 KB versus 19 MB raw) and is committed with the Markdown, so a clean clone can run `pnpm docs:build` without downloading the roughly 174 MB raw cache. Each JSON token is on one line, keeping diffs readable and `rg`-friendly. `<id>` is derived from the page URL plus the table's position on that page (`navigation-bar`, `navigation-bar-2`, …), so upstream token-set or context edits do not rename it. `tokens/data/<id>.json` is the cleaned copy: `cleanTokenSets()` drops every key upstream marks deprecated (and the sets they empty), drops the baseline (pre-expressive) sets whose description names an expressive replacement, renames upstream typos, and records the decisions in `tokens/cleanup.json`; the docs keep rendering `raws/`. `tokens/legacy-map.json` (`scripts/crawl/legacy.ts`) pairs each baseline token with its expressive successor and marks it `same-value`, `value-differs`, or `no-counterpart`. `--only` builds write only the tables they touch; a full `--prune` removes data files that are no longer referenced. `tokens/index.json` and `tokens/README.md` are regenerated from the files on disk after each build (the page mapping for untouched tables is carried over from the previous index).
+**Why the data files are committed**: `skills/material-design/tokens/raws/<id>.json` is compact normalized data (the main Buttons table is about 190 KB versus 20 MB raw) and is committed with the Markdown, so a clean clone can run `pnpm docs:build` without downloading the raw DSDB cache (currently about 180 MB). Each JSON token is on one line, keeping diffs readable and `rg`-friendly. `<id>` is derived from the page URL plus the table's position on that page (`navigation-bar`, `navigation-bar-2`, …), so upstream token-set or context edits do not rename it. `tokens/data/<id>.json` is the cleaned copy: `cleanTokenSets()` drops every key upstream marks deprecated (and the sets they empty), drops the baseline (pre-expressive) sets whose description names an expressive replacement, renames upstream typos, and records the decisions in `tokens/cleanup.json`; the docs keep rendering `raws/`. `tokens/legacy-map.json` (`scripts/crawl/legacy.ts`) pairs each baseline token with its expressive successor and marks it `same-value`, `value-differs`, or `no-counterpart`. `--only` builds write only the tables they touch; a full `--prune` removes data files that are no longer referenced. `tokens/index.json` and `tokens/README.md` are regenerated from the files on disk after each build (the page mapping for untouched tables is carried over from the previous index).
 
 ### 4.6 Images / videos / code snippets
 
@@ -363,14 +363,14 @@ Resolution rules (`scripts/crawl/tokens.ts`):
 - `.vitepress/config.ts`: VitePress configuration using `2.0.0-alpha.21`, with local full-text search, outline, and lazy-loaded images.
 - `.vitepress/sidebar.ts`: dynamically generated from `meta/pages.json`. All collapsible nodes default to `collapsed: true`, and VitePress opens the active page's ancestor chain automatically. Components follow the original site's navigation categories (Buttons, Date & time pickers, Loading & progress, Navigation, Sheets, etc.); other sections are grouped by their second-level directory. Multi-tab pages keep hidden tab children for active-tab matching (CSS hides the list and caret, showing one page node), so Overview/Specs/Guidelines/Accessibility never appear in the sidebar.
 - `.vitepress/theme/`: extends the default theme with max-width for `<video>`, rounded images, horizontally scrollable tables, and the global `TokenTable` component.
-- `.vitepress/theme/Layout.vue`: places `SourceLink` in the default theme's `doc-footer-before` slot, aligned with VitePress's "Edit this page".
-- `.vitepress/theme/components/SourceLink.vue`: reads frontmatter `source` and renders a "View original on m3.material.io" link (host only); pages without `source` show nothing.
+- `.vitepress/theme/Layout.vue`: places `PageLinks` in the default theme's `doc-footer-before` slot, aligned with VitePress's "Edit this page".
+- `.vitepress/theme/components/PageLinks.vue`: reads frontmatter `source` and renders a "View original on <host>" link (m3.material.io for mirrored pages); pages without `source` omit it. It also renders a "View as Markdown" link to the page's generated raw Markdown (skipped on the home page `index.md` and 404 pages).
 - `.vitepress/markdown/token-table.ts`: the `::: token-table <id>` container plugin, registered in `config.ts` under `markdown.config`.
 - `skills/material-design/tokens/data/`: cleaned token-table JSON (generated and committed). `tokens/raws/` keeps the upstream version the docs render; `tokens/index.json` and `tokens/README.md` index `data/`.
 - `.vitepress/tokens.ts`: dev middleware for `/tokens/*` and `buildEnd` copy of `tokens/` into `dist/`.
 - `skills/material-design/references/README.md`: catalog for GitHub and for the external skill. VitePress excludes it via `srcExclude`. It links only inside the skill directory.
 - `skills/material-design/SKILL.md`: handwritten lookup instructions for the external skill. The crawler does not overwrite it.
-- `skills/material-design/references/ATTRIBUTION.md`: source, license, and trademark statements. Public license URLs only.
+- `skills/material-design/references/ATTRIBUTION.md`: generated by `build.ts` on full runs; source, license, and trademark statements. Public license URLs only.
 - `meta/pages.json`: routes, tabs, source URLs, local files, header images, timestamps; used by rebuilds and tooling.
 - `meta/broken-links.json`: internal link-check results.
 - `skills/material-design/assets/manifest.json`: source-to-local media mapping. Paths are relative to the skill directory.
@@ -448,30 +448,30 @@ Existing coverage includes:
 ## 8. Known limitations and extension points
 
 1. **Token tables**
-   - Mirrored: a full build converts every visible `TOKEN_TABLE` / `TYPOGRAPHY` / `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` module into `::: token-table`. The current run produces **60 tables / 44 pages**, with about 3.4 MB of normalized JSON (`skills/material-design/tokens/data/` and `raws/`, committed); the corresponding 41 raw data modules are about 174 MB in `cache/dsdb/` (not committed).
+   - Mirrored: a full build converts every visible `TOKEN_TABLE` / `TYPOGRAPHY` / `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` module into `::: token-table`. The current run produces **64 tables (58 with cleaned data) / 45 pages**, with about 14 MB of normalized JSON (`skills/material-design/tokens/data/` and `raws/`, committed); the raw DSDB modules in `cache/dsdb/` (not committed) are about 180 MB for the current `carbonVersion`.
    - `COLOR` / `ELEVATION` / `MEASUREMENT` / `TOKEN_TYPE_UNSPECIFIED` also generate successfully through the `{type}.{systemId}` rule (covered by the current full build); missing or unparsable modules still fall back to a placeholder with a warning.
    - Markdown writes only the default context plus single-dimension differences; multi-dimensional combinations (for example Dark + High contrast) live only in the JSON and interactive view.
    - Units are preserved from DSDB (`POINTS` → `pt`) and are not converted to Android `sp`.
    - Shapes support per-corner `topLeft/topRight/bottomRight/bottomLeft` values (for example `top-left 28dp, top-right 28dp`); the preview uses the corresponding CSS radius.
    - Many colors on iOS and similar platforms are `undefined` (dynamic colors) and are reported honestly as Unresolved.
-2. **Blog**: the route manifest contains four new blog posts (`blogRoutes`), while older posts use a different `document_id`/search API; the sitemap lists 113 blog URLs. Blogs are not mirrored yet and links point to the live site.
+2. **Blog**: the route manifest contains a handful of blog posts (`blogRoutes`), while older posts use a different `document_id`/search API; the sitemap lists over a hundred blog URLs. Blogs are not mirrored yet and links point to the live site.
 3. **Special pages**: `get-started` and `search.html` are Angular-only pages without Carbon JSON; the index keeps online links to them.
-4. **Image optimization**: originals are kept (about 406 MB). To compress them, add a sharp step after download in `media.ts` (WebP / max width) and record the transformation parameters in the manifest.
+4. **Image optimization**: `media.ts` downloads originals into `cache/media/` (content-addressed by sha256, not committed; about 500 MB for the current run) and encodes the committed copies under `skills/material-design/assets/images/` with `sharp`: PNG, JPEG, and GIF become WebP (GIFs become animated WebP, loop 0); long edges follow `1280 × edge / (edge + 960)` with edges of 320px and below unchanged; quality 75, alpha quality 90, effort 6. Encoder settings are recorded in `skills/material-design/assets/encode.json`, and each asset's source URL, path, sha256, and byte size are recorded in `skills/material-design/assets/manifest.json`. A change to `IMAGE_ENCODE` in `media.ts` makes the stamp mismatch and re-encodes derived images.
 5. **Site changes**: the `main.<hash>.js` route array and metadata are internal bundle structures. When extraction fails, update `discover.ts`; do not patch it with fragile regexes.
 6. **VitePress syntax**: Do/Don't and Note use `::: tip` / `::: danger` / `::: info` custom containers, and token tables use `::: token-table <id>`. These are VitePress extensions, not CommonMark; GitHub renders them as literal text (the README keeps a GitHub-friendly format). To render callouts on GitHub too, switch to `> [!TIP]`, which VitePress does not recognize by default.
-7. **Copyright**: the source site states that Material 3 content/guidelines/imagery/resources are available under Apache 2.0 or CC BY 4.0; this repository uses the same `Apache-2.0 OR CC-BY-4.0` dual license (see the root `LICENSE`). Reuse under CC BY 4.0 requires attribution and a note about changes. The mirror is intended for personal offline reference/research; observe the additional image/trademark restrictions. The vendored AndroidX source under `skills/material-implementation/source/` is Apache-2.0 only and keeps its upstream headers; `ATTRIBUTION.md` in that skill states the source, commit, and that only the layout changed.
+7. **Copyright**: the source site states that Material 3 content/guidelines/imagery/resources are available under Apache 2.0 or CC BY 4.0; this repository uses the same `Apache-2.0 OR CC-BY-4.0` dual license (see the root `LICENSE`). Reuse under CC BY 4.0 requires attribution and a note about changes; keep the attribution and change notes in `skills/material-design/references/ATTRIBUTION.md` current. Observe the additional image/trademark restrictions: Material Design, Material Symbols, and Google are trademarks of Google LLC, and the mirror is not affiliated with or endorsed by Google. The vendored AndroidX source under `skills/material-implementation/source/` is Apache-2.0 only and keeps its upstream headers; `ATTRIBUTION.md` in that skill states the source, commit, and that only the layout changed.
 8. **Implementation snapshot drift**: the vendored source has its own date. A design page and the commit can disagree; the page wins, and `snapshot.json` carries the commit date so a reviewer can tell which one is older.
 
 ## 9. Practical cost of a full crawl
 
-On a local Apple-silicon Mac with concurrency 8:
+Approximate footprint of a full crawl (at concurrency 8):
 
-- 86 page JSONs: about 9 MB
-- Status tables: about 100 KB
-- Images: 2,554 references, 2,503 unique files, about 406 MB; first run takes roughly 5 minutes (Firebase CDN dependent)
+- 88 page JSONs: about 10 MB
+- Status tables: small (a few KB each)
+- Images: about 2,500 unique WebP files, about 34 MB committed under `skills/material-design/assets/images/`; originals cached in `cache/media/` are about 500 MB; first download takes roughly 5 minutes (Firebase CDN dependent)
 - Conversion/writing: seconds to tens of seconds (unchanged files are not written)
-- VitePress production build: about 6 seconds, `.vitepress/dist` about 428 MB (hashed image copies, not committed)
-- Token tables: 60 tables, 3.4 MB normalized JSON; raw data modules about 174 MB (cached, not committed)
+- VitePress production build: `.vitepress/dist` is about 120 MB (hashed image copies, not committed)
+- Token tables: 64 raw tables (58 cleaned), about 14 MB normalized JSON; raw DSDB modules about 180 MB for the current `carbonVersion` (cached, not committed)
 - No extra cost when videos are not downloaded; downloading all videos takes about 2 GB
 
 Caches and outputs are reproducible; delete `cache/` and rerun `pnpm crawl`.

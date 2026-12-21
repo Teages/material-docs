@@ -2,7 +2,7 @@
 name: material-docs-crawler
 description: Maintain and operate the Material Design 3 offline mirror in this repository. Use when refreshing m3.material.io content, changing crawl/convert/link/media logic, regenerating token tables or VitePress docs, or debugging generated Markdown and links.
 license: Apache-2.0 OR CC-BY-4.0
-compatibility: Node.js >=24, pnpm, network access to m3.material.io for refreshes
+compatibility: Node.js >=26, pnpm, network access to m3.material.io for refreshes
 ---
 
 # Material Design 3 mirror crawler
@@ -11,7 +11,7 @@ This repository mirrors m3.material.io into committed Markdown, images, and Vite
 
 ## Repository map
 
-- `scripts/crawl.ts` — CLI (`sync`, `discover`, `fetch`, `build`)
+- `scripts/crawl.ts` — CLI (`sync`, `discover`, `fetch`, `build`, `source`)
 - `scripts/crawl/` — discovery, HTTP cache, media, DSDB/token normalization, Markdown conversion
 - `skills/material-design/` — external skill. `SKILL.md` is handwritten. `references/` is the only generated Markdown and the VitePress source. `tokens/` holds the committed token data (`data/<id>.json` cleaned, `raws/<id>.json` as published, `index.json`, `README.md`, `cleanup.json`). `assets/` is committed WebP, including animated WebP, beside `references/`
 - `skills/material-implementation/` — external skill. `SKILL.md` and `ATTRIBUTION.md` are handwritten; `source/` is the vendored AndroidX Material3 + `androidx.graphics.shapes` Kotlin tree, `INDEX.md` and `snapshot.json` are generated, and `scripts/crawl/source-map.ts` is the hand-written page → file mapping
@@ -47,7 +47,6 @@ pnpm exec tsc --noEmit
 - Preserve the dual license: `Apache-2.0 OR CC-BY-4.0`. New third-party assets need compatible terms; see `LICENSE` and `skills/material-design/references/ATTRIBUTION.md`.
 - Generated Markdown stays inside `skills/material-design/`. Page bodies use file-relative links. Site routes stay in the VitePress sidebar and in `references/index.md`.
 - **Never hand-edit `skills/material-implementation/source/`.** It mirrors one upstream commit; change the pin in `scripts/crawl/config.ts` and rerun `pnpm crawl source`. A mapping entry that no longer resolves is an upstream rename: fix `scripts/crawl/source-map.ts`.
-- Do not commit or push unless the user asks.
 
 ## Workflows
 
@@ -70,7 +69,7 @@ pnpm exec tsc --noEmit
 - Data fetch/normalization: `scripts/crawl/dsdb.ts`, `scripts/crawl/tokens.ts`.
 - Markdown representation: `scripts/crawl/markdown/tokens.ts`.
 - VitePress rendering: `.vitepress/markdown/token-table.ts`, `.vitepress/theme/components/TokenTable.vue` (imports `tokens/raws/*.json`), `.vitepress/tokens.ts` (serves/copies the directory).
-- Run `pnpm crawl build` (full) so all 60 tables/data files are regenerated, then `pnpm docs:build`.
+- Run `pnpm crawl build` (full) so all token tables and data files are regenerated, then `pnpm docs:build`.
 - Check aliases, contexts, shape/composite motion values, and that every `.md` table remains readable without Vue.
 - Do not edit generated token JSON by hand; change the normalizer and rebuild.
 
@@ -116,12 +115,12 @@ Also check:
 - No `cache/` or `.vitepress/dist` files are staged.
 - Every `::: token-table <id>` has a matching JSON file and no generated table is orphaned.
 - Relative image/link targets exist.
-- A clean VitePress build does not need the 174 MB raw token cache because normalized JSON is committed.
+- A clean VitePress build does not need the raw DSDB token cache because normalized JSON is committed.
 
 ## Common pitfalls
 
 - `--only` preserves `skills/material-design/references/README.md`, `references/index.md`, and `meta/pages.json`; it is not a full publication build.
-- The Carbon JSON endpoint does not return ETags, so a full sync refetches the 86 page JSONs; media/token raw files are cache-first.
+- The Carbon JSON endpoint does not return ETags, so a full sync refetches the page JSONs; media/token raw files are cache-first.
 - Raw token modules are 5–20 MB each. Fetching all of them is expected on a full build, but do not commit them.
 - The VitePress custom container is not CommonMark; `skills/material-design/references/README.md` is GitHub-oriented and excluded from the VitePress build.
 - The source page footer/license says Material 3 content and imagery are available under Apache 2.0 or CC BY 4.0; keep attribution and change notes current.
