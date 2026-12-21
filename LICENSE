@@ -8,7 +8,7 @@ This repository is dual-licensed under either of the following licenses, at
 your option:
 
 1. Apache License 2.0
-   https://www.apache.org/licenses/LICENSE-2.0
+   Full text: LICENSE-APACHE (https://www.apache.org/licenses/LICENSE-2.0)
 
 2. Creative Commons Attribution 4.0 International (CC BY 4.0)
    https://creativecommons.org/licenses/by/4.0/
@@ -19,8 +19,14 @@ repository reproduces that dual-license choice.
 
 When reusing the mirrored Material content under CC BY 4.0, give appropriate
 credit to Google / Material Design 3, link to the license, and indicate any
-changes. See docs/ATTRIBUTION.md for attribution, source links, and a summary
-of changes made by this mirror.
+changes. See skills/material-design/references/ATTRIBUTION.md for attribution,
+source links, and a summary of changes made by this mirror.
+
+The vendored AndroidX sources under `skills/material-implementation/` are
+licensed under Apache License 2.0 only; see
+skills/material-implementation/ATTRIBUTION.md for upstream commit, paths, and
+trademark notices. Their file contents are unmodified and carry their original
+copyright headers.
 
 Third-party assets and trademarks remain subject to their own terms. Material
 Design, Material Symbols, and Google are trademarks of Google LLC. This

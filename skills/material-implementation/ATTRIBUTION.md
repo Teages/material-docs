@@ -10,8 +10,9 @@ the commit recorded in [`snapshot.json`](snapshot.json).
 - Changes: none to the file contents. Only the directory layout is relabeled, two subtrees are selected instead of the whole repository, and generated indexes (`INDEX.md`, `snapshot.json`) are added alongside.
 - Regenerate with `pnpm crawl source`; do not edit the vendored files by hand.
 
-`SKILL.md`, `ATTRIBUTION.md`, and `INDEX.md`'s layout are this repository's own work and follow the
-repository license (`Apache-2.0 OR CC-BY-4.0`).
+`SKILL.md`, `ATTRIBUTION.md`, and `INDEX.md`'s layout are this repository's own work and are
+licensed under [`Apache-2.0`](source/LICENSE.txt), matching the vendored sources; everything
+under `skills/material-implementation/` is Apache-2.0 only.
 
 Android, AndroidX, Material Design, and Google are trademarks of Google LLC.
 This mirror is not affiliated with or endorsed by Google.
