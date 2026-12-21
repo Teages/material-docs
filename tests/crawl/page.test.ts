@@ -165,6 +165,41 @@ describe('pageToMarkdown', () => {
     expect(markdown).toContain(':::')
   })
 
+  it('treats chunks with an empty contentChunkType as empty', async () => {
+    const processor = createHtmlProcessor(context, tab.file)
+    const emptySection: CarbonSection = {
+      ...section,
+      contentBlocks: [
+        {
+          ...section.contentBlocks[0],
+          contentChunks: [
+            {
+              ...section.contentBlocks[0].contentChunks[0],
+              pageContentChunkId: 'empty',
+              pageContentChunkCanonId: 'empty-canon',
+              contentChunkType: '',
+              htmlValue: null,
+            },
+          ],
+        },
+      ],
+    }
+    const markdown = await pageToMarkdown({
+      page,
+      slug: 'components/buttons',
+      description: 'Buttons prompt actions.',
+      section: emptySection,
+      tabs: [tab],
+      tab,
+      hasTabs: true,
+      isFirstTab: true,
+      currentFile: tab.file,
+      processor,
+    }, context)
+    expect(markdown).not.toContain('unsupported content chunk')
+    expect(context.warnings).toEqual([])
+  })
+
   it('records the original page URL in frontmatter', async () => {
     const processor = createHtmlProcessor(context, tab.file)
     const markdown = await pageToMarkdown({

@@ -115,6 +115,10 @@ async function chunkToMarkdown(
     case 'EMPTY':
     case 'NULL':
       return ''
+    case '':
+      return chunk.htmlValue
+        ? htmlToMarkdown(chunk.htmlValue, context, currentFile, processor)
+        : ''
     default:
       if (chunk.htmlValue) {
         return htmlToMarkdown(chunk.htmlValue, context, currentFile, processor)
@@ -331,6 +335,10 @@ async function rawChunkHtml(chunk: CarbonChunk, tab: OutputTab, currentFile: str
     case 'EMPTY':
     case 'NULL':
       return ''
+    case '':
+      return chunk.htmlValue
+        ? `<div class="text">${chunk.htmlValue}</div>`
+        : ''
     default:
       return `<!-- unsupported chunk: ${escapeHtml(chunk.contentChunkType)} -->`
   }
