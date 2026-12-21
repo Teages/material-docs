@@ -10,6 +10,7 @@ import { buildSidebar } from './sidebar.ts'
 import { copyTokenData, serveTokenData } from './tokens.ts'
 
 const repoRoot = fileURLToPath(new URL('../', import.meta.url))
+const sitePublicDir = path.join(repoRoot, '.vitepress', 'public')
 const skillAssetsDir = path.join(repoRoot, 'skills', 'material-design', 'assets')
 const skillTokensDir = path.join(repoRoot, 'skills', 'material-design', 'tokens')
 
@@ -70,6 +71,9 @@ export default defineConfig({
   title: 'Material Design 3',
   description: 'An offline Markdown mirror of the Material Design 3 documentation.',
   lang: 'en-US',
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+  ],
   srcDir: 'skills/material-design/references',
   srcExclude: ['README.md'],
   // Extensionless page URLs (`/components/buttons/overview`). The build still
@@ -92,6 +96,7 @@ export default defineConfig({
     await copyTokenData(siteConfig, skillTokensDir)
   },
   vite: {
+    publicDir: sitePublicDir,
     plugins: [
       serveMarkdownSources(),
       llmstxt({
@@ -120,6 +125,11 @@ export default defineConfig({
     },
   },
   themeConfig: {
+    logo: {
+      light: '/logo-light.svg',
+      dark: '/logo-dark.svg',
+      alt: 'Material Design 3',
+    },
     nav: [
       { text: 'Foundations', link: '/foundations' },
       { text: 'Styles', link: '/styles' },

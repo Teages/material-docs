@@ -4,6 +4,10 @@ hero:
   name: Material Design 3
   text: Offline Reference
   tagline: Markdown mirror of m3.material.io
+  image:
+    light: /logo-light.svg
+    dark: /logo-dark.svg
+    alt: Material Design 3
   actions:
     - theme: brand
       text: Browse Foundations
