@@ -1,7 +1,7 @@
 import type { CarbonRoute, OutputPage } from '../../scripts/crawl/types.ts'
 import { describe, expect, it } from 'vitest'
 import { tabSlug } from '../../scripts/crawl/discover.ts'
-import { buildLinkMap, buildSiteUrlMap, normalizeKey, relativeDocLink, resolveInternalPath } from '../../scripts/crawl/markdown/links.ts'
+import { buildLinkMap, buildSiteUrlMap, createHrefRewriter, isUnsafeHref, normalizeKey, relativeDocLink, resolveInternalPath } from '../../scripts/crawl/markdown/links.ts'
 
 const routes: CarbonRoute[] = [
   {
@@ -109,5 +109,38 @@ describe('links', () => {
       .toBe('specs.md#abc')
     expect(relativeDocLink('/repo/docs/components/buttons/overview.md', '/repo/docs/components/buttons/overview.md', '#abc'))
       .toBe('#abc')
+  })
+})
+
+describe('createHrefRewriter', () => {
+  const rewriter = createHrefRewriter({
+    map: new Map([
+      ['components/buttons', '/repo/docs/components/buttons/overview.md'],
+    ]),
+    currentFile: '/repo/docs/styles/color/roles.md',
+    brokenLinks: new Set(),
+  })
+
+  it('rejects unsafe URL schemes', () => {
+    expect(rewriter('javascript:alert(1)')).toBe('')
+    expect(rewriter('JavaScript:alert(1)')).toBe('')
+    expect(rewriter('vbscript:msgbox(1)')).toBe('')
+    expect(rewriter('data:text/html,<script>alert(1)</script>')).toBe('')
+    expect(rewriter('  javascript:alert(1)')).toBe('')
+    expect(rewriter('\u0000javascript:alert(1)')).toBe('')
+    expect(rewriter('java\tscript:alert(1)')).toBe('')
+    expect(isUnsafeHref('DATA:text/html,x')).toBe(true)
+  })
+
+  it('passes through fragments and safe contact schemes', () => {
+    expect(rewriter('#anchor')).toBe('#anchor')
+    expect(rewriter('mailto:someone@example.com')).toBe('mailto:someone@example.com')
+    expect(rewriter('tel:+1234567890')).toBe('tel:+1234567890')
+    expect(rewriter('sms:+1234567890')).toBe('sms:+1234567890')
+  })
+
+  it('still rewrites internal and external http links', () => {
+    expect(rewriter('https://m3.material.io/components/buttons')).toBe('../../components/buttons/overview.md')
+    expect(rewriter('https://example.com/page')).toBe('https://example.com/page')
   })
 })

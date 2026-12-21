@@ -143,7 +143,10 @@ async function imageMarkdown(
   let image = `![${alt}](${local})`
   const link = chunk.linkUrl?.trim()
   if (link) {
-    image = `[${image}](${context.rewriteHref(link, currentFile)})`
+    const rewritten = context.rewriteHref(link, currentFile)
+    if (rewritten) {
+      image = `[${image}](${rewritten})`
+    }
   }
   const callout = captionCallout(chunk)
   const caption = await captionMarkdown(chunk, currentFile, processor, context, !callout)

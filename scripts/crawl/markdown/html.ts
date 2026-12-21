@@ -96,10 +96,13 @@ function transformElement(element: Element, context: BuildContext, currentFile: 
   if (element.tagName === 'app-froala-tooltip-element') {
     const href = stringProperty(element, 'link-url')
     const description = stringProperty(element, 'description')
-    if (href) {
+    const rewritten = href
+      ? context.rewriteHref(href, currentFile)
+      : ''
+    if (rewritten) {
       element.tagName = 'a'
       element.properties = {
-        href: context.rewriteHref(href, currentFile),
+        href: rewritten,
         ...(description
           ? { title: description }
           : {}),
@@ -128,9 +131,14 @@ function transformElement(element: Element, context: BuildContext, currentFile: 
   if (element.tagName === 'a') {
     const href = stringProperty(element, 'href')
     if (href) {
+      const rewritten = context.rewriteHref(href, currentFile)
+      if (!rewritten) {
+        // Rejected target (e.g. an unsafe scheme): keep the text, drop the link.
+        return element.children
+      }
       element.properties = {
         ...element.properties,
-        href: context.rewriteHref(href, currentFile),
+        href: rewritten,
       }
     }
     return element

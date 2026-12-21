@@ -77,8 +77,24 @@ function rateLimitHint(url: string, error: unknown): Error {
     : new Error(message)
 }
 
+/**
+ * Only clean commit SHAs and ref names are accepted, so `--ref` can never
+ * escape the cache directory or inject URL path segments.
+ */
+export function validateRef(ref: string): string {
+  if (
+    !/^[\w.-]+$/.test(ref)
+    || ref.startsWith('-')
+    || ref === '.'
+    || ref.includes('..')
+  ) {
+    throw new Error(`Invalid git ref "${ref}": expected a commit SHA or ref name matching [A-Za-z0-9._-]+ (no path separators, "..", or leading "-")`)
+  }
+  return ref
+}
+
 function cachePath(ref: string, ...segments: string[]): string {
-  return path.join(PATHS.sourceCache, ref, ...segments)
+  return path.join(PATHS.sourceCache, validateRef(ref), ...segments)
 }
 
 async function loadCommitDate(ref: string, options: SourceRunOptions): Promise<string> {
@@ -237,7 +253,7 @@ async function pruneSourceTree(keep: ReadonlySet<string>): Promise<number> {
 
 export async function vendorSource(options: SourceRunOptions = {}): Promise<SourceManifest> {
   const log = options.onLog ?? (() => {})
-  const ref = options.ref ?? UPSTREAM_SOURCE.ref
+  const ref = validateRef(options.ref ?? UPSTREAM_SOURCE.ref)
   if (options.ref && options.ref !== UPSTREAM_SOURCE.ref) {
     log(`warning: --ref overrides the pin; update UPSTREAM_SOURCE.ref in scripts/crawl/config.ts to keep the snapshot reproducible`)
   }

@@ -2,7 +2,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 export const SITE = 'https://m3.material.io'
-export const USER_AGENT = 'material-docs-crawler/0.1 (offline reference mirror; contact: local)'
+export const USER_AGENT = 'material-docs-crawler/0.1 (offline reference mirror; https://github.com/Teages/material-docs)'
 
 export const ROOT = path.resolve(fileURLToPath(new URL('../..', import.meta.url)))
 

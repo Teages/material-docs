@@ -6,7 +6,16 @@ const { frontmatter, page } = useData()
 
 const source = computed(() => {
   const value = frontmatter.value.source
-  return typeof value === 'string' ? value : ''
+  if (typeof value !== 'string') {
+    return ''
+  }
+  try {
+    const url = new URL(value)
+    return url.protocol === 'http:' || url.protocol === 'https:' ? value : ''
+  }
+  catch {
+    return ''
+  }
 })
 
 const sourceHost = computed(() => {

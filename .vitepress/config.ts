@@ -33,7 +33,15 @@ function serveRootAssets(): Plugin {
     apply: 'serve',
     configureServer(server) {
       server.middlewares.use('/assets', (request, response, next) => {
-        const rawPath = decodeURIComponent((request.url ?? '').split('?')[0] ?? '')
+        let rawPath: string
+        try {
+          rawPath = decodeURIComponent((request.url ?? '').split('?')[0] ?? '')
+        }
+        catch {
+          // Malformed percent-encoding: let Vite answer with its own 404.
+          next()
+          return
+        }
         const file = path.resolve(assetsDir, `.${rawPath}`)
         if (!file.startsWith(`${assetsDir}${path.sep}`)) {
           next()

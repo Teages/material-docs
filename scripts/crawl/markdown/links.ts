@@ -160,6 +160,22 @@ export function buildSiteUrlMap(routes: CarbonRoute[]): Map<string, string> {
   return map
 }
 
+const UNSAFE_SCHEME = /^(?:javascript|vbscript|data):/i
+
+/**
+ * Browsers strip leading C0 controls/space and ignore tabs/newlines inside a
+ * scheme, so collapse ASCII control characters and whitespace before checking.
+ */
+export function isUnsafeHref(href: string): boolean {
+  let normalized = ''
+  for (const char of href) {
+    if (char.charCodeAt(0) > 0x20) {
+      normalized += char
+    }
+  }
+  return UNSAFE_SCHEME.test(normalized)
+}
+
 export function createHrefRewriter(options: {
   map: Map<string, string>
   siteUrls?: Map<string, string>
@@ -168,7 +184,10 @@ export function createHrefRewriter(options: {
 }): (href: string) => string {
   return (href: string) => {
     const trimmed = href.trim()
-    if (!trimmed || trimmed.startsWith('#') || /^(?:mailto|tel|sms|javascript):/i.test(trimmed)) {
+    if (isUnsafeHref(trimmed)) {
+      return ''
+    }
+    if (!trimmed || trimmed.startsWith('#') || /^(?:mailto|tel|sms):/i.test(trimmed)) {
       return trimmed
     }
     let url: URL

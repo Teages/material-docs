@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { sha256 } from '../../scripts/crawl/http.ts'
 import { SOURCE_FILES } from '../../scripts/crawl/source-map.ts'
-import { matchesPattern, renderIndex } from '../../scripts/crawl/source.ts'
+import { matchesPattern, renderIndex, validateRef } from '../../scripts/crawl/source.ts'
 
 const root = path.resolve(fileURLToPath(new URL('../..', import.meta.url)))
 const sourceDir = path.join(root, 'skills', 'material-implementation', 'source')
@@ -86,6 +86,31 @@ describe('material-implementation snapshot', () => {
     for (const slug of Object.keys(SOURCE_FILES)) {
       expect(pages.pages.some(page => page.slug === slug), slug).toBe(true)
       expect(markdown, slug).toContain(`\`${slug}\``)
+    }
+  })
+})
+
+describe('validateRef', () => {
+  it('accepts commit SHAs and plain ref names', () => {
+    expect(validateRef('f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13')).toBe('f8cc0e8d7ded801cd5a85bbd527eeb80f5944e13')
+    expect(validateRef('v1.0.0')).toBe('v1.0.0')
+  })
+
+  it('rejects traversal, separators, and unsafe refs', () => {
+    for (const bad of [
+      '',
+      '.',
+      '..',
+      '../../etc/passwd',
+      '../foo',
+      'foo/bar',
+      'foo\\bar',
+      'foo..bar',
+      '-flag',
+      'ref with space',
+      'ref\u0000',
+    ]) {
+      expect(() => validateRef(bad), bad).toThrow(/Invalid git ref/)
     }
   })
 })

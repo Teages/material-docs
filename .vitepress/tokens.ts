@@ -21,7 +21,15 @@ export function serveTokenData(tokensDir: string): Plugin {
     apply: 'serve',
     configureServer(server) {
       server.middlewares.use('/tokens', (request, response, next) => {
-        const rawPath = decodeURIComponent((request.url ?? '').split('?')[0] ?? '')
+        let rawPath: string
+        try {
+          rawPath = decodeURIComponent((request.url ?? '').split('?')[0] ?? '')
+        }
+        catch {
+          // Malformed percent-encoding: let Vite answer with its own 404.
+          next()
+          return
+        }
         const file = path.resolve(tokensDir, `.${rawPath}`)
         if (!file.startsWith(`${tokensDir}${path.sep}`)) {
           next()
